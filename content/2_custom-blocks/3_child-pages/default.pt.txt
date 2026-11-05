@@ -1,0 +1,93 @@
+Title: Child pages
+
+----
+
+Text: [{"content":{"text":"<p>Escolha uma página e este bloco mostra as suas subpáginas publicadas como uma grelha de cartões. Decide onde fica no conteúdo e quantas colunas tem (2, 3 ou 4). Se adicionar ou reordenar subpáginas, a grelha acompanha.</p>"},"id":"0e544e0c-faa4-4d5d-8edd-eb0bfef4baab","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"A mesma grelha, ao vivo"},"id":"f8c5ec29-042a-48cb-af54-83f349b4880d","isHidden":false,"type":"heading"},{"content":{"text":"<p>Esta aponta para <a href=\"/@/page/kityrc7n88alxikr\">Blocos personalizados</a>, por isso lista esta página e as páginas irmãs:</p>"},"id":"19516076-88ea-4ac4-8b35-f8028b4b23d7","isHidden":false,"type":"text"},{"content":{"page":["page://kityrc7n88alxikr"],"columns":"4"},"id":"38182fd9-481d-4985-b5c2-65f84f343c98","isHidden":false,"type":"child-pages"},{"content":{"level":"h2","text":"De onde vem o conteúdo dos cartões"},"id":"3dfdf1b0-1815-4a9d-a4a9-9b48225ca602","isHidden":false,"type":"heading"},{"content":{"text":"<ul><li><p><strong>Título:</strong> o título da subpágina.</p></li><li><p><strong>Texto:</strong> o seu <em>Page excerpt</em>, na barra lateral da página. Se estiver vazio, não aparece nada.</p></li><li><p><strong>Imagem:</strong> a sua <em>Card image</em>; caso contrário, a imagem de fundo do hero, se o hero estiver ativo e definido como Image; caso contrário, um marcador.</p></li></ul>"},"id":"74f5b087-c6a9-4af9-b72f-d2197f33179a","isHidden":false,"type":"list"},{"content":{"level":"h2","text":"Bloco ou grelha automática?"},"id":"9f5a5cf0-ebd7-48ef-8607-869496b63353","isHidden":false,"type":"heading"},{"content":{"text":"<p>Cada página já mostra as suas subpáginas numa grelha de 3 colunas depois do conteúdo, através do interruptor <em>Display children</em> na barra lateral. Use este bloco quando os cartões tiverem de ficar noutro ponto do conteúdo, precisarem de outro número de colunas ou vierem de outra página. <strong>Se uma página usar este bloco para as suas próprias subpáginas, desative esse interruptor</strong>, ou os cartões aparecem duas vezes.</p>"},"id":"ef24e49d-45ed-4a46-94e1-93a02d3a86d2","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Uma grelha de cartões para as subpáginas de qualquer página que escolher.
+
+----
+
+Cardimage: - file://a2mxcrgqwrdzie3x
+
+----
+
+Herotoggle: false
+
+----
+
+Eyebrow: 
+
+----
+
+Herotitle: 
+
+----
+
+Herodescription: 
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: center
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: O bloco Child pages: escolha uma página e mostre as suas subpáginas publicadas como grelha de cartões, com o resumo e a imagem de cada uma.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: b1jol8qlisjd2alw

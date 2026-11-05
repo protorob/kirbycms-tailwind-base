@@ -1,0 +1,93 @@
+Title: Buttons
+
+----
+
+Text: [{"content":{"text":"<p>Een of meer call-to-actionknoppen, overal in de inhoud. Het zijn dezelfde knoppen als in de hero, met dezelfde velden, zodat alle calls-to-action op een pagina bij elkaar passen.</p>"},"id":"7e01967c-226c-4167-83d8-7e6b478e1994","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Soorten links"},"id":"15c2e3de-cab4-45df-b6bc-6d58a294ee49","isHidden":false,"type":"heading"},{"content":{"text":"<p>Elke knop kan linken naar een pagina op de site, een URL, een e-mailadres, een telefoonnummer of een anker. Paginalinks blijven werken als de pagina verhuist en volgen de huidige taal.</p>"},"id":"4c2788a8-8248-4ee7-8b2c-6332ed261638","isHidden":false,"type":"text"},{"content":{"buttons":[{"icon":"","label":"Een pagina op deze site","url":"page://kityrc7n88alxikr","color":"#171717","textcolor":"#ffffff"},{"icon":"","label":"Een URL","url":"https://github.com/protorob/kirbycms-tailwind-base","color":"#e5e5e5","textcolor":"#171717"},{"icon":"","label":"Een e-mailadres","url":"mailto:hello@example.com","color":"#404040","textcolor":"#ffffff"}]},"id":"ca552580-a79b-40ea-a6ac-18128b27d825","isHidden":false,"type":"buttons"},{"content":{"level":"h2","text":"Kleuren en pictogrammen"},"id":"c0a3ef2b-b658-4047-aa37-5d95fc1ec20b","isHidden":false,"type":"heading"},{"content":{"text":"<p>Elke knop heeft een eigen kleur en tekstkleur, en de hovertinten worden daaruit afgeleid. Een optioneel pictogram komt uit <code>assets/icons/</code>, dezelfde map als de sociale links.</p>"},"id":"635b46e5-ffbc-470c-aac0-467fe6eae591","isHidden":false,"type":"text"},{"content":{"buttons":[{"icon":"github.svg","label":"Met een pictogram","url":"https://github.com/protorob/kirbycms-tailwind-base","color":"#171717","textcolor":"#ffffff"},{"icon":"","label":"Lichtgrijs","url":"https://github.com/protorob/kirbycms-tailwind-base","color":"#e5e5e5","textcolor":"#171717"}]},"id":"72cab9e8-6df6-4703-8fd6-e4d4fbd80a51","isHidden":false,"type":"buttons"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"In een gecentreerde Section\"},\"id\":\"4f8d636a-39a7-4c2a-b6cf-9a5eb6bd849f\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>Knoppen staan links uitgelijnd op de pagina en gecentreerd in een Section die op Center staat.</p>\"},\"id\":\"ad84afd9-41c0-4ff9-a623-d35ea01720b1\",\"isHidden\":false,\"type\":\"text\"},{\"content\":{\"buttons\":[{\"icon\":\"\",\"label\":\"Bekijk het blok Section\",\"url\":\"page://7nj4xngvxi6jun8r\",\"color\":\"#ffffff\",\"textcolor\":\"#171717\"}]},\"id\":\"c4407f0f-2fde-4bce-9bff-e85dcd59c558\",\"isHidden\":false,\"type\":\"buttons\"}]","layout":"full","textalign":"center","textcolor":"#ffffff","backgroundtype":"color","backgroundcolor":"#171717","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"8e46cee3-d264-4430-8b8c-3022e4244b7a","isHidden":false,"type":"section"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Een of meer call-to-actionknoppen, overal in de inhoud.
+
+----
+
+Cardimage: - file://mmjbnnx3ymc3kuh5
+
+----
+
+Herotoggle: false
+
+----
+
+Eyebrow: 
+
+----
+
+Herotitle: 
+
+----
+
+Herodescription: 
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: center
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: Het blok Buttons: een of meer call-to-actionknoppen die linken naar een pagina, URL, e-mailadres, telefoonnummer of anker.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: ndm7t9r7ufpmbrgx

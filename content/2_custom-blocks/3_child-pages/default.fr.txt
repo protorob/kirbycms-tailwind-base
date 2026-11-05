@@ -1,0 +1,93 @@
+Title: Child pages
+
+----
+
+Text: [{"content":{"text":"<p>Choisissez une page, et ce bloc affiche ses sous-pages publiées sous forme de grille de cartes. Vous décidez de sa place dans le contenu et de son nombre de colonnes (2, 3 ou 4). Ajoutez ou réorganisez des sous-pages, et la grille suit.</p>"},"id":"0e544e0c-faa4-4d5d-8edd-eb0bfef4baab","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"La même grille, en direct"},"id":"f8c5ec29-042a-48cb-af54-83f349b4880d","isHidden":false,"type":"heading"},{"content":{"text":"<p>Celle-ci pointe vers <a href=\"/@/page/kityrc7n88alxikr\">Blocs personnalisés</a>, elle liste donc cette page et ses pages sœurs :</p>"},"id":"19516076-88ea-4ac4-8b35-f8028b4b23d7","isHidden":false,"type":"text"},{"content":{"page":["page://kityrc7n88alxikr"],"columns":"4"},"id":"38182fd9-481d-4985-b5c2-65f84f343c98","isHidden":false,"type":"child-pages"},{"content":{"level":"h2","text":"D'où vient le contenu des cartes"},"id":"3dfdf1b0-1815-4a9d-a4a9-9b48225ca602","isHidden":false,"type":"heading"},{"content":{"text":"<ul><li><p><strong>Titre :</strong> le titre de la sous-page.</p></li><li><p><strong>Texte :</strong> son <em>Page excerpt</em>, dans la barre latérale de la page. S'il est vide, rien ne s'affiche.</p></li><li><p><strong>Image :</strong> sa <em>Card image</em>, sinon l'image de fond de son hero si celui-ci est activé et réglé sur Image, sinon un espace réservé.</p></li></ul>"},"id":"74f5b087-c6a9-4af9-b72f-d2197f33179a","isHidden":false,"type":"list"},{"content":{"level":"h2","text":"Bloc ou grille automatique ?"},"id":"9f5a5cf0-ebd7-48ef-8607-869496b63353","isHidden":false,"type":"heading"},{"content":{"text":"<p>Chaque page affiche déjà ses sous-pages en grille de 3 colonnes après son contenu, grâce à l'interrupteur <em>Display children</em> de sa barre latérale. Utilisez ce bloc quand les cartes doivent aller ailleurs dans le contenu, avoir un autre nombre de colonnes ou venir d'une autre page. <strong>Si une page utilise ce bloc pour ses propres sous-pages, désactivez cet interrupteur</strong>, sinon les cartes apparaissent deux fois.</p>"},"id":"ef24e49d-45ed-4a46-94e1-93a02d3a86d2","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Une grille de cartes pour les sous-pages de la page de votre choix.
+
+----
+
+Cardimage: - file://a2mxcrgqwrdzie3x
+
+----
+
+Herotoggle: false
+
+----
+
+Eyebrow: 
+
+----
+
+Herotitle: 
+
+----
+
+Herodescription: 
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: center
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: Le bloc Child pages : choisissez une page et affichez ses sous-pages publiées en grille de cartes, avec l'extrait et l'image de chacune.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: b1jol8qlisjd2alw

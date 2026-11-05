@@ -1,0 +1,93 @@
+Title: Child pages
+
+----
+
+Text: [{"content":{"text":"<p>Elige una página y este bloque muestra sus subpáginas publicadas como una cuadrícula de tarjetas. Tú decides dónde va en el contenido y cuántas columnas tiene (2, 3 o 4). Si añades o reordenas subpáginas, la cuadrícula se actualiza.</p>"},"id":"0e544e0c-faa4-4d5d-8edd-eb0bfef4baab","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"La misma cuadrícula, en directo"},"id":"f8c5ec29-042a-48cb-af54-83f349b4880d","isHidden":false,"type":"heading"},{"content":{"text":"<p>Esta apunta a <a href=\"/@/page/kityrc7n88alxikr\">Bloques personalizados</a>, así que muestra esta página y sus páginas hermanas:</p>"},"id":"19516076-88ea-4ac4-8b35-f8028b4b23d7","isHidden":false,"type":"text"},{"content":{"page":["page://kityrc7n88alxikr"],"columns":"4"},"id":"38182fd9-481d-4985-b5c2-65f84f343c98","isHidden":false,"type":"child-pages"},{"content":{"level":"h2","text":"De dónde sale el contenido de las tarjetas"},"id":"3dfdf1b0-1815-4a9d-a4a9-9b48225ca602","isHidden":false,"type":"heading"},{"content":{"text":"<ul><li><p><strong>Título:</strong> el título de la subpágina.</p></li><li><p><strong>Texto:</strong> su <em>Page excerpt</em>, en la barra lateral de la página. Si está vacío, no se muestra nada.</p></li><li><p><strong>Imagen:</strong> su <em>Card image</em>; si no, la imagen de fondo de su hero, si el hero está activo y configurado como Image; si no, un marcador.</p></li></ul>"},"id":"74f5b087-c6a9-4af9-b72f-d2197f33179a","isHidden":false,"type":"list"},{"content":{"level":"h2","text":"¿Bloque o cuadrícula automática?"},"id":"9f5a5cf0-ebd7-48ef-8607-869496b63353","isHidden":false,"type":"heading"},{"content":{"text":"<p>Cada página ya muestra sus subpáginas en una cuadrícula de 3 columnas después del contenido, mediante el interruptor <em>Display children</em> de su barra lateral. Usa este bloque cuando las tarjetas deban ir en otro lugar del contenido, necesiten otro número de columnas o procedan de otra página. <strong>Si una página usa este bloque para sus propias subpáginas, desactiva ese interruptor</strong>, o las tarjetas aparecerán dos veces.</p>"},"id":"ef24e49d-45ed-4a46-94e1-93a02d3a86d2","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Una cuadrícula de tarjetas para las subpáginas de cualquier página que elijas.
+
+----
+
+Cardimage: - file://a2mxcrgqwrdzie3x
+
+----
+
+Herotoggle: false
+
+----
+
+Eyebrow: 
+
+----
+
+Herotitle: 
+
+----
+
+Herodescription: 
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: center
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: El bloque Child pages: elige una página y muestra sus subpáginas publicadas como cuadrícula de tarjetas, con el extracto y la imagen de cada una.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: b1jol8qlisjd2alw

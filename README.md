@@ -86,8 +86,8 @@ Then, before the first commit:
 1. **`composer.json`** — update `name` (e.g. `clientname/site`) and `description`.
 2. **`package.json`** — no changes needed unless you rename scripts.
 3. **`site/blueprints/site.yml`** and the Panel's Site Settings — set the real site title once you log into the Panel.
-4. **Multi-language (optional)** — run `./setup-languages.sh` and follow the prompts to enable Kirby's multi-language mode and pick which languages to install. Skip it and the site stays single-language, matching this repo as-is. See "Multi-language support" below, or the site's own *Going multilingual* page.
-5. **Demo content** — the homepage hero/body copy (with its screenshots), the `content/1_going-multilingual/` guide and the `content/2_custom-blocks/` pages describe this starter itself. Replace the homepage copy (Site Settings → Header for the hero, the Home page for the body) and delete those pages once you no longer need them.
+4. **Languages** — this repo ships in seven languages. Remove the ones the project doesn't need (see "Multi-language support" below, or the site's own *Going multilingual* page).
+5. **Demo content** — the homepage hero/body copy (with its screenshots), the `content/1_going-multilingual/` guide and the `content/2_custom-blocks/` pages describe this starter itself, in every language. Replace the homepage copy (Site Settings → Header for the hero, the Home page for the body) and delete those pages once you no longer need them.
 6. **`README.md`** — replace this file's title/intro with the new project's name and description; delete this section and `CLAUDE.md`'s "Starting a new project from this base" pointer if you don't want them carried over (optional — harmless to leave).
 7. Run `composer install && npm install` and start building pages, blueprints, and templates on top of `site/templates/default.php`.
 
@@ -138,14 +138,20 @@ The hero banner's fields (eyebrow, title, description, buttons, background) live
 
 ## Multi-language support
 
-This base ships single-language by default, but is multi-language-ready. Everything below renders nothing (or falls back to English) until Kirby's multi-language mode is on, so it has no visual effect today:
+This base ships in seven languages: English (default, at `/`), Italian, Spanish, Portuguese, Dutch, German and French (at `/it`, `/es`, and so on). `'languages' => true` is on in `config.php`, and every page in `content/` has one `.{code}.txt` file per language, with a translated `Slug:` where the URL differs. No translation plugin is installed: the translations are plain content, editable in the Panel. On each page:
 
 - **Switcher:** `site/snippets/language-switcher.php` is a daisyUI dropdown, in the desktop header and in the top row of the mobile side panel (smaller, via its `$size` param). Closed, it shows the current language code; open, it lists the full language names. It uses daisyUI's focus method, so no JS: it closes on an outside click or when focus leaves.
 - **`<head>`:** `<html lang>` follows the current language, and every page gets `<link rel="alternate" hreflang>` tags for its other language versions plus `x-default`.
 
-The site itself has a *Going multilingual* page (`content/1_going-multilingual/`) that walks an editor/developer through the steps below, including DeepL and `.env`.
+The screen reader labels for the menu, breadcrumbs and image placeholders are the `translations` in each `site/languages/{code}.php`. Block names and Panel field names (Section, Cards, *Display children*, …) stay in English in the translated copy, because that's what editors see in the Panel. Portuguese is European Portuguese (`pt_PT`).
 
-To turn it on for a new project, run `./setup-languages.sh` right after cloning (before customizing `content/`). It will:
+**Hero and Section design settings are stored per language.** Their fields aren't `translate: false`, so changing a page's hero alignment or background in English doesn't change it in the other six.
+
+**For a client project,** remove the languages it doesn't need: delete `site/languages/{code}.php` and every content file ending in `.{code}.txt`. To add one, copy a language file, change its values and translate the pages in the Panel; untranslated pages fall back to the default language. The demo pages are translated too, so their replacements need translating in every language you keep.
+
+The site itself has a *Going multilingual* page (`content/1_going-multilingual/`) covering this, including optional DeepL and `.env`.
+
+`./setup-languages.sh` is what turned this on, and **it only runs on a still-single-language copy**, so it stops immediately on this repo as it stands. It's kept for sites that have been taken back to one language. It will:
 
 1. Ask which languages to install (a preset list of common ones, or custom `code:Name:locale` entries) and which is the default.
 2. If more than one language was selected, ask whether to also set up [kirby.tools/content-translator](https://kirby.tools/content-translator) for one-click page translation in the Panel (see [Licensing](#licensing) — free locally, paid license required once the site goes live). If yes:

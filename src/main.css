@@ -229,6 +229,8 @@
   background: var(--color-base-200);
   padding: 0.1em 0.35em;
   border-radius: var(--radius-field);
+  /* A long file path would otherwise push the page wider than a phone screen. */
+  overflow-wrap: anywhere;
 }
 .content > :where(pre) {
   background: var(--color-neutral);

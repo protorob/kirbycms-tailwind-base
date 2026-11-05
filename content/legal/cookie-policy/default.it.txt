@@ -1,0 +1,13 @@
+Title: Cookie Policy
+
+----
+
+Text: [{"content":{"text":"<p>Sostituisci questo testo con la vera cookie policy del sito prima di pubblicarlo.</p>"},"id":"657fe236-c1bb-4d02-a9c0-67b733bdd9ac","isHidden":false,"type":"text"}]
+
+----
+
+Uuid: vljnwdpucahzdmpo
+
+----
+
+Slug: cookie-policy

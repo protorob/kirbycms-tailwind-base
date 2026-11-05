@@ -1,0 +1,13 @@
+Title: Politique de cookies
+
+----
+
+Text: [{"content":{"text":"<p>Remplacez ceci par la véritable politique de cookies du site avant sa mise en ligne.</p>"},"id":"657fe236-c1bb-4d02-a9c0-67b733bdd9ac","isHidden":false,"type":"text"}]
+
+----
+
+Uuid: vljnwdpucahzdmpo
+
+----
+
+Slug: politique-de-cookies

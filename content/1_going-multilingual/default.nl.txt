@@ -1,0 +1,85 @@
+Title: Meertalige site
+
+----
+
+Text: [{"content":{"text":"<p>Deze site werkt in zeven talen: Engels, Italiaans, Spaans, Portugees, Nederlands, Duits en Frans. Elke pagina heeft haar vertaling in de contentbestanden, zonder vertaalplug-in, en een eigen vertaalde URL. Je krijgt ook een taalmenu in de header en in het mobiele zijpaneel, <code>hreflang</code>-tags en een <code>&lt;html lang&gt;</code> per taal. Deze pagina legt uit hoe dat is ingesteld en hoe je de talen aanpast voor een klantproject.</p>"},"id":"2b7005b8-072d-d508-4ee8-da13ae90df35","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"1. Voer het installatiescript uit"},"id":"7a86b742-63bf-a403-8642-76dc61a8c6d2","isHidden":false,"type":"heading"},{"content":{"text":"<p>Vanuit de hoofdmap van een kopie die nog in één taal is:</p>"},"id":"e61eabf2-ab95-5122-44e7-7e8e1add5f7c","isHidden":false,"type":"text"},{"content":{"code":"./setup-languages.sh","language":"bash"},"id":"87f7078c-6dc1-9184-3a85-68faf92a0c84","isHidden":false,"type":"code"},{"content":{"text":"<p>Het vraagt welke talen je wilt installeren (uit een vaste lijst of met eigen <code>code:Name:locale</code>-items) en welke de standaardtaal is. Daarna:</p>"},"id":"48b74a25-6047-060e-eaeb-979e075017af","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><p>maakt het per taal één bestand <code>site/languages/{code}.php</code> aan;</p></li><li><p>kopieert het elk contentbestand naar één kopie per taal (<code>home.txt</code> wordt <code>home.en.txt</code>, <code>home.it.txt</code>, enzovoort). Het zoekt de bestanden tijdens het uitvoeren, dus je kunt het vóór of na het toevoegen van content draaien. De extra kopieën beginnen als duplicaten van de standaardtaal en moeten nog worden vertaald.</p></li></ul>"},"id":"dd9c5942-573b-3448-125c-28207f2b477d","isHidden":false,"type":"list"},{"content":{"text":"<p>Het script is bedoeld om <strong>één keer</strong> te draaien. Als de site al meertalig is, zoals deze, stopt het zonder iets te wijzigen.</p>"},"id":"c6593589-1242-77ce-1af7-1f7315f24b00","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"2. Zet de meertalige modus aan in config.php"},"id":"a8efa537-f43c-e199-e59a-e78e46f8ded8","isHidden":false,"type":"heading"},{"content":{"text":"<p><code>site/config/config.php</code> bestaat al in deze starter, dus het script overschrijft het niet: het toont in plaats daarvan de regels die je moet toevoegen. Voeg minimaal dit toe binnen de array <code>return [ ... ]</code>:</p>"},"id":"e23128fe-241b-0517-d855-628488e9f19b","isHidden":false,"type":"text"},{"content":{"code":"'languages' => true,","language":"php"},"id":"b2aacfa1-afa5-0b52-c873-888ca7b86576","isHidden":false,"type":"code"},{"content":{"text":"<p>Herlaad de site en het taalmenu verschijnt in de header.</p>"},"id":"48d2f23a-cc7c-4cdb-f798-13c3b5c51e8c","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"3. Optioneel: vertalen met DeepL in het Panel"},"id":"9503a480-9261-2686-0662-43126eadde1a","isHidden":false,"type":"heading"},{"content":{"text":"<p>Deze site gebruikt dit niet, maar als je twee of meer talen kiest, biedt het script aan om <a href=\"https://kirby.tools/content-translator\">Kirby Content Translator</a> te installeren. Dat voegt aan de pagina-editor een knop toe die een hele pagina vanuit de standaardtaal vertaalt met DeepL (of OpenAI via Kirby Copilot). Lokaal is het gratis, maar voordat de site live gaat is een betaalde licentie nodig.</p>"},"id":"9bd4339b-a008-92ab-41bd-efcb284d33e6","isHidden":false,"type":"text"},{"content":{"text":"<p>Als je DeepL kiest, doet het script het volgende:</p>"},"id":"85a829a7-06f7-42d6-e88f-f4f1da707f7f","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><p>het voert <code>composer require johannschopplich/kirby-content-translator</code> uit;</p></li><li><p>het voegt de knop <code>content-translator</code> toe aan <code>site/blueprints/pages/default.yml</code>;</p></li><li><p>het toont het configuratieblok hieronder. Voeg dat toe aan <code>config.php</code> naast <code>'languages' =&gt; true</code>.</p></li></ul>"},"id":"a0670c67-8598-e952-66f1-dcedb1b2f660","isHidden":false,"type":"list"},{"content":{"code":"'johannschopplich.content-translator' => [\n    'DeepL' => [\n        'apiKey' => env('DEEPL_API_KEY'),\n    ],\n],","language":"php"},"id":"be6d1481-6e9c-bbbb-a504-1dcdcae63a7b","isHidden":false,"type":"code"},{"content":{"text":"<p>Haal een sleutel op bij een <a href=\"https://www.deepl.com/pro-api\">DeepL API</a>-account. Het gratis abonnement dekt 500.000 tekens per maand, ruim genoeg voor de meeste kleine sites.</p>"},"id":"ae8c73c0-35e2-a34e-733e-ade2dbef903a","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"4. Bewaar de sleutel in .env, nooit in config.php"},"id":"ec92b77b-8558-bed2-da93-ebd8875ee8a0","isHidden":false,"type":"heading"},{"content":{"text":"<p><code>config.php</code> staat in git, dus de sleutel zelf komt in een bestand <code>.env</code> in de hoofdmap van het project. <code>.env</code> wordt door git genegeerd; <code>.env.example</code> is het sjabloon dat wel in git staat:</p>"},"id":"37540e69-603e-0c92-03dd-52251423e936","isHidden":false,"type":"text"},{"content":{"code":"cp .env.example .env\n# then edit .env:\nDEEPL_API_KEY=your-key-here","language":"bash"},"id":"8c03196e-22fe-9af2-eb59-06eae3ad2350","isHidden":false,"type":"code"},{"content":{"text":"<p><code>config.php</code> laadt <code>.env</code> met <code>kirby-helpers</code> (<code>Env::load()</code>) voordat het zijn opties teruggeeft, en daardoor werkt <code>env('DEEPL_API_KEY')</code>. Zonder <code>.env</code> draait de site gewoon door en geeft <code>env()</code> simpelweg <code>null</code> terug.</p>"},"id":"cb5919a2-e207-1149-c77a-9f0e86415fda","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><p><strong>Op de server:</strong> beide deployscripts slaan <code>.env</code> over, dus een lokale sleutel overschrijft nooit de live sleutel. Maak bij de SSH-deploy <code>.env</code> eenmalig met de hand aan op de server (naast <code>index.php</code>). Voer bij de FTP-deploy <code>./deploy-ftp.sh --with-env</code> uit.</p></li><li><p><strong>Webtoegang:</strong> de <code>.htaccess</code> van Kirby blokkeert dotfiles op Apache. Voeg op nginx <code>location ~ /\\. { deny all; }</code> toe. De lokale ontwikkelserver (<code>composer start</code>) serveert <code>/.env</code> <em>wel</em>, dus stel die niet open buiten je eigen machine.</p></li></ul>"},"id":"d4df7d20-fd6c-7b60-271e-a71587a1460b","isHidden":false,"type":"list"},{"content":{"level":"h2","text":"5. Vertaal je content"},"id":"9be13527-9ef5-c32c-fec5-616971e3d270","isHidden":false,"type":"heading"},{"content":{"text":"<p>Wissel in het Panel van taal met de keuzelijst boven aan een pagina en vertaal met de hand of, als je het hebt geïnstalleerd, klik op <strong>Content Translator</strong>. Vergeet niet ook voor elke pagina een vertaalde URL-slug in te stellen. Gebruik je Content Translator, activeer dan de licentie in de System-weergave van het Panel voordat de site live gaat.</p>"},"id":"1be64af0-fb60-600a-7597-32667fa4f1cc","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"6. Een taal toevoegen of verwijderen"},"id":"85e85298-3739-4971-9c09-f2299bcc281d","isHidden":false,"type":"heading"},{"content":{"text":"<p><strong>Om er een toe te voegen,</strong> kopieer je een bestand in <code>site/languages/</code>, pas je de waarden aan en vertaal je de pagina's in het Panel. Zolang een pagina niet is vertaald, wordt de standaardtaal getoond.</p>"},"id":"00cf6e1a-219c-47ad-a755-27a9893a6497","isHidden":false,"type":"text"},{"content":{"text":"<p><strong>Om er een te verwijderen,</strong> wis je het bestand in <code>site/languages/</code> en elk contentbestand dat eindigt op <code>.{code}.txt</code>. Een klantproject dat maar een paar van deze talen nodig heeft, kan dit direct na het klonen doen.</p>"},"id":"bd3d714b-73da-407e-a28b-3a55a7f6134c","isHidden":false,"type":"text"}]
+
+----
+
+Pageexcerpt: Hoe deze site in zeven talen werkt en hoe je talen toevoegt, verwijdert of vertaalt.
+
+----
+
+Cardimage: 
+
+----
+
+Herotoggle: false
+
+----
+
+Eyebrow: 
+
+----
+
+Herotitle: 
+
+----
+
+Herodescription: 
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: false
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: Hoe deze Kirby-starter zonder vertaalplug-in in zeven talen werkt en hoe je talen toevoegt of verwijdert voor een klantproject.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: ujheyqzlpqpyj0tt
+
+----
+
+Slug: meertalige-site

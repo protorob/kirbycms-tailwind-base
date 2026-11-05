@@ -1,0 +1,93 @@
+Title: Section
+
+----
+
+Text: [{"content":{"text":"<p>Ein Section-Block enthält andere Blöcke und gibt ihnen einen eigenen Hintergrund. So bekommt eine Seite Farb- oder Bildbänder, die bis an den Bildschirmrand reichen, während der Inhalt darin mit dem Rest der Seite bündig bleibt. Er kann jeden Block enthalten, außer einer weiteren Section.</p>"},"id":"6c90992d-d0d9-4928-b668-625c33bfb1e6","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Layout"},"id":"42e8e8f7-ea98-454b-a6f8-8f9d8190179b","isHidden":false,"type":"heading"},{"content":{"text":"<p>Einzustellen unter <strong>Design → Layout</strong>. <em>Full width</em> führt den Hintergrund bis an den Bildschirmrand, wie die Bänder weiter unten auf dieser Seite. <em>Box</em> bleibt in Seitenbreite, als abgerundete Fläche:</p>"},"id":"7d2902f3-9d76-4d70-9162-71a2611a1a5d","isHidden":false,"type":"text"},{"content":{"inner":"[{\"content\":{\"level\":\"h3\",\"text\":\"Das ist eine Section vom Typ Box\"},\"id\":\"1787ab04-64ab-4a24-8f4c-ff883419d1f2\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>Ohne gewählte Farbe bekommt eine Box eine dezente graue Fläche, damit sie immer als Box erkennbar ist.</p>\"},\"id\":\"5b45e986-b7da-453d-902f-24a770a79175\",\"isHidden\":false,\"type\":\"text\"}]","layout":"box","textalign":"left","textcolor":"","backgroundtype":"color","backgroundcolor":"","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"3ca7066a-4f55-40b9-bd20-04e2a7d7c7a6","isHidden":false,"type":"section"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"Eine Section in voller Breite\"},\"id\":\"fd3bdaa1-67a4-42ec-8865-74a9d4f1bdf9\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>Diese hat eine dunkle Hintergrundfarbe und weiße Schrift. Links und Linien darin folgen der Textfarbe und bleiben so auf jedem Hintergrund lesbar.</p>\"},\"id\":\"4793a5b7-28fc-4c9d-b7c8-4d838097eac4\",\"isHidden\":false,\"type\":\"text\"}]","layout":"full","textalign":"left","textcolor":"#ffffff","backgroundtype":"color","backgroundcolor":"#171717","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"82a5e86e-7d97-4fd5-b9c0-157ba8f57e84","isHidden":false,"type":"section"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"Ausrichtung: Center\"},\"id\":\"de5d1eb9-3cc2-4251-a4ad-e7c4133ac8a1\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"level\":\"h3\",\"text\":\"Die erste Überschrift wird groß dargestellt, und ein h3 direkt danach wird zur Einleitungszeile\"},\"id\":\"b7967c6d-e1de-4249-a6ec-d421605b9b02\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>Textblöcke werden als Spalte zentriert. Blöcke mit eigenem Layout, wie Cards, behalten es.</p>\"},\"id\":\"31bacc14-2b3f-4e1a-91a7-3df328731914\",\"isHidden\":false,\"type\":\"text\"}]","layout":"full","textalign":"center","textcolor":"","backgroundtype":"color","backgroundcolor":"#f7f7f7","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"8c977845-adfb-49ad-aebf-0a5ffe41875c","isHidden":false,"type":"section"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"Ausrichtung: Heading beside content\"},\"id\":\"a039cfc2-0981-4b91-93a0-26ac2fd029a7\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>Ab Laptop-Breite nimmt ein erstes h2 das linke Drittel ein und alle anderen Blöcke die rechten zwei Drittel. Auf kleineren Bildschirmen stehen sie untereinander.</p>\"},\"id\":\"94440799-c667-45a6-bc62-242d1fd61a4c\",\"isHidden\":false,\"type\":\"text\"},{\"content\":{\"text\":\"<p>Das passt gut zu langen Texten, weil es die Seitenbreite nutzt, ohne dass die Zeilen zu lang zum Lesen werden.</p>\"},\"id\":\"1a38bbcf-5940-4183-9de3-10d474fcc15c\",\"isHidden\":false,\"type\":\"text\"}]","layout":"full","textalign":"split","textcolor":"","backgroundtype":"color","backgroundcolor":"","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"7840e71c-9487-4729-a7d7-277b65a2eae4","isHidden":false,"type":"section"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"Hintergrund: Bild\"},\"id\":\"183dfd4a-6194-44aa-a947-7312e8e8097c\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>Der Hintergrund kann eine Volltonfarbe sein, ein Bild wie dieses oder ein stummes Video in Dauerschleife mit Posterbild. Bilder und Videos können ein Farb-Overlay bekommen, damit der Text darauf lesbar bleibt.</p>\"},\"id\":\"c89777cd-cda9-4acb-80e1-b3a738846ecb\",\"isHidden\":false,\"type\":\"text\"}]","layout":"full","textalign":"left","textcolor":"#ffffff","backgroundtype":"image","backgroundcolor":"","backgroundimage":["file://2fmprcqqmb2cii7e"],"backgroundvideo":[],"videoposter":[],"overlay":"true","overlaycolor":"#00000066"},"id":"b23aaf38-92c9-49fd-8d5e-105405a668d8","isHidden":false,"type":"section"},{"content":{"level":"h2","text":"Gut zu wissen"},"id":"11f0e853-0e7c-4144-b035-93fc6eba0d55","isHidden":false,"type":"heading"},{"content":{"text":"<ul><li><p>Designeinstellungen liegen im Block selbst, auf einer mehrsprachigen Website werden sie also einmal pro Sprache gesetzt.</p></li><li><p>Eine Section außerhalb des normalen Seiteninhalts, in einem Template mit einfachem <code>toBlocksHtml()</code>, wird als Box dargestellt. Nur <code>snippets/page-blocks.php</code> kann sie in voller Breite platzieren.</p></li><li><p>Wer in den Einstellungen weniger Bewegung wünscht, sieht das Posterbild statt des Videos.</p></li></ul>"},"id":"14e4da0e-a127-40ee-8ce6-c8881c6fc0ad","isHidden":false,"type":"list"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Ein Container für andere Blöcke mit eigenem Hintergrund, in voller Breite oder als Box.
+
+----
+
+Cardimage: - file://tnclefnbedeuygre
+
+----
+
+Herotoggle: false
+
+----
+
+Eyebrow: 
+
+----
+
+Herotitle: 
+
+----
+
+Herodescription: 
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: center
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: Der Section-Block: ein Container für andere Blöcke mit eigenem Hintergrund, in voller Breite oder als Box, linksbündig, zentriert oder geteilt ausgerichtet.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: 7nj4xngvxi6jun8r

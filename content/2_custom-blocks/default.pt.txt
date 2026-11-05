@@ -1,0 +1,97 @@
+Title: Blocos personalizados
+
+----
+
+Text: [{"content":{"level":"h2","text":"Onde os encontrar"},"id":"387e9163-8cf4-4e8b-b29d-af9724b72da1","isHidden":false,"type":"heading"},{"content":{"text":"<p>Abra qualquer página no Panel e carregue em <strong>Add</strong> no respetivo conteúdo. Estes quatro estão na mesma lista que os blocos do Kirby (texto, título, imagem, lista, etc.) e funcionam com o mesmo arrastar e largar.</p>"},"id":"3cb8e748-cc75-4a74-a0a2-450b297d8b01","isHidden":false,"type":"text"},{"content":{"text":"<p>Cada um é um par de ficheiros, um blueprint em <code>site/blueprints/blocks/</code> e um snippet em <code>site/snippets/blocks/</code>, por isso são fáceis de alterar para o projeto de um cliente. Os cartões abaixo vêm do interruptor <em>Display children</em> desta página, não de um bloco.</p>"},"id":"b1e830a4-822a-4e37-a6b7-295731ad3b6f","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Quatro blocos que este starter adiciona ao editor de blocos do Kirby, cada um explicado na sua própria página.
+
+----
+
+Cardimage: 
+
+----
+
+Herotoggle: true
+
+----
+
+Eyebrow: Editor de blocos
+
+----
+
+Herotitle: Blocos personalizados
+
+----
+
+Herodescription: Quatro blocos que este starter adiciona ao editor de blocos do Kirby. Cada página abaixo explica um deles e usa-o a sério, por isso o que vê é o que obtém.
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: true
+
+----
+
+Heroalign: left
+
+----
+
+Herobackgroundtype: color
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: Os blocos Section, Cards, Child pages e Buttons que este starter Kirby adiciona ao editor de blocos, com um exemplo ao vivo de cada um.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: kityrc7n88alxikr
+
+----
+
+Slug: blocos-personalizados

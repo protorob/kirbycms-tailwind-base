@@ -1,0 +1,97 @@
+Title: Aangepaste blokken
+
+----
+
+Text: [{"content":{"level":"h2","text":"Waar je ze vindt"},"id":"387e9163-8cf4-4e8b-b29d-af9724b72da1","isHidden":false,"type":"heading"},{"content":{"text":"<p>Open een pagina in het Panel en druk op <strong>Add</strong> in de inhoud. Deze vier staan in dezelfde lijst als de eigen blokken van Kirby (tekst, kop, afbeelding, lijst enzovoort) en werken met hetzelfde slepen en neerzetten.</p>"},"id":"3cb8e748-cc75-4a74-a0a2-450b297d8b01","isHidden":false,"type":"text"},{"content":{"text":"<p>Elk blok bestaat uit twee bestanden, een blueprint in <code>site/blueprints/blocks/</code> en een snippet in <code>site/snippets/blocks/</code>, dus je past ze makkelijk aan voor een klantproject. De kaarten hieronder komen van de schakelaar <em>Display children</em> van deze pagina, niet van een blok.</p>"},"id":"b1e830a4-822a-4e37-a6b7-295731ad3b6f","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Vier blokken die deze starter toevoegt aan de blokeditor van Kirby, elk uitgelegd op een eigen pagina.
+
+----
+
+Cardimage: 
+
+----
+
+Herotoggle: true
+
+----
+
+Eyebrow: Blokeditor
+
+----
+
+Herotitle: Aangepaste blokken
+
+----
+
+Herodescription: Vier blokken die deze starter toevoegt aan de blokeditor van Kirby. Elke pagina hieronder legt er een uit en gebruikt het echt, dus wat je ziet is wat je krijgt.
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: true
+
+----
+
+Heroalign: left
+
+----
+
+Herobackgroundtype: color
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: De blokken Section, Cards, Child pages en Buttons die deze Kirby-starter toevoegt aan de blokeditor, met van elk een live voorbeeld.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: kityrc7n88alxikr
+
+----
+
+Slug: aangepaste-blokken

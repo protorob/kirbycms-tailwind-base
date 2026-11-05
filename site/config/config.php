@@ -18,6 +18,10 @@ return [
 		'cache' => true
 	],
 
+
+	// Languages are defined in site/languages/. See README's "Multi-language support".
+	'languages' => true,
+
 	// Global block list for every `type: blocks` field. Kirby's default is
 	// just the core blocks below; custom blocks (site/blueprints/blocks/,
 	// site/snippets/blocks/) only show up in the Panel once listed here.

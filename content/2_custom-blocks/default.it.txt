@@ -1,0 +1,97 @@
+Title: Blocchi personalizzati
+
+----
+
+Text: [{"content":{"level":"h2","text":"Dove trovarli"},"id":"387e9163-8cf4-4e8b-b29d-af9724b72da1","isHidden":false,"type":"heading"},{"content":{"text":"<p>Apri una pagina qualsiasi nel Panel e premi <strong>Add</strong> nel suo contenuto. Questi quattro si trovano nello stesso elenco dei blocchi di Kirby (testo, titolo, immagine, elenco e così via) e funzionano con lo stesso trascinamento.</p>"},"id":"3cb8e748-cc75-4a74-a0a2-450b297d8b01","isHidden":false,"type":"text"},{"content":{"text":"<p>Ognuno è una coppia di file, un blueprint in <code>site/blueprints/blocks/</code> e uno snippet in <code>site/snippets/blocks/</code>, quindi sono facili da modificare per il progetto di un cliente. Le card qui sotto vengono dall'interruttore <em>Display children</em> di questa pagina, non da un blocco.</p>"},"id":"b1e830a4-822a-4e37-a6b7-295731ad3b6f","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Quattro blocchi che questo starter aggiunge all'editor a blocchi di Kirby, ciascuno spiegato nella propria pagina.
+
+----
+
+Cardimage: 
+
+----
+
+Herotoggle: true
+
+----
+
+Eyebrow: Editor a blocchi
+
+----
+
+Herotitle: Blocchi personalizzati
+
+----
+
+Herodescription: Quattro blocchi che questo starter aggiunge all'editor a blocchi di Kirby. Ogni pagina qui sotto ne spiega uno e lo usa davvero, quindi ciò che vedi è ciò che ottieni.
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: true
+
+----
+
+Heroalign: left
+
+----
+
+Herobackgroundtype: color
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: I blocchi Section, Cards, Child pages e Buttons che questo starter Kirby aggiunge all'editor a blocchi, con un esempio dal vivo di ciascuno.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: kityrc7n88alxikr
+
+----
+
+Slug: blocchi-personalizzati

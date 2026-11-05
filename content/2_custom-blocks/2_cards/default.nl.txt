@@ -1,0 +1,93 @@
+Title: Cards
+
+----
+
+Text: [{"content":{"text":"<p>Een raster van met de hand geschreven kaarten, voor lijsten met functies, diensten, redenen of stappen die meer ruimte verdienen dan opsommingstekens. Elke kaart heeft een pictogram of afbeelding, een titel en wat tekst.</p>"},"id":"9a75cb8f-b71d-4e6a-9e33-85bbf07e5c4e","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Met pictogrammen"},"id":"ca0ad109-fe72-443a-ac7e-c4280e2db2d2","isHidden":false,"type":"heading"},{"content":{"text":"<p>De pictogrammen zijn de Lucide-lijniconen in <code>assets/icons/features/</code>. Voeg meer SVG's toe aan die map om ze in de kiezer te krijgen en verwijder daarna <code>site/cache/&lt;host&gt;/tobimori/</code>, anders ziet de kiezer ze niet.</p>"},"id":"3d8cc428-dfdc-4bde-99a4-f019e73c4f7d","isHidden":false,"type":"text"},{"content":{"columnsdesktop":"3","columnstablet":"2","columnsmobile":"1","cards":[{"media":"icon","icon":"layout-template.svg","photo":[],"title":"Kolommen per schermformaat","text":"<p>Apart in te stellen voor desktop (1 tot 6), tablet (1 tot 4) en mobiel (1 of 2).</p>"},{"media":"icon","icon":"pen-line.svg","photo":[],"title":"Opgemaakte tekst","text":"<p>In de kaarttekst zijn vet, cursief, links en opsommingen beschikbaar.</p>"},{"media":"icon","icon":"palette.svg","photo":[],"title":"Themakleuren","text":"<p>Kaarten gebruiken het daisyUI-thema, dus ze veranderen daarmee mee.</p>"}]},"id":"1c0acc1b-8389-413a-bf29-f183085f2d14","isHidden":false,"type":"cards"},{"content":{"level":"h2","text":"Met afbeeldingen"},"id":"87f0b477-55fd-4831-989f-1fd5d7d31291","isHidden":false,"type":"heading"},{"content":{"text":"<p>Zet een kaart op <strong>Image</strong> en kies een bestand van de pagina. Afbeeldingen worden bijgesneden tot 3:2 en op het juiste formaat voor de kolombreedte geserveerd. Een kaart zonder afbeelding toont een tijdelijke afbeelding, zoals de laatste hier.</p>"},"id":"524954eb-1460-4734-8939-e026b2965fd2","isHidden":false,"type":"text"},{"content":{"columnsdesktop":"3","columnstablet":"2","columnsmobile":"1","cards":[{"media":"photo","icon":"","photo":["file://rjcbatk9niuhc9gt"],"title":"Desktopmenu","text":"<p>Een schermafbeelding van het uitklapmenu van deze site.</p>"},{"media":"photo","icon":"","photo":["file://a0mcoiuejw046qqg"],"title":"Zijpaneel","text":"<p>Een schermafbeelding van het menu op telefoons en tablets.</p>"},{"media":"photo","icon":"","photo":[],"title":"Nog geen afbeelding","text":"<p>Voor deze kaart is geen afbeelding gekozen.</p>"}]},"id":"6ec1cd8a-e8fb-40ac-b534-335185bb4816","isHidden":false,"type":"cards"},{"content":{"level":"h2","text":"Op een achtergrond"},"id":"ca949074-3e27-447c-a6f2-2f9d79210372","isHidden":false,"type":"heading"},{"content":{"text":"<p>Kaarten hebben geen eigen achtergrondinstellingen: zet ze daarvoor in een Section. Ze behouden hun eigen vlak en tekstkleur, dus ze blijven overal leesbaar.</p>"},"id":"d86a7695-1e03-4a02-8013-8d24fd51d20d","isHidden":false,"type":"text"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"Vier kolommen in een donkere Section\"},\"id\":\"bd19bf12-dbb3-478a-9c1a-b1593817a6de\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"columnsdesktop\":\"4\",\"columnstablet\":\"2\",\"columnsmobile\":\"1\",\"cards\":[{\"media\":\"icon\",\"icon\":\"target.svg\",\"photo\":[],\"title\":\"Een\",\"text\":\"<p>Vier op desktop.</p>\"},{\"media\":\"icon\",\"icon\":\"layers.svg\",\"photo\":[],\"title\":\"Twee\",\"text\":\"<p>Twee op tablets.</p>\"},{\"media\":\"icon\",\"icon\":\"shapes.svg\",\"photo\":[],\"title\":\"Drie\",\"text\":\"<p>Eén op telefoons.</p>\"},{\"media\":\"icon\",\"icon\":\"sparkles.svg\",\"photo\":[],\"title\":\"Vier\",\"text\":\"<p>Alles ingesteld in het blok.</p>\"}]},\"id\":\"d2e05de6-a01e-4efd-94d4-29c7ba6ca9d3\",\"isHidden\":false,\"type\":\"cards\"}]","layout":"full","textalign":"left","textcolor":"#ffffff","backgroundtype":"color","backgroundcolor":"#171717","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"621a2205-07e5-4cbe-88d1-da2402688a03","isHidden":false,"type":"section"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Een raster van kaarten met een pictogram of afbeelding, en kolommen die je per schermformaat instelt.
+
+----
+
+Cardimage: - file://6ipfudttceajsvyd
+
+----
+
+Herotoggle: false
+
+----
+
+Eyebrow: 
+
+----
+
+Herotitle: 
+
+----
+
+Herodescription: 
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: center
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: Het blok Cards: een raster van kaarten met een pictogram of afbeelding, een titel en tekst, met het aantal kolommen apart in te stellen voor desktop, tablet en mobiel.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: 68fah4muc0jpqlll

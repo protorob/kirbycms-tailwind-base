@@ -1,0 +1,93 @@
+Title: Section
+
+----
+
+Text: [{"content":{"text":"<p>Een Section bevat andere blokken en geeft ze een eigen achtergrond. Zo krijgt een pagina banen van kleur of beeld die tot aan de randen van het scherm lopen, terwijl de inhoud netjes in lijn blijft met de rest van de pagina. Het kan elk blok bevatten, behalve een andere Section.</p>"},"id":"6c90992d-d0d9-4928-b668-625c33bfb1e6","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Lay-out"},"id":"42e8e8f7-ea98-454b-a6f8-8f9d8190179b","isHidden":false,"type":"heading"},{"content":{"text":"<p>In te stellen onder <strong>Design → Layout</strong>. <em>Full width</em> brengt de achtergrond tot aan de randen van het scherm, zoals de banen verderop op deze pagina. <em>Box</em> blijft op paginabreedte, als een afgerond vlak:</p>"},"id":"7d2902f3-9d76-4d70-9162-71a2611a1a5d","isHidden":false,"type":"text"},{"content":{"inner":"[{\"content\":{\"level\":\"h3\",\"text\":\"Dit is een Section van het type Box\"},\"id\":\"1787ab04-64ab-4a24-8f4c-ff883419d1f2\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>Zonder gekozen kleur krijgt een box een rustig grijs vlak, zodat het altijd als box herkenbaar is.</p>\"},\"id\":\"5b45e986-b7da-453d-902f-24a770a79175\",\"isHidden\":false,\"type\":\"text\"}]","layout":"box","textalign":"left","textcolor":"","backgroundtype":"color","backgroundcolor":"","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"3ca7066a-4f55-40b9-bd20-04e2a7d7c7a6","isHidden":false,"type":"section"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"Een Section over de volle breedte\"},\"id\":\"fd3bdaa1-67a4-42ec-8865-74a9d4f1bdf9\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>Deze heeft een donkere achtergrondkleur en witte tekst. Links en lijnen binnenin volgen de tekstkleur, dus ze blijven op elke achtergrond leesbaar.</p>\"},\"id\":\"4793a5b7-28fc-4c9d-b7c8-4d838097eac4\",\"isHidden\":false,\"type\":\"text\"}]","layout":"full","textalign":"left","textcolor":"#ffffff","backgroundtype":"color","backgroundcolor":"#171717","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"82a5e86e-7d97-4fd5-b9c0-157ba8f57e84","isHidden":false,"type":"section"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"Uitlijning: Center\"},\"id\":\"de5d1eb9-3cc2-4251-a4ad-e7c4133ac8a1\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"level\":\"h3\",\"text\":\"De eerste kop krijgt displayformaat en een h3 direct daarna wordt een inleidende regel\"},\"id\":\"b7967c6d-e1de-4249-a6ec-d421605b9b02\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>Tekstblokken worden als kolom gecentreerd. Blokken met een eigen lay-out, zoals Cards, behouden die.</p>\"},\"id\":\"31bacc14-2b3f-4e1a-91a7-3df328731914\",\"isHidden\":false,\"type\":\"text\"}]","layout":"full","textalign":"center","textcolor":"","backgroundtype":"color","backgroundcolor":"#f7f7f7","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"8c977845-adfb-49ad-aebf-0a5ffe41875c","isHidden":false,"type":"section"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"Uitlijning: Heading beside content\"},\"id\":\"a039cfc2-0981-4b91-93a0-26ac2fd029a7\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>Vanaf laptopbreedte neemt een eerste h2 het linkerderde in en alle andere blokken de rechter twee derde. Op kleinere schermen staan ze onder elkaar.</p>\"},\"id\":\"94440799-c667-45a6-bc62-242d1fd61a4c\",\"isHidden\":false,\"type\":\"text\"},{\"content\":{\"text\":\"<p>Het past goed bij lange teksten, omdat het de breedte van de pagina benut zonder dat de regels te lang worden om prettig te lezen.</p>\"},\"id\":\"1a38bbcf-5940-4183-9de3-10d474fcc15c\",\"isHidden\":false,\"type\":\"text\"}]","layout":"full","textalign":"split","textcolor":"","backgroundtype":"color","backgroundcolor":"","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"7840e71c-9487-4729-a7d7-277b65a2eae4","isHidden":false,"type":"section"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"Achtergrond: afbeelding\"},\"id\":\"183dfd4a-6194-44aa-a947-7312e8e8097c\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>De achtergrond kan een effen kleur zijn, een afbeelding zoals deze, of een geluidloze video in een lus met een posterafbeelding. Afbeeldingen en video's kunnen een kleuroverlay krijgen, zodat de tekst erbovenop leesbaar blijft.</p>\"},\"id\":\"c89777cd-cda9-4acb-80e1-b3a738846ecb\",\"isHidden\":false,\"type\":\"text\"}]","layout":"full","textalign":"left","textcolor":"#ffffff","backgroundtype":"image","backgroundcolor":"","backgroundimage":["file://2fmprcqqmb2cii7e"],"backgroundvideo":[],"videoposter":[],"overlay":"true","overlaycolor":"#00000066"},"id":"b23aaf38-92c9-49fd-8d5e-105405a668d8","isHidden":false,"type":"section"},{"content":{"level":"h2","text":"Goed om te weten"},"id":"11f0e853-0e7c-4144-b035-93fc6eba0d55","isHidden":false,"type":"heading"},{"content":{"text":"<ul><li><p>Ontwerpinstellingen staan in het blok zelf, dus op een meertalige site stel je ze per taal in.</p></li><li><p>Een Section buiten de normale pagina-inhoud, in een template met gewoon <code>toBlocksHtml()</code>, wordt als box getoond. Alleen <code>snippets/page-blocks.php</code> kan er een over de volle breedte plaatsen.</p></li><li><p>Bezoekers die om minder beweging vragen, zien de posterafbeelding in plaats van de video.</p></li></ul>"},"id":"14e4da0e-a127-40ee-8ce6-c8881c6fc0ad","isHidden":false,"type":"list"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Een container voor andere blokken met een eigen achtergrond, over de volle breedte of als box.
+
+----
+
+Cardimage: - file://tnclefnbedeuygre
+
+----
+
+Herotoggle: false
+
+----
+
+Eyebrow: 
+
+----
+
+Herotitle: 
+
+----
+
+Herodescription: 
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: center
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: Het blok Section: een container voor andere blokken met een eigen achtergrond, over de volle breedte of als box, links uitgelijnd, gecentreerd of gesplitst.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: 7nj4xngvxi6jun8r

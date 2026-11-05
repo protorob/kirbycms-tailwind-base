@@ -1,0 +1,93 @@
+Title: Cards
+
+----
+
+Text: [{"content":{"text":"<p>Ein Raster aus von Hand geschriebenen Karten, für Listen von Funktionen, Leistungen, Gründen oder Schritten, die mehr Raum verdienen als Aufzählungspunkte. Jede Karte hat ein Symbol oder Bild, einen Titel und etwas Text.</p>"},"id":"9a75cb8f-b71d-4e6a-9e33-85bbf07e5c4e","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Mit Symbolen"},"id":"ca0ad109-fe72-443a-ac7e-c4280e2db2d2","isHidden":false,"type":"heading"},{"content":{"text":"<p>Die Symbole sind die Lucide-Liniensymbole in <code>assets/icons/features/</code>. Lege weitere SVGs in diesen Ordner, um sie in der Auswahl zu haben, und lösche danach <code>site/cache/&lt;host&gt;/tobimori/</code>, sonst sieht die Auswahl sie nicht.</p>"},"id":"3d8cc428-dfdc-4bde-99a4-f019e73c4f7d","isHidden":false,"type":"text"},{"content":{"columnsdesktop":"3","columnstablet":"2","columnsmobile":"1","cards":[{"media":"icon","icon":"layout-template.svg","photo":[],"title":"Spalten je Bildschirmgröße","text":"<p>Getrennt einstellbar für Desktop (1 bis 6), Tablet (1 bis 4) und Mobilgerät (1 oder 2).</p>"},{"media":"icon","icon":"pen-line.svg","photo":[],"title":"Formatierter Text","text":"<p>Im Kartentext stehen Fett, Kursiv, Links und Aufzählungen zur Verfügung.</p>"},{"media":"icon","icon":"palette.svg","photo":[],"title":"Themenfarben","text":"<p>Karten nutzen das daisyUI-Theme und ändern sich also mit ihm.</p>"}]},"id":"1c0acc1b-8389-413a-bf29-f183085f2d14","isHidden":false,"type":"cards"},{"content":{"level":"h2","text":"Mit Bildern"},"id":"87f0b477-55fd-4831-989f-1fd5d7d31291","isHidden":false,"type":"heading"},{"content":{"text":"<p>Stelle eine Karte auf <strong>Image</strong> und wähle eine Datei der Seite aus. Bilder werden auf 3:2 zugeschnitten und in der passenden Größe für die Spaltenbreite ausgeliefert. Eine Karte ohne Bild zeigt einen Platzhalter, wie die letzte hier.</p>"},"id":"524954eb-1460-4734-8939-e026b2965fd2","isHidden":false,"type":"text"},{"content":{"columnsdesktop":"3","columnstablet":"2","columnsmobile":"1","cards":[{"media":"photo","icon":"","photo":["file://rjcbatk9niuhc9gt"],"title":"Desktop-Menü","text":"<p>Ein Screenshot des Dropdown-Menüs dieser Website.</p>"},{"media":"photo","icon":"","photo":["file://a0mcoiuejw046qqg"],"title":"Seitenpanel","text":"<p>Ein Screenshot des Menüs auf Smartphones und Tablets.</p>"},{"media":"photo","icon":"","photo":[],"title":"Noch kein Bild","text":"<p>Für diese Karte ist kein Bild ausgewählt.</p>"}]},"id":"6ec1cd8a-e8fb-40ac-b534-335185bb4816","isHidden":false,"type":"cards"},{"content":{"level":"h2","text":"Auf einem Hintergrund"},"id":"ca949074-3e27-447c-a6f2-2f9d79210372","isHidden":false,"type":"heading"},{"content":{"text":"<p>Karten haben keine eigenen Hintergrundeinstellungen: Setze sie dafür in eine Section. Sie behalten ihre eigene Fläche und Textfarbe und bleiben so auf allem lesbar.</p>"},"id":"d86a7695-1e03-4a02-8013-8d24fd51d20d","isHidden":false,"type":"text"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"Vier Spalten in einer dunklen Section\"},\"id\":\"bd19bf12-dbb3-478a-9c1a-b1593817a6de\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"columnsdesktop\":\"4\",\"columnstablet\":\"2\",\"columnsmobile\":\"1\",\"cards\":[{\"media\":\"icon\",\"icon\":\"target.svg\",\"photo\":[],\"title\":\"Eins\",\"text\":\"<p>Vier auf dem Desktop.</p>\"},{\"media\":\"icon\",\"icon\":\"layers.svg\",\"photo\":[],\"title\":\"Zwei\",\"text\":\"<p>Zwei auf Tablets.</p>\"},{\"media\":\"icon\",\"icon\":\"shapes.svg\",\"photo\":[],\"title\":\"Drei\",\"text\":\"<p>Eine auf Smartphones.</p>\"},{\"media\":\"icon\",\"icon\":\"sparkles.svg\",\"photo\":[],\"title\":\"Vier\",\"text\":\"<p>Alles im Block eingestellt.</p>\"}]},\"id\":\"d2e05de6-a01e-4efd-94d4-29c7ba6ca9d3\",\"isHidden\":false,\"type\":\"cards\"}]","layout":"full","textalign":"left","textcolor":"#ffffff","backgroundtype":"color","backgroundcolor":"#171717","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"621a2205-07e5-4cbe-88d1-da2402688a03","isHidden":false,"type":"section"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Ein Raster aus Karten mit Symbol oder Bild und Spalten, die du je Bildschirmgröße festlegst.
+
+----
+
+Cardimage: - file://6ipfudttceajsvyd
+
+----
+
+Herotoggle: false
+
+----
+
+Eyebrow: 
+
+----
+
+Herotitle: 
+
+----
+
+Herodescription: 
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: center
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: Der Cards-Block: ein Raster aus Karten mit Symbol oder Bild, Titel und Text, mit getrennt einstellbarer Spaltenzahl für Desktop, Tablet und Mobilgerät.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: 68fah4muc0jpqlll

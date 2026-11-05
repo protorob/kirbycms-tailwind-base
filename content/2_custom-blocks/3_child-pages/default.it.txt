@@ -1,0 +1,93 @@
+Title: Child pages
+
+----
+
+Text: [{"content":{"text":"<p>Scegli una pagina e questo blocco mostra le sue sottopagine pubblicate in elenco come una griglia di card. Decidi tu dove collocarlo nel contenuto e quante colonne ha (2, 3 o 4). Se aggiungi o riordini le sottopagine, la griglia si aggiorna.</p>"},"id":"0e544e0c-faa4-4d5d-8edd-eb0bfef4baab","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"La stessa griglia, dal vivo"},"id":"f8c5ec29-042a-48cb-af54-83f349b4880d","isHidden":false,"type":"heading"},{"content":{"text":"<p>Questa punta a <a href=\"/@/page/kityrc7n88alxikr\">Blocchi personalizzati</a>, quindi elenca questa pagina e le sue pagine sorelle:</p>"},"id":"19516076-88ea-4ac4-8b35-f8028b4b23d7","isHidden":false,"type":"text"},{"content":{"page":["page://kityrc7n88alxikr"],"columns":"4"},"id":"38182fd9-481d-4985-b5c2-65f84f343c98","isHidden":false,"type":"child-pages"},{"content":{"level":"h2","text":"Da dove viene il contenuto delle card"},"id":"3dfdf1b0-1815-4a9d-a4a9-9b48225ca602","isHidden":false,"type":"heading"},{"content":{"text":"<ul><li><p><strong>Titolo:</strong> il titolo della sottopagina.</p></li><li><p><strong>Testo:</strong> il suo <em>Page excerpt</em>, nella barra laterale della pagina. Se è vuoto non appare nulla.</p></li><li><p><strong>Immagine:</strong> la sua <em>Card image</em>, altrimenti l'immagine di sfondo dell'hero, se l'hero è attivo e impostato su Image, altrimenti un segnaposto.</p></li></ul>"},"id":"74f5b087-c6a9-4af9-b72f-d2197f33179a","isHidden":false,"type":"list"},{"content":{"level":"h2","text":"Blocco o griglia automatica?"},"id":"9f5a5cf0-ebd7-48ef-8607-869496b63353","isHidden":false,"type":"heading"},{"content":{"text":"<p>Ogni pagina mostra già le proprie sottopagine in una griglia a 3 colonne dopo il contenuto, tramite l'interruttore <em>Display children</em> nella barra laterale. Usa questo blocco quando le card devono stare altrove nel contenuto, avere un altro numero di colonne o provenire da un'altra pagina. <strong>Se una pagina usa questo blocco per le proprie sottopagine, disattiva quell'interruttore</strong>, altrimenti le card appaiono due volte.</p>"},"id":"ef24e49d-45ed-4a46-94e1-93a02d3a86d2","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Una griglia di card per le sottopagine di qualsiasi pagina tu scelga.
+
+----
+
+Cardimage: - file://a2mxcrgqwrdzie3x
+
+----
+
+Herotoggle: false
+
+----
+
+Eyebrow: 
+
+----
+
+Herotitle: 
+
+----
+
+Herodescription: 
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: center
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: Il blocco Child pages: scegli una pagina e mostra le sue sottopagine in elenco come griglia di card, usando l'estratto e l'immagine di ciascuna.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: b1jol8qlisjd2alw

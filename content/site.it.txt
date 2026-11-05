@@ -1,0 +1,124 @@
+Title: Site Title
+
+----
+
+Ctaicon: 
+
+----
+
+Ctalabel: Contatti →
+
+----
+
+Ctaurl: https://robertobriceno.eu
+
+----
+
+Eyebrow: Starter Kirby 5 + Tailwind CSS v4
+
+----
+
+Herotitle: Avvia i siti dei clienti con la parte noiosa già fatta.
+
+----
+
+Herodescription: Uno starter Kirby con le idee chiare: header, footer, sezioni hero, SEO, blocchi personalizzati e script di deploy sono già pronti. Clonalo, esegui due comandi e dedica il tuo tempo a ciò che è specifico di ogni cliente.
+
+----
+
+Herotextcolor: #262626
+
+----
+
+Herobuttons:
+
+- 
+  icon: ""
+  label: Vedi su GitHub
+  url: >
+    https://github.com/protorob/kirbycms-tailwind-base
+  color: '#171717'
+  textcolor: '#ffffff'
+- 
+  icon: ""
+  label: Scopri i blocchi personalizzati
+  url: page://kityrc7n88alxikr
+  color: '#ffffff'
+  textcolor: '#171717'
+
+----
+
+Herofullwidth: true
+
+----
+
+Heroalign: 
+
+----
+
+Herobackgroundtype: color
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: 
+
+----
+
+Herobackgroundcolor: #e5e5e5
+
+----
+
+Logo: 
+
+----
+
+Companyname: 
+
+----
+
+Companyaddress: 
+
+----
+
+Companyphone: 
+
+----
+
+Email: 
+
+----
+
+Legalpages:
+
+- 
+  page:
+    - page://vljnwdpucahzdmpo
+- 
+  page:
+    - page://dlgmmn6isvcyb2gw
+
+----
+
+Social:
+
+- 
+  icon: github.svg
+  label: Github
+  url: >
+    https://github.com/protorob/kirbycms-tailwind-base
+
+----
+
+Description: 
+
+----
+
+Thumbnail: 

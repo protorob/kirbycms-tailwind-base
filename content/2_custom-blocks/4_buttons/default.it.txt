@@ -1,0 +1,93 @@
+Title: Buttons
+
+----
+
+Text: [{"content":{"text":"<p>Uno o più pulsanti di invito all'azione, in qualsiasi punto del contenuto. Sono gli stessi pulsanti dell'hero, con gli stessi campi, così tutti gli inviti all'azione di una pagina sono coerenti.</p>"},"id":"7e01967c-226c-4167-83d8-7e6b478e1994","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Tipi di link"},"id":"15c2e3de-cab4-45df-b6bc-6d58a294ee49","isHidden":false,"type":"heading"},{"content":{"text":"<p>Ogni pulsante può puntare a una pagina del sito, un URL, un indirizzo email, un numero di telefono o un'ancora. I link alle pagine continuano a funzionare se la pagina viene spostata e seguono la lingua corrente.</p>"},"id":"4c2788a8-8248-4ee7-8b2c-6332ed261638","isHidden":false,"type":"text"},{"content":{"buttons":[{"icon":"","label":"Una pagina di questo sito","url":"page://kityrc7n88alxikr","color":"#171717","textcolor":"#ffffff"},{"icon":"","label":"Un URL","url":"https://github.com/protorob/kirbycms-tailwind-base","color":"#e5e5e5","textcolor":"#171717"},{"icon":"","label":"Un indirizzo email","url":"mailto:hello@example.com","color":"#404040","textcolor":"#ffffff"}]},"id":"ca552580-a79b-40ea-a6ac-18128b27d825","isHidden":false,"type":"buttons"},{"content":{"level":"h2","text":"Colori e icone"},"id":"c0a3ef2b-b658-4047-aa37-5d95fc1ec20b","isHidden":false,"type":"heading"},{"content":{"text":"<p>Ogni pulsante ha il proprio colore e colore del testo, e le tonalità al passaggio del mouse vengono ricavate da questi. Un'icona facoltativa proviene da <code>assets/icons/</code>, la stessa cartella dei link social.</p>"},"id":"635b46e5-ffbc-470c-aac0-467fe6eae591","isHidden":false,"type":"text"},{"content":{"buttons":[{"icon":"github.svg","label":"Con un'icona","url":"https://github.com/protorob/kirbycms-tailwind-base","color":"#171717","textcolor":"#ffffff"},{"icon":"","label":"Grigio chiaro","url":"https://github.com/protorob/kirbycms-tailwind-base","color":"#e5e5e5","textcolor":"#171717"}]},"id":"72cab9e8-6df6-4703-8fd6-e4d4fbd80a51","isHidden":false,"type":"buttons"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"In un Section centrato\"},\"id\":\"4f8d636a-39a7-4c2a-b6cf-9a5eb6bd849f\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>I pulsanti sono allineati a sinistra nella pagina e centrati in un Section impostato su Center.</p>\"},\"id\":\"ad84afd9-41c0-4ff9-a623-d35ea01720b1\",\"isHidden\":false,\"type\":\"text\"},{\"content\":{\"buttons\":[{\"icon\":\"\",\"label\":\"Vedi il blocco Section\",\"url\":\"page://7nj4xngvxi6jun8r\",\"color\":\"#ffffff\",\"textcolor\":\"#171717\"}]},\"id\":\"c4407f0f-2fde-4bce-9bff-e85dcd59c558\",\"isHidden\":false,\"type\":\"buttons\"}]","layout":"full","textalign":"center","textcolor":"#ffffff","backgroundtype":"color","backgroundcolor":"#171717","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"8e46cee3-d264-4430-8b8c-3022e4244b7a","isHidden":false,"type":"section"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Uno o più pulsanti di invito all'azione, in qualsiasi punto del contenuto.
+
+----
+
+Cardimage: - file://mmjbnnx3ymc3kuh5
+
+----
+
+Herotoggle: false
+
+----
+
+Eyebrow: 
+
+----
+
+Herotitle: 
+
+----
+
+Herodescription: 
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: center
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: Il blocco Buttons: uno o più pulsanti di invito all'azione che puntano a una pagina, un URL, un indirizzo email, un numero di telefono o un'ancora.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: ndm7t9r7ufpmbrgx

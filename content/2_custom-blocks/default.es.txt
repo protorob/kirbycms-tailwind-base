@@ -1,0 +1,97 @@
+Title: Bloques personalizados
+
+----
+
+Text: [{"content":{"level":"h2","text":"Dónde encontrarlos"},"id":"387e9163-8cf4-4e8b-b29d-af9724b72da1","isHidden":false,"type":"heading"},{"content":{"text":"<p>Abre cualquier página en el Panel y pulsa <strong>Add</strong> en su contenido. Estos cuatro están en la misma lista que los bloques de Kirby (texto, encabezado, imagen, lista, etc.) y se arrastran y sueltan igual.</p>"},"id":"3cb8e748-cc75-4a74-a0a2-450b297d8b01","isHidden":false,"type":"text"},{"content":{"text":"<p>Cada uno es un par de archivos, un blueprint en <code>site/blueprints/blocks/</code> y un snippet en <code>site/snippets/blocks/</code>, así que es fácil cambiarlos para el proyecto de un cliente. Las tarjetas de abajo vienen del interruptor <em>Display children</em> de esta página, no de un bloque.</p>"},"id":"b1e830a4-822a-4e37-a6b7-295731ad3b6f","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Cuatro bloques que este starter añade al editor de bloques de Kirby, cada uno explicado en su propia página.
+
+----
+
+Cardimage: 
+
+----
+
+Herotoggle: true
+
+----
+
+Eyebrow: Editor de bloques
+
+----
+
+Herotitle: Bloques personalizados
+
+----
+
+Herodescription: Cuatro bloques que este starter añade al editor de bloques de Kirby. Cada página de abajo explica uno y lo usa de verdad, así que lo que ves es lo que obtienes.
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: true
+
+----
+
+Heroalign: left
+
+----
+
+Herobackgroundtype: color
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: Los bloques Section, Cards, Child pages y Buttons que este starter de Kirby añade al editor de bloques, con un ejemplo en directo de cada uno.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: kityrc7n88alxikr
+
+----
+
+Slug: bloques-personalizados

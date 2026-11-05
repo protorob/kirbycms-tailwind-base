@@ -215,11 +215,12 @@ return [
     'locale'    => '${locale}',
     'name'      => '${name}',
     'url'       => '${url}',
-    // Screen reader labels for the header's menu and breadcrumbs: translate these.
+    // Screen reader labels for the menu, breadcrumbs and image placeholders: translate these.
     'translations' => [
         'breadcrumbs.label' => 'Breadcrumb',
         'nav.menu' => 'Menu',
         'nav.close' => 'Close',
+        'placeholder.image' => 'Image placeholder',
     ],
 ];
 PHP

@@ -1,0 +1,97 @@
+Title: Eigene Blöcke
+
+----
+
+Text: [{"content":{"level":"h2","text":"Wo du sie findest"},"id":"387e9163-8cf4-4e8b-b29d-af9724b72da1","isHidden":false,"type":"heading"},{"content":{"text":"<p>Öffne eine beliebige Seite im Panel und klicke in ihrem Inhalt auf <strong>Add</strong>. Diese vier stehen in derselben Liste wie Kirbys eigene Blöcke (Text, Überschrift, Bild, Liste und so weiter) und funktionieren mit demselben Drag-and-drop.</p>"},"id":"3cb8e748-cc75-4a74-a0a2-450b297d8b01","isHidden":false,"type":"text"},{"content":{"text":"<p>Jeder besteht aus zwei Dateien, einem Blueprint in <code>site/blueprints/blocks/</code> und einem Snippet in <code>site/snippets/blocks/</code>, und lässt sich so leicht für ein Kundenprojekt anpassen. Die Karten unten stammen vom Schalter <em>Display children</em> dieser Seite, nicht von einem Block.</p>"},"id":"b1e830a4-822a-4e37-a6b7-295731ad3b6f","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Vier Blöcke, die dieser Starter Kirbys Block-Editor hinzufügt, jeder auf einer eigenen Seite erklärt.
+
+----
+
+Cardimage: 
+
+----
+
+Herotoggle: true
+
+----
+
+Eyebrow: Block-Editor
+
+----
+
+Herotitle: Eigene Blöcke
+
+----
+
+Herodescription: Vier Blöcke, die dieser Starter Kirbys Block-Editor hinzufügt. Jede Seite unten erklärt einen davon und setzt ihn wirklich ein, du siehst also genau, was du bekommst.
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: true
+
+----
+
+Heroalign: left
+
+----
+
+Herobackgroundtype: color
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: Die Blöcke Section, Cards, Child pages und Buttons, die dieser Kirby-Starter dem Block-Editor hinzufügt, mit je einem Live-Beispiel.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: kityrc7n88alxikr
+
+----
+
+Slug: eigene-bloecke

@@ -1,0 +1,97 @@
+Title: Blocs personnalisés
+
+----
+
+Text: [{"content":{"level":"h2","text":"Où les trouver"},"id":"387e9163-8cf4-4e8b-b29d-af9724b72da1","isHidden":false,"type":"heading"},{"content":{"text":"<p>Ouvrez n'importe quelle page dans le Panel et cliquez sur <strong>Add</strong> dans son contenu. Ces quatre blocs figurent dans la même liste que ceux de Kirby (texte, titre, image, liste, etc.) et fonctionnent avec le même glisser-déposer.</p>"},"id":"3cb8e748-cc75-4a74-a0a2-450b297d8b01","isHidden":false,"type":"text"},{"content":{"text":"<p>Chacun est une paire de fichiers, un blueprint dans <code>site/blueprints/blocks/</code> et un snippet dans <code>site/snippets/blocks/</code>, ils sont donc faciles à modifier pour le projet d'un client. Les cartes ci-dessous viennent de l'interrupteur <em>Display children</em> de cette page, pas d'un bloc.</p>"},"id":"b1e830a4-822a-4e37-a6b7-295731ad3b6f","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Quatre blocs que ce starter ajoute à l'éditeur de blocs de Kirby, chacun expliqué sur sa propre page.
+
+----
+
+Cardimage: 
+
+----
+
+Herotoggle: true
+
+----
+
+Eyebrow: Éditeur de blocs
+
+----
+
+Herotitle: Blocs personnalisés
+
+----
+
+Herodescription: Quatre blocs que ce starter ajoute à l'éditeur de blocs de Kirby. Chaque page ci-dessous en explique un et l'utilise pour de vrai : ce que vous voyez est ce que vous obtenez.
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: true
+
+----
+
+Heroalign: left
+
+----
+
+Herobackgroundtype: color
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: Les blocs Section, Cards, Child pages et Buttons que ce starter Kirby ajoute à l'éditeur de blocs, avec un exemple en direct de chacun.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: kityrc7n88alxikr
+
+----
+
+Slug: blocs-personnalises

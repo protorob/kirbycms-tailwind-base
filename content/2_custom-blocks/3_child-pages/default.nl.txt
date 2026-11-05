@@ -1,0 +1,93 @@
+Title: Child pages
+
+----
+
+Text: [{"content":{"text":"<p>Kies een pagina en dit blok toont de gepubliceerde subpagina's ervan als een raster van kaarten. Jij bepaalt waar het in de inhoud staat en hoeveel kolommen het heeft (2, 3 of 4). Voeg je subpagina's toe of verander je de volgorde, dan volgt het raster.</p>"},"id":"0e544e0c-faa4-4d5d-8edd-eb0bfef4baab","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Hetzelfde raster, live"},"id":"f8c5ec29-042a-48cb-af54-83f349b4880d","isHidden":false,"type":"heading"},{"content":{"text":"<p>Dit raster wijst naar <a href=\"/@/page/kityrc7n88alxikr\">Aangepaste blokken</a>, dus het toont deze pagina en de pagina's op hetzelfde niveau:</p>"},"id":"19516076-88ea-4ac4-8b35-f8028b4b23d7","isHidden":false,"type":"text"},{"content":{"page":["page://kityrc7n88alxikr"],"columns":"4"},"id":"38182fd9-481d-4985-b5c2-65f84f343c98","isHidden":false,"type":"child-pages"},{"content":{"level":"h2","text":"Waar de inhoud van de kaarten vandaan komt"},"id":"3dfdf1b0-1815-4a9d-a4a9-9b48225ca602","isHidden":false,"type":"heading"},{"content":{"text":"<ul><li><p><strong>Titel:</strong> de titel van de subpagina.</p></li><li><p><strong>Tekst:</strong> de <em>Page excerpt</em>, in de zijbalk van de pagina. Is die leeg, dan wordt er niets getoond.</p></li><li><p><strong>Afbeelding:</strong> de <em>Card image</em>, anders de achtergrondafbeelding van de hero als die aanstaat en op Image is ingesteld, anders een tijdelijke afbeelding.</p></li></ul>"},"id":"74f5b087-c6a9-4af9-b72f-d2197f33179a","isHidden":false,"type":"list"},{"content":{"level":"h2","text":"Blok of automatisch raster?"},"id":"9f5a5cf0-ebd7-48ef-8607-869496b63353","isHidden":false,"type":"heading"},{"content":{"text":"<p>Elke pagina toont haar subpagina's al in een raster van 3 kolommen na de inhoud, via de schakelaar <em>Display children</em> in de zijbalk. Gebruik dit blok als de kaarten ergens anders in de inhoud moeten staan, een ander aantal kolommen nodig hebben of van een andere pagina komen. <strong>Gebruikt een pagina dit blok voor haar eigen subpagina's, zet die schakelaar dan uit</strong>, anders verschijnen de kaarten twee keer.</p>"},"id":"ef24e49d-45ed-4a46-94e1-93a02d3a86d2","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Een raster van kaarten voor de subpagina's van elke pagina die je kiest.
+
+----
+
+Cardimage: - file://a2mxcrgqwrdzie3x
+
+----
+
+Herotoggle: false
+
+----
+
+Eyebrow: 
+
+----
+
+Herotitle: 
+
+----
+
+Herodescription: 
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: center
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: Het blok Child pages: kies een pagina en toon de gepubliceerde subpagina's als raster van kaarten, met de samenvatting en afbeelding van elke subpagina.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: b1jol8qlisjd2alw

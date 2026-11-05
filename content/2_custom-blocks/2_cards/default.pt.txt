@@ -1,0 +1,93 @@
+Title: Cards
+
+----
+
+Text: [{"content":{"text":"<p>Uma grelha de cartões escritos à mão, para listas de funcionalidades, serviços, razões ou passos que merecem mais espaço do que uma lista com marcas. Cada cartão tem um ícone ou uma imagem, um título e algum texto.</p>"},"id":"9a75cb8f-b71d-4e6a-9e33-85bbf07e5c4e","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Com ícones"},"id":"ca0ad109-fe72-443a-ac7e-c4280e2db2d2","isHidden":false,"type":"heading"},{"content":{"text":"<p>Os ícones são os ícones de linha Lucide em <code>assets/icons/features/</code>. Adicione mais SVG a essa pasta para os ter no seletor e depois apague <code>site/cache/&lt;host&gt;/tobimori/</code>, ou o seletor não os verá.</p>"},"id":"3d8cc428-dfdc-4bde-99a4-f019e73c4f7d","isHidden":false,"type":"text"},{"content":{"columnsdesktop":"3","columnstablet":"2","columnsmobile":"1","cards":[{"media":"icon","icon":"layout-template.svg","photo":[],"title":"Colunas por tamanho de ecrã","text":"<p>Definem-se separadamente para computador (1 a 6), tablet (1 a 4) e telemóvel (1 ou 2).</p>"},{"media":"icon","icon":"pen-line.svg","photo":[],"title":"Texto formatado","text":"<p>No texto do cartão pode usar negrito, itálico, ligações e listas com marcas.</p>"},{"media":"icon","icon":"palette.svg","photo":[],"title":"Cores do tema","text":"<p>Os cartões usam o tema daisyUI, por isso mudam com ele.</p>"}]},"id":"1c0acc1b-8389-413a-bf29-f183085f2d14","isHidden":false,"type":"cards"},{"content":{"level":"h2","text":"Com imagens"},"id":"87f0b477-55fd-4831-989f-1fd5d7d31291","isHidden":false,"type":"heading"},{"content":{"text":"<p>Mude um cartão para <strong>Image</strong> e escolha um ficheiro da página. As imagens são recortadas em 3:2 e servidas no tamanho certo para a largura da coluna. Um cartão sem imagem mostra um marcador, como o último aqui.</p>"},"id":"524954eb-1460-4734-8939-e026b2965fd2","isHidden":false,"type":"text"},{"content":{"columnsdesktop":"3","columnstablet":"2","columnsmobile":"1","cards":[{"media":"photo","icon":"","photo":["file://rjcbatk9niuhc9gt"],"title":"Menu de computador","text":"<p>Uma captura de ecrã do menu pendente deste site.</p>"},{"media":"photo","icon":"","photo":["file://a0mcoiuejw046qqg"],"title":"Painel lateral","text":"<p>Uma captura de ecrã do menu em telemóveis e tablets.</p>"},{"media":"photo","icon":"","photo":[],"title":"Ainda sem imagem","text":"<p>Este cartão não tem nenhuma imagem escolhida.</p>"}]},"id":"6ec1cd8a-e8fb-40ac-b534-335185bb4816","isHidden":false,"type":"cards"},{"content":{"level":"h2","text":"Sobre um fundo"},"id":"ca949074-3e27-447c-a6f2-2f9d79210372","isHidden":false,"type":"heading"},{"content":{"text":"<p>Os cartões não têm definições de fundo próprias: para isso, coloque-os num Section. Mantêm a sua superfície e cor de texto, por isso continuam legíveis sobre qualquer coisa.</p>"},"id":"d86a7695-1e03-4a02-8013-8d24fd51d20d","isHidden":false,"type":"text"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"Quatro colunas num Section escuro\"},\"id\":\"bd19bf12-dbb3-478a-9c1a-b1593817a6de\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"columnsdesktop\":\"4\",\"columnstablet\":\"2\",\"columnsmobile\":\"1\",\"cards\":[{\"media\":\"icon\",\"icon\":\"target.svg\",\"photo\":[],\"title\":\"Um\",\"text\":\"<p>Quatro no computador.</p>\"},{\"media\":\"icon\",\"icon\":\"layers.svg\",\"photo\":[],\"title\":\"Dois\",\"text\":\"<p>Duas em tablets.</p>\"},{\"media\":\"icon\",\"icon\":\"shapes.svg\",\"photo\":[],\"title\":\"Três\",\"text\":\"<p>Uma em telemóveis.</p>\"},{\"media\":\"icon\",\"icon\":\"sparkles.svg\",\"photo\":[],\"title\":\"Quatro\",\"text\":\"<p>Tudo definido no bloco.</p>\"}]},\"id\":\"d2e05de6-a01e-4efd-94d4-29c7ba6ca9d3\",\"isHidden\":false,\"type\":\"cards\"}]","layout":"full","textalign":"left","textcolor":"#ffffff","backgroundtype":"color","backgroundcolor":"#171717","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"621a2205-07e5-4cbe-88d1-da2402688a03","isHidden":false,"type":"section"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Uma grelha de cartões com ícone ou imagem, e colunas definidas por tamanho de ecrã.
+
+----
+
+Cardimage: - file://6ipfudttceajsvyd
+
+----
+
+Herotoggle: false
+
+----
+
+Eyebrow: 
+
+----
+
+Herotitle: 
+
+----
+
+Herodescription: 
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: center
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: O bloco Cards: uma grelha de cartões com ícone ou imagem, título e texto, com o número de colunas definido separadamente para computador, tablet e telemóvel.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: 68fah4muc0jpqlll

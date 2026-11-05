@@ -1,0 +1,85 @@
+Title: Mehrsprachige Website
+
+----
+
+Text: [{"content":{"text":"<p>Diese Website läuft in sieben Sprachen: Englisch, Italienisch, Spanisch, Portugiesisch, Niederländisch, Deutsch und Französisch. Jede Seite hat ihre Übersetzung in den Inhaltsdateien, ohne Übersetzungs-Plugin, und eine eigene übersetzte URL. Dazu kommen ein Sprachmenü im Header und im mobilen Seitenpanel, <code>hreflang</code>-Tags und ein <code>&lt;html lang&gt;</code> pro Sprache. Diese Seite erklärt, wie das eingerichtet wurde und wie du die Sprachen für ein Kundenprojekt änderst.</p>"},"id":"2b7005b8-072d-d508-4ee8-da13ae90df35","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"1. Einrichtungsskript ausführen"},"id":"7a86b742-63bf-a403-8642-76dc61a8c6d2","isHidden":false,"type":"heading"},{"content":{"text":"<p>Im Stammverzeichnis einer Kopie, die noch einsprachig ist:</p>"},"id":"e61eabf2-ab95-5122-44e7-7e8e1add5f7c","isHidden":false,"type":"text"},{"content":{"code":"./setup-languages.sh","language":"bash"},"id":"87f7078c-6dc1-9184-3a85-68faf92a0c84","isHidden":false,"type":"code"},{"content":{"text":"<p>Es fragt, welche Sprachen installiert werden sollen (aus einer festen Liste oder als eigene <code>code:Name:locale</code>-Einträge) und welche die Standardsprache ist. Danach:</p>"},"id":"48b74a25-6047-060e-eaeb-979e075017af","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><p>legt es pro Sprache eine Datei <code>site/languages/{code}.php</code> an;</p></li><li><p>kopiert es jede Inhaltsdatei in eine Kopie pro Sprache (aus <code>home.txt</code> wird <code>home.en.txt</code>, <code>home.it.txt</code> und so weiter). Es sucht die Dateien erst bei der Ausführung, du kannst es also vor oder nach dem Anlegen von Inhalten starten. Die zusätzlichen Kopien sind zunächst Duplikate der Standardsprache und müssen noch übersetzt werden.</p></li></ul>"},"id":"dd9c5942-573b-3448-125c-28207f2b477d","isHidden":false,"type":"list"},{"content":{"text":"<p>Das Skript ist dafür gedacht, <strong>einmal</strong> zu laufen. Ist die Website bereits mehrsprachig, so wie diese, bricht es ab, ohne etwas zu ändern.</p>"},"id":"c6593589-1242-77ce-1af7-1f7315f24b00","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"2. Mehrsprachigen Modus in config.php aktivieren"},"id":"a8efa537-f43c-e199-e59a-e78e46f8ded8","isHidden":false,"type":"heading"},{"content":{"text":"<p><code>site/config/config.php</code> ist in diesem Starter bereits vorhanden, deshalb überschreibt das Skript die Datei nicht, sondern gibt die hinzuzufügenden Zeilen aus. Füge mindestens dies innerhalb des Arrays <code>return [ ... ]</code> ein:</p>"},"id":"e23128fe-241b-0517-d855-628488e9f19b","isHidden":false,"type":"text"},{"content":{"code":"'languages' => true,","language":"php"},"id":"b2aacfa1-afa5-0b52-c873-888ca7b86576","isHidden":false,"type":"code"},{"content":{"text":"<p>Lade die Website neu, dann erscheint das Sprachmenü im Header.</p>"},"id":"48d2f23a-cc7c-4cdb-f798-13c3b5c51e8c","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"3. Optional: Übersetzung mit DeepL im Panel"},"id":"9503a480-9261-2686-0662-43126eadde1a","isHidden":false,"type":"heading"},{"content":{"text":"<p>Diese Website nutzt das nicht, aber wenn du zwei oder mehr Sprachen wählst, bietet das Skript an, <a href=\"https://kirby.tools/content-translator\">Kirby Content Translator</a> zu installieren. Es ergänzt den Seiteneditor um einen Button, der eine ganze Seite aus der Standardsprache mit DeepL (oder OpenAI über Kirby Copilot) übersetzt. Lokal ist es kostenlos, vor dem Livegang der Website braucht es aber eine kostenpflichtige Lizenz.</p>"},"id":"9bd4339b-a008-92ab-41bd-efcb284d33e6","isHidden":false,"type":"text"},{"content":{"text":"<p>Wenn du DeepL wählst, macht das Skript Folgendes:</p>"},"id":"85a829a7-06f7-42d6-e88f-f4f1da707f7f","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><p>es führt <code>composer require johannschopplich/kirby-content-translator</code> aus;</p></li><li><p>es fügt den Button <code>content-translator</code> zu <code>site/blueprints/pages/default.yml</code> hinzu;</p></li><li><p>es gibt den Konfigurationsblock unten aus. Füge ihn in <code>config.php</code> neben <code>'languages' =&gt; true</code> ein.</p></li></ul>"},"id":"a0670c67-8598-e952-66f1-dcedb1b2f660","isHidden":false,"type":"list"},{"content":{"code":"'johannschopplich.content-translator' => [\n    'DeepL' => [\n        'apiKey' => env('DEEPL_API_KEY'),\n    ],\n],","language":"php"},"id":"be6d1481-6e9c-bbbb-a504-1dcdcae63a7b","isHidden":false,"type":"code"},{"content":{"text":"<p>Hol dir einen Schlüssel über ein <a href=\"https://www.deepl.com/pro-api\">DeepL-API</a>-Konto. Der kostenlose Tarif umfasst 500.000 Zeichen im Monat, was für die meisten kleinen Websites reicht.</p>"},"id":"ae8c73c0-35e2-a34e-733e-ade2dbef903a","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"4. Schlüssel in .env ablegen, nie in config.php"},"id":"ec92b77b-8558-bed2-da93-ebd8875ee8a0","isHidden":false,"type":"heading"},{"content":{"text":"<p><code>config.php</code> liegt in Git, deshalb kommt der Schlüssel selbst in eine Datei <code>.env</code> im Stammverzeichnis des Projekts. <code>.env</code> wird von Git ignoriert; <code>.env.example</code> ist die eingecheckte Vorlage:</p>"},"id":"37540e69-603e-0c92-03dd-52251423e936","isHidden":false,"type":"text"},{"content":{"code":"cp .env.example .env\n# then edit .env:\nDEEPL_API_KEY=your-key-here","language":"bash"},"id":"8c03196e-22fe-9af2-eb59-06eae3ad2350","isHidden":false,"type":"code"},{"content":{"text":"<p><code>config.php</code> lädt <code>.env</code> mit <code>kirby-helpers</code> (<code>Env::load()</code>), bevor die Optionen zurückgegeben werden. Dadurch funktioniert <code>env('DEEPL_API_KEY')</code>. Ohne <code>.env</code> läuft die Website trotzdem, und <code>env()</code> gibt einfach <code>null</code> zurück.</p>"},"id":"cb5919a2-e207-1149-c77a-9f0e86415fda","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><p><strong>Auf dem Server:</strong> Beide Deploy-Skripte überspringen <code>.env</code>, ein lokaler Schlüssel überschreibt also nie den Live-Schlüssel. Beim SSH-Deploy legst du <code>.env</code> einmal von Hand auf dem Server an (neben <code>index.php</code>). Beim FTP-Deploy führst du <code>./deploy-ftp.sh --with-env</code> aus.</p></li><li><p><strong>Webzugriff:</strong> Kirbys <code>.htaccess</code> sperrt Dotfiles unter Apache. Unter nginx ergänzt du <code>location ~ /\\. { deny all; }</code>. Der lokale Entwicklungsserver (<code>composer start</code>) liefert <code>/.env</code> <em>sehr wohl</em> aus, mach ihn also nicht außerhalb deines Rechners zugänglich.</p></li></ul>"},"id":"d4df7d20-fd6c-7b60-271e-a71587a1460b","isHidden":false,"type":"list"},{"content":{"level":"h2","text":"5. Inhalte übersetzen"},"id":"9be13527-9ef5-c32c-fec5-616971e3d270","isHidden":false,"type":"heading"},{"content":{"text":"<p>Wechsle im Panel die Sprache über die Auswahl oben auf jeder Seite und übersetze von Hand oder klicke, falls installiert, auf <strong>Content Translator</strong>. Denk daran, für jede Seite auch einen übersetzten URL-Slug zu setzen. Wenn du Content Translator nutzt, aktiviere seine Lizenz vor dem Livegang in der System-Ansicht des Panels.</p>"},"id":"1be64af0-fb60-600a-7597-32667fa4f1cc","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"6. Sprache hinzufügen oder entfernen"},"id":"85e85298-3739-4971-9c09-f2299bcc281d","isHidden":false,"type":"heading"},{"content":{"text":"<p><strong>Zum Hinzufügen</strong> kopierst du eine Datei in <code>site/languages/</code>, änderst ihre Werte und übersetzt die Seiten im Panel. Solange eine Seite nicht übersetzt ist, wird die Standardsprache angezeigt.</p>"},"id":"00cf6e1a-219c-47ad-a755-27a9893a6497","isHidden":false,"type":"text"},{"content":{"text":"<p><strong>Zum Entfernen</strong> löschst du ihre Datei in <code>site/languages/</code> und alle Inhaltsdateien, die auf <code>.{code}.txt</code> enden. Ein Kundenprojekt, das nur einige dieser Sprachen braucht, kann das direkt nach dem Klonen erledigen.</p>"},"id":"bd3d714b-73da-407e-a28b-3a55a7f6134c","isHidden":false,"type":"text"}]
+
+----
+
+Pageexcerpt: Wie diese Website in sieben Sprachen läuft und wie du Sprachen hinzufügst, entfernst oder übersetzt.
+
+----
+
+Cardimage: 
+
+----
+
+Herotoggle: false
+
+----
+
+Eyebrow: 
+
+----
+
+Herotitle: 
+
+----
+
+Herodescription: 
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: false
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: Wie dieser Kirby-Starter ohne Übersetzungs-Plugin in sieben Sprachen läuft und wie du Sprachen für ein Kundenprojekt hinzufügst oder entfernst.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: ujheyqzlpqpyj0tt
+
+----
+
+Slug: mehrsprachige-website
