@@ -1,0 +1,127 @@
+# Container for other blocks with its own background and text color, either
+# full width (background edge to edge, content aligned with the page) or as a
+# rounded box at page width. Rendered by site/snippets/blocks/section.php; full
+# width placement is handled by toBlockGroups() (site/plugins/blocks-html) via
+# site/snippets/page-blocks.php.
+#
+# Background settings can't be shared between languages: a block lives inside
+# the page's translated blocks field, so `translate: false` wouldn't apply.
+.swatches: &swatches
+  "#ffffff": White
+  "#f7f7f7": Light gray
+  "#e5e5e5": Gray
+  "#737373": Mid gray
+  "#404040": Dark gray
+  "#262626": Charcoal
+  "#171717": Ink
+  "#000000": Black
+
+name: Section
+icon: box
+preview: fields
+wysiwyg: true
+tabs:
+  content:
+    label: Content
+    icon: text
+    fields:
+      inner:
+        label: Blocks
+        type: blocks
+        # Every block except this one: sections can't be nested. Add new custom
+        # blocks here as well as to blocks.fieldsets in config.php.
+        fieldsets:
+          - heading
+          - text
+          - list
+          - quote
+          - image
+          - gallery
+          - video
+          - line
+          - table
+          - markdown
+          - code
+          - child-pages
+          - cards
+          - buttons
+  design:
+    label: Design
+    icon: palette
+    fields:
+      layout:
+        label: Layout
+        type: toggles
+        default: full
+        required: true
+        options:
+          full: Full width
+          box: Box
+      textAlign:
+        label: Alignment
+        type: toggles
+        default: left
+        required: true
+        options:
+          left: Left
+          center: Center
+          split: Heading beside content
+      textColor:
+        label: Text color
+        type: color
+        options: *swatches
+        help: Leave empty for the default text color.
+      backgroundType:
+        label: Background type
+        type: radio
+        default: color
+        columns: 3
+        options:
+          color: Solid color
+          image: Image
+          video: Video
+      backgroundColor:
+        label: Background color
+        type: color
+        options: *swatches
+        help: Leave empty for none on full width sections, and a light gray surface on boxes.
+        when:
+          backgroundType: color
+      backgroundImage:
+        label: Background image
+        type: files
+        multiple: false
+        query: model.images
+        when:
+          backgroundType: image
+      backgroundVideo:
+        label: Background video
+        type: files
+        multiple: false
+        query: model.videos
+        help: MP4 (H.264), muted loop. Keep it short and light, ideally under 5 MB.
+        uploads:
+          accept: video/mp4,video/webm
+        when:
+          backgroundType: video
+      videoPoster:
+        label: Poster image
+        type: files
+        multiple: false
+        query: model.images
+        help: Shown while the video loads, and instead of it for visitors who prefer reduced motion.
+        when:
+          backgroundType: video
+      overlay:
+        label: Add color overlay
+        type: toggle
+        help: Video and image backgrounds only. Keeps the text readable over the background.
+      overlayColor:
+        label: Overlay color
+        type: color
+        alpha: true
+        options: *swatches
+        default: "#00000066"
+        help: Use the transparency slider, an opaque color hides the background completely.
+        when:
+          overlay: true

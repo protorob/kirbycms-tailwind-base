@@ -1,0 +1,93 @@
+Title: Child pages
+
+----
+
+Text: [{"content":{"text":"<p>Pick a page, and this block shows its listed subpages as a grid of cards. You choose where it goes in the content and how many columns it has (2, 3 or 4). Add or reorder subpages, and the grid follows.</p>"},"id":"0e544e0c-faa4-4d5d-8edd-eb0bfef4baab","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"The same grid, live"},"id":"f8c5ec29-042a-48cb-af54-83f349b4880d","isHidden":false,"type":"heading"},{"content":{"text":"<p>This one points at <a href=\"/@/page/kityrc7n88alxikr\">Custom blocks</a>, so it lists this page and its siblings:</p>"},"id":"19516076-88ea-4ac4-8b35-f8028b4b23d7","isHidden":false,"type":"text"},{"content":{"page":["page://kityrc7n88alxikr"],"columns":"4"},"id":"38182fd9-481d-4985-b5c2-65f84f343c98","isHidden":false,"type":"child-pages"},{"content":{"level":"h2","text":"Where the card content comes from"},"id":"3dfdf1b0-1815-4a9d-a4a9-9b48225ca602","isHidden":false,"type":"heading"},{"content":{"text":"<ul><li><p><strong>Title:</strong> the subpage's title.</p></li><li><p><strong>Text:</strong> its <em>Page excerpt</em>, in the page's sidebar. Nothing shows if it's empty.</p></li><li><p><strong>Image:</strong> its <em>Card image</em>, else its hero background image if its hero is on and set to Image, else a placeholder.</p></li></ul>"},"id":"74f5b087-c6a9-4af9-b72f-d2197f33179a","isHidden":false,"type":"list"},{"content":{"level":"h2","text":"Block or automatic grid?"},"id":"9f5a5cf0-ebd7-48ef-8607-869496b63353","isHidden":false,"type":"heading"},{"content":{"text":"<p>Every page already shows its own subpages as a 3-column grid after its content, through the <em>Display children</em> toggle in its sidebar. Use this block when the cards need to go somewhere else in the content, need a different column count, or come from a different page. <strong>If a page uses this block for its own subpages, turn that toggle off</strong>, or the cards appear twice.</p>"},"id":"ef24e49d-45ed-4a46-94e1-93a02d3a86d2","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: A grid of cards for the subpages of any page you pick.
+
+----
+
+Cardimage: - file://a2mxcrgqwrdzie3x
+
+----
+
+Herotoggle: false
+
+----
+
+Eyebrow: 
+
+----
+
+Herotitle: 
+
+----
+
+Herodescription: 
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: center
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: The Child pages block: pick a page and show its listed subpages as a grid of cards, using each subpage's excerpt and card image.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: b1jol8qlisjd2alw

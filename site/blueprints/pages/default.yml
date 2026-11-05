@@ -20,26 +20,9 @@ tabs:
             template: default
           files:
             type: files
-          cardFields:
-            type: fields
-            fields:
-              pageExcerpt:
-                label: Page excerpt
-                type: textarea
-                buttons: false
-                size: small
-                help: Shown under the title when this page appears in a Child pages block.
-              cardImage:
-                label: Card image
-                type: files
-                max: 1
-                query: page.images
-                translate: false
-                layout: cards
-                image:
-                  ratio: 6/4
-                  cover: true
-                help: Used by the Child pages block. Falls back to the hero background image.
+          displayChildren: sections/display-children
+          navDropdown: sections/nav-dropdown
+          cardFields: sections/card-fields
 
   hero:
     label: Hero

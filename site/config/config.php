@@ -10,12 +10,12 @@ if (is_file(dirname(__DIR__, 2) . '/.env')) {
 }
 
 return [
-	// Disabled while actively adding/removing icons in assets/icons/ during
-	// development: the plugin caches its folder scan keyed by field config
-	// (not by folder contents), so a new SVG never invalidates the cache on
-	// its own — see README's "Site panel defaults".
+	// On, or every icon field re-reads and sanitizes all its SVGs, which makes
+	// Panel saves on pages with Cards blocks take several seconds. The plugin
+	// caches by field config, not folder contents, so after adding an SVG delete
+	// site/cache/<host>/tobimori/ — see README's "Site panel defaults".
 	'tobimori.icon-field' => [
-		'cache' => false
+		'cache' => true
 	],
 
 	// Global block list for every `type: blocks` field. Kirby's default is
@@ -36,6 +36,9 @@ return [
 		'video'    => 'blocks/video',
 
 		'child-pages' => 'blocks/child-pages',
+		'cards'       => 'blocks/cards',
+		'section'     => 'blocks/section',
+		'buttons'     => 'blocks/buttons',
 	],
 
 	// SEO via kirby-helpers: meta tags come from each page's SEO tab (falling

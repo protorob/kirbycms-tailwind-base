@@ -38,10 +38,15 @@ if [[ -d site/languages ]] && find site/languages -maxdepth 1 -name '*.php' -pri
   already_multilang=1
 fi
 
-if find content -type f -regextype posix-extended -regex '.*\.[a-z]{2,3}\.txt$' -print -quit | grep -q .; then
-  echo "content/ already has language-suffixed files (e.g. home.en.txt)."
-  already_multilang=1
-fi
+# An uploaded file's metadata (photo.jpg.txt, next to photo.jpg) also ends in
+# .xxx.txt, so a match only counts when no file with that name sits beside it.
+while IFS= read -r -d '' f; do
+  if [[ ! -e "${f%.txt}" ]]; then
+    echo "content/ already has language-suffixed files (e.g. home.en.txt)."
+    already_multilang=1
+    break
+  fi
+done < <(find content -type f -regextype posix-extended -regex '.*\.[a-z]{2,3}\.txt$' -print0)
 
 if [[ $already_multilang -eq 1 ]]; then
   echo "This site already looks multi-language — aborting to avoid corrupting existing content."
@@ -210,6 +215,12 @@ return [
     'locale'    => '${locale}',
     'name'      => '${name}',
     'url'       => '${url}',
+    // Screen reader labels for the header's menu and breadcrumbs: translate these.
+    'translations' => [
+        'breadcrumbs.label' => 'Breadcrumb',
+        'nav.menu' => 'Menu',
+        'nav.close' => 'Close',
+    ],
 ];
 PHP
   echo "Created site/languages/${code}.php"

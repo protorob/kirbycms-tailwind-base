@@ -22,7 +22,7 @@ $jsonld = [
   ], $crumbs, array_keys($crumbs)),
 ];
 ?>
-<nav aria-label="<?= esc(t('breadcrumbs.label', 'Breadcrumb'), 'attr') ?>" class="text-sm text-neutral-500">
+<nav aria-label="<?= esc(t('breadcrumbs.label', 'Breadcrumb'), 'attr') ?>" class="text-sm text-base-content/70">
   <ol class="flex flex-wrap items-center gap-x-2 gap-y-1">
     <?php foreach ($crumbs as $i => $crumb): ?>
       <li class="flex items-center gap-2">
@@ -30,9 +30,9 @@ $jsonld = [
           <svg class="h-3 w-3 shrink-0" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4.5 2.5 8 6l-3.5 3.5"/></svg>
         <?php endif ?>
         <?php if ($i === $last): ?>
-          <span aria-current="page" class="font-medium text-neutral-800"><?= $crumb->title()->esc() ?></span>
+          <span aria-current="page" class="font-medium text-base-content"><?= $crumb->title()->esc() ?></span>
         <?php else: ?>
-          <a href="<?= $crumb->url() ?>" class="underline-offset-4 hover:text-neutral-800 hover:underline"><?= $crumb->title()->esc() ?></a>
+          <a href="<?= $crumb->url() ?>" class="underline-offset-4 hover:text-base-content hover:underline"><?= $crumb->title()->esc() ?></a>
         <?php endif ?>
       </li>
     <?php endforeach ?>

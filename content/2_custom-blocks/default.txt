@@ -1,0 +1,93 @@
+Title: Custom blocks
+
+----
+
+Text: [{"content":{"level":"h2","text":"Where to find them"},"id":"387e9163-8cf4-4e8b-b29d-af9724b72da1","isHidden":false,"type":"heading"},{"content":{"text":"<p>Open any page in the Panel and press <strong>Add</strong> in its content. These four sit in the same list as Kirby's own blocks (text, heading, image, list and so on), and work with the same drag and drop.</p>"},"id":"3cb8e748-cc75-4a74-a0a2-450b297d8b01","isHidden":false,"type":"text"},{"content":{"text":"<p>Each one is a pair of files, a blueprint in <code>site/blueprints/blocks/</code> and a snippet in <code>site/snippets/blocks/</code>, so they're easy to change for a client project. The cards below come from this page's <em>Display children</em> toggle, not from a block.</p>"},"id":"b1e830a4-822a-4e37-a6b7-295731ad3b6f","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Four blocks this starter adds to Kirby's block editor, each explained on its own page.
+
+----
+
+Cardimage: 
+
+----
+
+Herotoggle: true
+
+----
+
+Eyebrow: Block editor
+
+----
+
+Herotitle: Custom blocks
+
+----
+
+Herodescription: Four blocks this starter adds to Kirby's block editor. Each page below explains one of them and uses it for real, so what you see is what you get.
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: true
+
+----
+
+Heroalign: left
+
+----
+
+Herobackgroundtype: color
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: The Section, Cards, Child pages and Buttons blocks this Kirby starter adds to the block editor, with a live example of each.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: kityrc7n88alxikr

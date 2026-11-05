@@ -87,7 +87,7 @@ Then, before the first commit:
 2. **`package.json`** — no changes needed unless you rename scripts.
 3. **`site/blueprints/site.yml`** and the Panel's Site Settings — set the real site title once you log into the Panel.
 4. **Multi-language (optional)** — run `./setup-languages.sh` and follow the prompts to enable Kirby's multi-language mode and pick which languages to install. Skip it and the site stays single-language, matching this repo as-is. See "Multi-language support" below, or the site's own *Going multilingual* page.
-5. **Demo content** — the homepage hero/body copy and the `content/1_going-multilingual/` page describe this starter itself. Replace the homepage copy (Site Settings → Header for the hero, the Home page for the body) and delete the guide page once you no longer need it.
+5. **Demo content** — the homepage hero/body copy (with its screenshots), the `content/1_going-multilingual/` guide and the `content/2_custom-blocks/` pages describe this starter itself. Replace the homepage copy (Site Settings → Header for the hero, the Home page for the body) and delete those pages once you no longer need them.
 6. **`README.md`** — replace this file's title/intro with the new project's name and description; delete this section and `CLAUDE.md`'s "Starting a new project from this base" pointer if you don't want them carried over (optional — harmless to leave).
 7. Run `composer install && npm install` and start building pages, blueprints, and templates on top of `site/templates/default.php`.
 
@@ -99,25 +99,27 @@ When this base itself improves (a new convention, a fixed gotcha, a better defau
 
 Every site built from this base needs the same chrome — a header CTA, company info, social links, and privacy/cookie policy links — so it's wired in by default instead of being rebuilt per project. It all lives in `site/blueprints/site.yml`, under Panel → Site Settings:
 
-- **Header tab** — an icon/label/URL call-to-action button. Rendered by `site/snippets/cta-button.php`, called from `site/snippets/header.php` as the last item in the desktop nav and always visible next to the hamburger button on mobile (not tucked inside the collapsible menu). Renders nothing if the label or URL is empty.
+- **Header tab** — an icon/label/URL call-to-action button. Rendered by `site/snippets/cta-button.php`, called from `site/snippets/header.php` at the end of the desktop nav, next to the menu button on phones and tablets (hidden there below 360px), and pinned to the bottom of the side panel. Renders nothing if the label or URL is empty.
 - **Company information tab** — a site logo upload (shown in the header in place of the text title, once set), company name/address/phone/email, and a repeatable social links structure (icon + label + URL).
   - **Legal pages** is a repeatable structure (one `page` picker per row), not a fixed pair of fields — add as many legal pages as a project needs (privacy policy, cookie policy, terms of service, imprint, GDPR, etc.), in whatever order they should appear in the footer. Each row just picks a page; the link text is that page's own title.
   - `content/legal/privacy/` and `content/legal/cookie-policy/` are placeholder pages, grouped under an unlisted `content/legal/` parent page (so none of them appear in the main nav). Add more legal pages as further children of `legal/`. Replace their text with the real policies per project, and add them as rows in this tab's Legal pages structure so the footer links appear.
 - `site/snippets/footer.php` and `header.php` render all of the above and degrade cleanly when a field is empty (e.g. no logo yet → falls back to the text title; no social links yet → nothing renders in that row).
 - Icons (CTA and social links) use [`tobimori/kirby-icon-field`](https://github.com/tobimori/kirby-icon-field) (installed via Composer, `type: icon` in the blueprint), reading SVGs from `assets/icons/` (tracked in git, unlike `assets/css`/`assets/js`). A starter set of common platforms ships in that folder (Facebook, Instagram, X, LinkedIn, YouTube, TikTok, WhatsApp, Pinterest) — drop in more `.svg` files there as needed and they show up in the field's picker automatically.
-  - The plugin caches its `assets/icons/` folder scan by default, keyed by the field's config (folder/sprite/include/exclude) rather than the folder's actual contents — so dropping in a new `.svg` won't show up in the Panel until that cache is cleared (delete `site/cache/<host>/tobimori/`) or invalidated some other way. `site/config/config.php` disables this cache (`'tobimori.icon-field' => ['cache' => false]`) so new icons always show up immediately — worth re-enabling (remove that config block) once a project's icon set has stabilized, since it does add a small perf cost on every Panel load of an icon field.
+  - The plugin's cache is on (`'tobimori.icon-field' => ['cache' => true]` in `site/config/config.php`), because without it every icon field re-reads and sanitizes all its SVGs, which makes Panel saves on pages with Cards blocks take several seconds. It's keyed by the field's config (folder/sprite/include/exclude) rather than the folder's contents, so **after adding an `.svg`, delete `site/cache/<host>/tobimori/`** or it won't show up in the picker.
+  - The Cards block has its own set: the Lucide line icons in `assets/icons/features/` (license alongside them). Add more SVGs there as a project needs them.
 
 ### URL fields use Kirby's `link` field
 
-`ctaUrl`, `heroButtons.url`, and `social.url` are all `type: link` (not `type: url`), restricted to `options: [url, email, tel, anchor]`. Kirby's plain `url` field only validates `http(s)://`/`ftp://` values, so it rejected `mailto:`/`tel:` links outright — the `link` field gives editors a type-aware picker (URL / Email / Tel / Anchor) and validates each type correctly. The stored value already comes back scheme-prefixed (`mailto:...`, `tel:...`, `https://...`, `#...`), so templates use it directly as `href` with no extra resolution step — just `esc($field, 'attr')` since it lands in an HTML attribute.
+`ctaUrl` and `social.url` are `type: link` (not `type: url`), restricted to `options: [url, email, tel, anchor]`. Buttons (`fields/buttons.yml`, used by the hero and the Buttons block) also allow `page`, see below. Kirby's plain `url` field only validates `http(s)://`/`ftp://` values, so it rejected `mailto:`/`tel:` links outright — the `link` field gives editors a type-aware picker (URL / Email / Tel / Anchor) and validates each type correctly. The stored value already comes back scheme-prefixed (`mailto:...`, `tel:...`, `https://...`, `#...`), so templates use it directly as `href` with no extra resolution step — just `esc($field, 'attr')` since it lands in an HTML attribute.
 
-The `page`/`file` options are deliberately excluded here: those store an unresolved `page://uuid`/`file://uuid` reference rather than a ready-to-use href, which would need a small resolver added to `cta-button.php`/`hero.php`/`footer.php` before it's usable. Add them (and the resolver) if a future need for internal-page or file CTAs comes up.
+The `page`/`file` options are excluded from `ctaUrl` and `social.url`: those store an unresolved `page://uuid`/`file://uuid` reference rather than a ready-to-use href, which `cta-button.php`/`footer.php` don't resolve. `site/snippets/buttons.php` does resolve `page://` links, to the page's URL in the current language, so copy that if internal-page CTAs are needed elsewhere.
 
 ## Navigation and breadcrumbs
 
-- **Desktop nav** — `header.php` lists `$site->children()->listed()`. A page with listed children gets a CSS-only dropdown (shown on hover or keyboard focus via `group-focus-within`; `invisible` keeps the hidden links out of the tab order until then). One level deep only. `#site-header` is `relative z-40` so the dropdowns stay above `<main>`, whose fade-in animation creates its own stacking context.
-- **Mobile menu** — there's no hover on touch screens, so children are always listed, indented under their parent.
-- **Breadcrumbs** — `site/snippets/breadcrumbs.php` renders Home › Parent › Current on any nested page (it's skipped on top-level pages). It's an accessible `<nav aria-label>` with an ordered list, and it also outputs schema.org `BreadcrumbList` JSON-LD for search engines. Called from `default.php`.
+- **Desktop nav** (from `lg`, 1024px) — `header.php` lists `$site->children()->listed()`. A page with listed children gets a CSS-only daisyUI `dropdown dropdown-hover` (opens on hover or keyboard focus, no JS), where each row shows the child's Card image and Page excerpt. One level deep only, and capped with `max-h` plus scrolling for long lists. `#site-header` is `relative z-40` so the dropdowns stay above `<main>`, whose fade-in animation creates its own stacking context.
+- **Show subpages in main menu** — a per-page toggle (`navDropdown`, `sections/nav-dropdown.yml`, in the page's sidebar). Off makes a top-level page a plain menu link, on desktop and in the side panel. It's read with `toBool(true)`, so pages saved before the field existed keep their dropdown.
+- **Side panel** (below `lg`) — the menu button opens a native `<dialog id="mobile-menu">` with `showModal()` (`src/main.js`, styled by `.mobile-panel` in `main.css`). Esc, the backdrop and the close button all close it, and page scrolling is locked behind it. It has the logo, language dropdown and close button on top, the scrolling page list (children always listed, indented, as there's no hover on touch screens) and the CTA pinned at the bottom.
+- **Breadcrumbs** — `site/snippets/breadcrumbs.php` renders Home › Parent › Current on any nested page (it's skipped on top-level pages), below the hero when there is one, otherwise above the page title. It's an accessible `<nav aria-label>` with an ordered list, and it also outputs schema.org `BreadcrumbList` JSON-LD for search engines. Called from `default.php`.
 
 ## Hero sections
 
@@ -126,10 +128,11 @@ The hero banner's fields (eyebrow, title, description, buttons, background) live
 - **Homepage** — `site/blueprints/site.yml`'s Header tab includes the group unconditionally (`hero: extends: fields/hero`). `default.php` renders it via `snippet('hero', ['model' => $site])` whenever `$page->isHomePage()`.
 - **Any other page** — `site/blueprints/pages/default.yml` has a Hero tab with a `heroToggle` toggle field, then the same group with `when: heroToggle: true`. Kirby's `group` field type propagates a `when:` set on the group to every field inside it automatically, so the whole hero only shows once the toggle is on. `default.php` renders it via `snippet('hero', ['model' => $page])` when the toggle is on, and skips the plain `<h1>` page-title heading in that case (the hero's own title stands in for it, avoiding two `<h1>`s on one page). Any new page blueprint added later (services, portfolio, blog, etc.) should copy this Hero tab and toggle pattern.
 - The background-image field queries `model.images` rather than a hardcoded `site.images`/`page.images` — `model` is a binding Kirby always provides pointing at whichever model a blueprint query runs against (`ModelWithContent::query()`), so the one fragment scopes correctly to the site's own files or a specific page's own files depending on where it's used.
-- **Fields**: eyebrow, title, description, an overall hero text color, and a repeatable buttons structure (icon + label + link + per-button background color + text color). Button links use Kirby's `link` field restricted to `[url, email, tel, anchor]` — the stored value comes back scheme-prefixed (`mailto:...`, `tel:...`, `https://...`, `#...`), so `hero.php` uses it directly as `href` with `esc($field, 'attr')`. `page`/`file` options are excluded on purpose, since they store an unresolved `page://uuid`/`file://uuid` reference that would need a resolver first.
+- **Fields**: eyebrow, title, description, an overall hero text color, and a repeatable buttons structure (icon + label + link + per-button background color + text color). The buttons are shared with the Buttons block: the fields are `site/blueprints/fields/buttons.yml` (`extends: fields/buttons`) and the markup is `site/snippets/buttons.php`. Links can go to a page, URL, email, phone number or anchor.
 - **Layout toggle**: "Full width" vs "Contained" (`heroFullWidth`) — contained shows the hero as a rounded, inset card; full width bleeds it edge-to-edge with square corners, flush against the header.
+- **Text alignment**: Center (default), Left or Right (`heroAlign`). Left and right use the same container as the header, so a full width hero lines up with the logo and the menu; center is a narrower centered column. Eyebrow, title, description and buttons all follow it. A hero saved before the field existed renders centered.
 - **Background**: a radio picks Image or Solid color; the relevant fields (image upload, "add color overlay" toggle + overlay color, or background color) appear conditionally via blueprint `when:` — each condition is a single exact-value match, since Kirby's `when` only supports "and" logic natively (no plugin needed here).
-- Color fields use Kirby's [color field](https://getkirby.com/docs/reference/panel/fields/color) with a shared set of swatches (a YAML anchor `&heroSwatches` at the top of `fields/hero.yml`) matching this base's default neutral palette — update those hex values once a project defines its own brand colors in `src/main.css`'s `@theme` block.
+- Color fields use Kirby's [color field](https://getkirby.com/docs/reference/panel/fields/color) with a shared set of swatches (a YAML anchor `&heroSwatches` at the top of `fields/hero.yml`) matching this base's default neutral palette — update those hex values (and the ones in `blocks/section.yml`) once a project defines its own brand colors in `src/main.css`'s daisyUI theme.
 - Renders nothing if eyebrow/title/description/buttons are all empty — a page with the toggle on but no hero content shows nothing extra (and no `<h1>` at all, so fill in at least a title).
 - Colors are applied via inline `style` attributes (not Tailwind classes) since they're arbitrary values chosen at runtime in the Panel, not known at Tailwind's build time. Each dynamic value is escaped once with `esc($value, 'attr')` (the attribute-embedding context) — escaping with `'css'` first and `'attr'` again double-encodes and corrupts the style string.
 
@@ -137,8 +140,7 @@ The hero banner's fields (eyebrow, title, description, buttons, background) live
 
 This base ships single-language by default, but is multi-language-ready. Everything below renders nothing (or falls back to English) until Kirby's multi-language mode is on, so it has no visual effect today:
 
-- **Desktop:** `site/snippets/language-switcher.php` is a dropdown pill next to the CTA button. Closed, it shows the current language code; open, it lists the full language names. Toggle/close logic (click outside, focus leaving, <kbd>Esc</kbd>) lives in `src/main.js`. It takes the same `$class` sizes as `cta-button.php`, so both pills match in height.
-- **Mobile:** `site/snippets/language-list.php` is a plain row of language names at the bottom of the mobile menu. It isn't the dropdown because the menu's `overflow-hidden` (needed for its collapse animation) would clip it, and the menu is already open anyway.
+- **Switcher:** `site/snippets/language-switcher.php` is a daisyUI dropdown, in the desktop header and in the top row of the mobile side panel (smaller, via its `$size` param). Closed, it shows the current language code; open, it lists the full language names. It uses daisyUI's focus method, so no JS: it closes on an outside click or when focus leaves.
 - **`<head>`:** `<html lang>` follows the current language, and every page gets `<link rel="alternate" hreflang>` tags for its other language versions plus `x-default`.
 
 The site itself has a *Going multilingual* page (`content/1_going-multilingual/`) that walks an editor/developer through the steps below, including DeepL and `.env`.
@@ -153,7 +155,7 @@ To turn it on for a new project, run `./setup-languages.sh` right after cloning 
    - Adds the `content-translator` button to `site/blueprints/pages/default.yml`'s `buttons:` list (skipped with a manual instruction if that file already defines `buttons:`).
    - Reminds you to activate a license in the Panel's System view before going live.
 3. Print the lines to add to `site/config/config.php`: `'languages' => true` plus the content-translator config from step 2, if set up. **This base already ships a `config.php`, so the script never writes to it — add those lines inside its `return [ ... ]` array yourself.** (It only creates the file from scratch if it's missing.)
-4. Create one `site/languages/{code}.php` file per selected language.
+4. Create one `site/languages/{code}.php` file per selected language, with English screen reader labels for the menu and breadcrumbs (`nav.menu`, `nav.close`, `breadcrumbs.label`) to translate.
 5. Migrate every un-suffixed `.txt` file under `content/` into per-language copies (e.g. `home.en.txt`, `home.es.txt`) — discovered dynamically at run time (`find content -name '*.txt'`), not a fixed list, so it covers whatever pages exist at the time: the base's own defaults (`site.txt`, `home/home.txt`, `error/error.txt`, and the `legal/` pages' `default.txt` files) plus anything you've added on top. The non-default language copies start as duplicates of the default and need translating via the Panel (or via content-translator, if installed).
 
 **Only run it on a still-single-language site** — it's meant for right after cloning, before or after adding content, but before turning on multi-language mode some other way. Before touching anything, it checks for three signs that the site is already multi-language — `site/config/config.php` already has `'languages' => true`, `site/languages/` already has language files, or `content/` already has a language-suffixed file like `home.en.txt` — and aborts with no changes if any of them are true, since re-running it against an already-migrated site would silently orphan the existing per-language content files (the discovery step only picks up un-suffixed files, so a second run finds nothing to migrate — but the safety check exists in case that assumption is ever violated, e.g. an un-suffixed file added back manually after migration).
@@ -174,16 +176,22 @@ Loading is handled by `kirby-helpers`: `config.php` calls `Env::load()` at the t
 
 ## Default page content
 
-`site/blueprints/pages/default.yml`'s `text` field is a `blocks` field (Kirby's visual block editor — text, heading, image, gallery, video, quote, list, table, line, markdown, code, plus the custom Child pages block below), not a plain textarea/KirbyText field. `site/templates/default.php` renders it with `$page->text()->toBlocksHtml()`, wrapped in the same `.prose` container as before, so `@tailwindcss/typography` still styles whatever the blocks produce.
+`site/blueprints/pages/default.yml`'s `text` field is a `blocks` field (Kirby's visual block editor — text, heading, image, gallery, video, quote, list, table, line, markdown, code, plus the custom Child pages, Cards, Section and Buttons blocks below), not a plain textarea/KirbyText field. `site/templates/default.php` renders it through `site/snippets/page-blocks.php`, which puts ordinary blocks inside `<div class="content">` and full width Sections outside the page container (see "Section block"). The `.content` rules in `src/main.css` style the core blocks and only target its direct children, so custom blocks keep their own styles with no opt-out class. Text blocks are capped at ~68 characters per line; images, galleries, videos and custom blocks use the full width. This replaces `@tailwindcss/typography`.
 
-`toBlocksHtml()` is a field method from the small custom plugin `site/plugins/blocks-html/`. It's `->toBlocks()->toHtml()` plus one fix: when an editor links to another page or file in the block editor, Kirby stores the link as a permalink (`/@/page/<uuid>`), and its core block snippets output that as-is. Kirby's `@/page/...` route only resolves UUIDs already in its UUID cache, so those links 404 on a fresh cache (e.g. right after a deploy). The method runs Kirby's `permalinksToUrls()` over the output, which looks the UUID up properly and turns it into the real URL. It skips that step when there are no permalinks. **Use `toBlocksHtml()` instead of `toBlocks()->toHtml()` in any new template.**
+`toBlocksHtml()` is a field method from the small custom plugin `site/plugins/blocks-html/`. It's `->toBlocks()->toHtml()` plus one fix: when an editor links to another page or file in the block editor, Kirby stores the link as a permalink (`/@/page/<uuid>`), and its core block snippets output that as-is. Kirby's `@/page/...` route only resolves UUIDs already in its UUID cache, so those links 404 on a fresh cache (e.g. right after a deploy). The method runs Kirby's `permalinksToUrls()` over the output, which looks the UUID up properly and turns it into the real URL. It skips that step when there are no permalinks. **Use `toBlocksHtml()` instead of `toBlocks()->toHtml()` in any new template** — or `toBlockGroups()`, its sibling that splits the output for templates that can place full width Sections (`snippets/page-blocks.php` does this for you).
 
 This is the field editors see on any page using the default blueprint — including the homepage's own body content below the hero (the hero itself is unrelated, driven by its own fields on `$site`, see "Hero sections" above).
 
-The Content tab's sidebar also has two fields used when the page shows up as a card in a Child pages block:
+The Content tab's sidebar also has two toggles, **Display children** (below) and **Show subpages in main menu** (see "Navigation and breadcrumbs"), and two fields used when the page shows up as a card:
 
 - **Page excerpt** (`pageExcerpt`) — a short plain-text summary shown under the card title.
-- **Card image** (`cardImage`) — the page's featured image, previewed at 6/4 in the Panel.
+- **Card image** (`cardImage`) — the page's featured image, previewed at 6/4 in the Panel. Also the thumbnail in the desktop nav dropdown.
+
+These come from the fragments in `site/blueprints/sections/` (`display-children.yml`, `nav-dropdown.yml`, `card-fields.yml`); any new page blueprint should include them.
+
+### Automatic child cards
+
+A page with listed subpages shows them as a 3-column grid of cards after its content (`snippets/child-cards.php`), unless its **Display children** toggle (`displayChildren`) is off. It's read with `toBool(true)`, so pages saved before the field existed show their cards. **If a page places its cards with a Child pages block, turn the toggle off, or they render twice.**
 
 ### Child pages block
 
@@ -192,9 +200,31 @@ A custom block: pick a page and it shows that page's listed subpages as a grid o
 - **In the Panel** the block appears as a compact bar summarizing its settings (e.g. "Child pages · Services · 3 columns"); clicking it opens its fields in the drawer. It deliberately doesn't use `preview: fields`, because inline the selected page is a link and clicking it would navigate away from the page being edited.
 - **Columns:** 2, 3 or 4 (default 2). On phones the cards always stack in one column; 3 and 4 columns only kick in on wide screens (`lg:`, 1024px+), and tablets get 2.
 - **Card title:** the subpage's title. **Card text:** its Page excerpt (nothing if empty).
-- **Card image** (3:2), in this order: the subpage's Card image; otherwise its hero background image, but only if its hero is on and set to "Image" (otherwise those fields are hidden in the Panel, so a leftover image would be invisible to editors); otherwise no image. Served as cropped `srcset` sizes, lazy-loaded, with `alt=""` since the title is the link text.
-- The whole card is one link, and the image zooms slightly on hover. The grid has `not-prose` so the `.prose` wrapper in `default.php` doesn't restyle it.
-- **Files:** `site/blueprints/blocks/child-pages.yml` (Panel form), `site/snippets/blocks/child-pages.php` (markup), and the `blocks.fieldsets` list in `site/config/config.php`. That list makes the block available in every blocks field, but it replaces Kirby's default list, so it repeats the core blocks too. Add any future custom block there as well.
+- **Card image** (3:2), in this order: the subpage's Card image; otherwise its hero background image, but only if its hero is on and set to "Image" (otherwise those fields are hidden in the Panel, so a leftover image would be invisible to editors); otherwise a placeholder (`snippets/placeholder.php`). Served as cropped `srcset` sizes, lazy-loaded, with `alt=""` since the title is the link text.
+- The whole card is one link, and the image zooms slightly on hover. The card itself is `snippets/page-card.php`, shared with the automatic grid.
+- **Files:** `site/blueprints/blocks/child-pages.yml` (Panel form), `site/snippets/blocks/child-pages.php` (markup), and the `blocks.fieldsets` list in `site/config/config.php`. That list makes the block available in every blocks field, but it replaces Kirby's default list, so it repeats the core blocks too. Add any future custom block there as well, and to the Section block's `inner` list if it should be nestable.
+
+### Cards block
+
+A grid of hand-written cards: `site/blueprints/blocks/cards.yml` + `site/snippets/blocks/cards.php`.
+
+- **Columns** are set separately for desktop (1–6), tablet (1–4) and mobile (1–2).
+- **Each card** has an icon (from `assets/icons/features/`, via `snippets/feature-icon.php`) or an image (3:2, placeholder if none picked), plus a title and rich text.
+- It has no background of its own: put it in a Section for that. Cards keep their own surface and text color, so they stay readable on any Section background.
+
+### Section block
+
+A container for other blocks with its own background: `site/blueprints/blocks/section.yml` + `site/snippets/blocks/section.php`. It can hold any block except another Section.
+
+- **Layout:** *Full width* (the background reaches the screen edges, the content stays aligned with the page) or *Box* (a rounded surface at page width).
+- **Alignment:** *Left*, *Center* (the opening heading becomes display sized and an h3 right after it a lead line) or *Heading beside content* (from `lg`, an opening h2 on the left third and everything else on the right two thirds).
+- **Background:** a solid color, an image or a muted looping video (with a poster, which replaces the video under `prefers-reduced-motion`), with an optional color overlay for images and videos. **Text color** is optional too.
+- **How full width works:** a block inside a `max-w-site` container can't escape it, so `default.php` renders blocks through `snippets/page-blocks.php`. It uses `$page->text()->toBlockGroups()` (`site/plugins/blocks-html/`), which splits the page into runs of ordinary blocks, each in the container, with full width Sections between them. Anywhere else (a plain `toBlocksHtml()`) a Section renders as a box. Any new template that wants full width Sections should call `snippet('page-blocks', ...)` too.
+- Design settings live inside the block, so on a multi-language site they're set per language.
+
+### Buttons block
+
+One or more call-to-action buttons anywhere in the content: `site/blueprints/blocks/buttons.yml` + `site/snippets/blocks/buttons.php`. It uses the same fields and markup as the hero's buttons (`fields/buttons.yml`, `snippets/buttons.php`). Buttons are left aligned on the page and centered inside a Section set to Center (`.block-buttons` in `main.css`). Colors feed daisyUI's `--btn-color`/`--btn-fg`, so hover shades are derived from them.
 
 ## SEO: meta tags, sitemap and robots.txt
 
@@ -225,10 +255,18 @@ npm run dev     # watch mode, rebuilds on changes to src/, templates, snippets
 npm run build   # production build → assets/css/ and assets/js/
 ```
 
-- `src/main.css` — Tailwind entry point, `@theme` customizations, custom CSS
-- `src/main.js` — entry point for JS behavior (mobile menu, desktop language dropdown)
+- `src/main.css` — Tailwind and daisyUI entry point, the `monochrome` theme, `@theme`, type roles (`type-display`, `type-title`, …), `.content` block styles, Section and side panel styles
+- `src/main.js` — entry point for JS behavior (the mobile side panel)
 - `site/snippets/header.php` / `site/snippets/footer.php` — shared page chrome, styled with Tailwind utility classes
 - `site/templates/default.php` — default page template
+
+### daisyUI
+
+[daisyUI 5](https://daisyui.com) is a dev dependency, CSS only, loaded with `@plugin "daisyui"` in `main.css`.
+
+- **Theming:** the built-in themes are off, and `main.css` defines one theme, `monochrome` (neutral grays, 0.25rem corners). To brand a client project, change its values there. Use its tokens in templates (`bg-base-100`, `text-base-content`, `border-base-300`, `btn-primary`), not Tailwind's `neutral-*`, so a new theme applies everywhere. Hero and Section color swatches are plain hex values in `fields/hero.yml` and `blocks/section.yml`: keep them in sync.
+- **Page width:** the container is `max-w-site mx-auto px-4 lg:px-8`, with `--container-site: 90rem` (1440px) in `@theme`. Change it there, not per template.
+- **Class scanning:** `main.css` uses `source(none)` and scans only `site/**/*.php` and `src/**/*.js`, because daisyUI emits a whole component when its name appears as *any* word in a scanned file. For the same reason its `exclude:` list drops components whose names are ordinary words (`hero`, `footer`, `list`, `tab`, `toggle`, …). **To use an excluded component, remove it from `exclude:` first, or its classes silently do nothing.**
 
 ## Page transitions
 
@@ -339,20 +377,22 @@ Unlike the SSH deploy, `vendor/`, `kirby/` and `site/plugins/` **are** uploaded,
 ## Project structure
 
 ```
-content/        ← pages and uploaded files (includes legal/ placeholders and the 1_going-multilingual/ guide)
+content/        ← pages and uploaded files (includes legal/ placeholders, the 1_going-multilingual/ guide and the 2_custom-blocks/ pages)
 src/            ← Tailwind CSS + JS source (compiles to assets/)
-assets/icons/   ← social icon SVGs for the icon field (tracked in git)
+assets/icons/   ← social icon SVGs for the icon field, features/ for the Cards block (tracked in git)
 site/
   blueprints/
-    blocks/     ← custom blocks (child-pages.yml)
-    fields/     ← reusable field fragments (hero.yml), pulled in via `extends:`
+    blocks/     ← custom blocks (child-pages.yml, cards.yml, section.yml, buttons.yml)
+    fields/     ← reusable field fragments (hero.yml, buttons.yml), pulled in via `extends:`
+    sections/   ← sidebar fragments (display-children, nav-dropdown, card-fields)
     pages/      ← page blueprints (default.yml has the Content + Hero + SEO tabs)
     site.yml    ← Header/Company info/SEO tabs (site-wide hero, CTA, socials, legal pages, SEO defaults)
   config/       ← config.php (plugins, SEO, block list; secrets come from .env)
   plugins/      ← custom plugins (blocks-html/, committed) and composer-managed ones (gitignored)
   templates/    ← PHP templates
   snippets/     ← reusable template partials (header, footer, hero, cta-button, breadcrumbs,
-                  language-switcher, language-list, blocks/child-pages)
+                  language-switcher, buttons, page-blocks, page-card, child-cards, placeholder,
+                  feature-icon, blocks/child-pages, blocks/cards, blocks/section, blocks/buttons)
 ```
 
 ## Notes

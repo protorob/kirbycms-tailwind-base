@@ -1,0 +1,16 @@
+# Whether this page's listed children appear in the main menu (desktop
+# dropdown + indented list in the mobile menu). Pulled into the sidebar of
+# every blueprint that can have children via `navDropdown: sections/nav-dropdown`.
+# header.php reads it with toBool(true), so pages saved before this field
+# existed keep their dropdown.
+type: fields
+fields:
+  navDropdown:
+    label: Show subpages in main menu
+    type: toggle
+    default: true
+    translate: false
+    text:
+      - "Off"
+      - "On"
+    help: Only applies to top-level pages. Off makes this a plain menu link.

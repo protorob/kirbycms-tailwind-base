@@ -1,0 +1,22 @@
+# Card excerpt/image used by site/snippets/page-card.php (the automatic child
+# cards and the Child pages block). Pulled into every page blueprint's
+# sidebar via `cardFields: sections/card-fields`.
+type: fields
+fields:
+  pageExcerpt:
+    label: Page excerpt
+    type: textarea
+    buttons: false
+    size: small
+    help: Shown under the title when this page appears as a card.
+  cardImage:
+    label: Card image
+    type: files
+    max: 1
+    query: page.images
+    translate: false
+    layout: cards
+    image:
+      ratio: 6/4
+      cover: true
+    help: Used when this page appears as a card. Falls back to the hero background image, then a placeholder.

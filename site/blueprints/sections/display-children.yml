@@ -1,0 +1,16 @@
+# Whether the template adds its automatic grid of cards for this page's listed
+# children (site/snippets/child-cards.php). Pulled into the sidebar of every
+# blueprint that can have children via `displayChildren: sections/display-children`.
+# Templates read it with toBool(true), so pages saved before this field existed
+# keep their cards.
+type: fields
+fields:
+  displayChildren:
+    label: Display children
+    type: toggle
+    default: true
+    translate: false
+    text:
+      - "Off"
+      - "On"
+    help: Adds a grid of cards for the listed subpages after the content. Turn it off to place them yourself with a Child pages block.

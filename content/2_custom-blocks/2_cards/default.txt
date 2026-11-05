@@ -1,0 +1,93 @@
+Title: Cards
+
+----
+
+Text: [{"content":{"text":"<p>A grid of hand-written cards, for lists of features, services, reasons or steps that deserve more room than bullet points. Each card has an icon or an image, a title and some text.</p>"},"id":"9a75cb8f-b71d-4e6a-9e33-85bbf07e5c4e","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"With icons"},"id":"ca0ad109-fe72-443a-ac7e-c4280e2db2d2","isHidden":false,"type":"heading"},{"content":{"text":"<p>Icons are the Lucide line icons in <code>assets/icons/features/</code>. Add more SVGs to that folder to get them in the picker, then delete <code>site/cache/&lt;host&gt;/tobimori/</code>, or the picker won't see them.</p>"},"id":"3d8cc428-dfdc-4bde-99a4-f019e73c4f7d","isHidden":false,"type":"text"},{"content":{"columnsdesktop":"3","columnstablet":"2","columnsmobile":"1","cards":[{"media":"icon","icon":"layout-template.svg","photo":[],"title":"Columns per screen size","text":"<p>Set separately for desktop (1 to 6), tablet (1 to 4) and mobile (1 or 2).</p>"},{"media":"icon","icon":"pen-line.svg","photo":[],"title":"Rich text","text":"<p>Bold, italic, links and bullet lists are all available in the card text.</p>"},{"media":"icon","icon":"palette.svg","photo":[],"title":"Theme colors","text":"<p>Cards use the daisyUI theme, so they change along with it.</p>"}]},"id":"1c0acc1b-8389-413a-bf29-f183085f2d14","isHidden":false,"type":"cards"},{"content":{"level":"h2","text":"With images"},"id":"87f0b477-55fd-4831-989f-1fd5d7d31291","isHidden":false,"type":"heading"},{"content":{"text":"<p>Switch a card to <strong>Image</strong> and pick a file from the page. Images are cropped to 3:2 and served at the right size for the column width. A card with no image picked yet shows a placeholder, like the last one here.</p>"},"id":"524954eb-1460-4734-8939-e026b2965fd2","isHidden":false,"type":"text"},{"content":{"columnsdesktop":"3","columnstablet":"2","columnsmobile":"1","cards":[{"media":"photo","icon":"","photo":["file://rjcbatk9niuhc9gt"],"title":"Desktop menu","text":"<p>A screenshot of this site's dropdown menu.</p>"},{"media":"photo","icon":"","photo":["file://a0mcoiuejw046qqg"],"title":"Side panel","text":"<p>A screenshot of the menu on phones and tablets.</p>"},{"media":"photo","icon":"","photo":[],"title":"No image yet","text":"<p>This card has no image picked.</p>"}]},"id":"6ec1cd8a-e8fb-40ac-b534-335185bb4816","isHidden":false,"type":"cards"},{"content":{"level":"h2","text":"On a background"},"id":"ca949074-3e27-447c-a6f2-2f9d79210372","isHidden":false,"type":"heading"},{"content":{"text":"<p>Cards have no background settings of their own. Put them in a Section for that. They keep their own surface and text color, so they stay readable on anything.</p>"},"id":"d86a7695-1e03-4a02-8013-8d24fd51d20d","isHidden":false,"type":"text"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"Four columns inside a dark Section\"},\"id\":\"bd19bf12-dbb3-478a-9c1a-b1593817a6de\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"columnsdesktop\":\"4\",\"columnstablet\":\"2\",\"columnsmobile\":\"1\",\"cards\":[{\"media\":\"icon\",\"icon\":\"target.svg\",\"photo\":[],\"title\":\"One\",\"text\":\"<p>Four on desktop.</p>\"},{\"media\":\"icon\",\"icon\":\"layers.svg\",\"photo\":[],\"title\":\"Two\",\"text\":\"<p>Two on tablets.</p>\"},{\"media\":\"icon\",\"icon\":\"shapes.svg\",\"photo\":[],\"title\":\"Three\",\"text\":\"<p>One on phones.</p>\"},{\"media\":\"icon\",\"icon\":\"sparkles.svg\",\"photo\":[],\"title\":\"Four\",\"text\":\"<p>All set in the block.</p>\"}]},\"id\":\"d2e05de6-a01e-4efd-94d4-29c7ba6ca9d3\",\"isHidden\":false,\"type\":\"cards\"}]","layout":"full","textalign":"left","textcolor":"#ffffff","backgroundtype":"color","backgroundcolor":"#171717","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"621a2205-07e5-4cbe-88d1-da2402688a03","isHidden":false,"type":"section"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: A grid of cards with an icon or an image, and columns you set per screen size.
+
+----
+
+Cardimage: - file://6ipfudttceajsvyd
+
+----
+
+Herotoggle: false
+
+----
+
+Eyebrow: 
+
+----
+
+Herotitle: 
+
+----
+
+Herodescription: 
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: center
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: The Cards block: a grid of cards with an icon or image, a title and text, with column counts set separately for desktop, tablet and mobile.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: 68fah4muc0jpqlll

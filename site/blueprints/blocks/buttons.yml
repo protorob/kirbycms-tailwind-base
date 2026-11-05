@@ -1,0 +1,10 @@
+# One or more call-to-action buttons, the same as the hero's. Left aligned on
+# the page; centered inside a Section set to Center. Rendered by
+# site/snippets/blocks/buttons.php.
+name: Buttons
+icon: url
+label: "{{ buttons.0.label }}"
+fields:
+  buttons:
+    extends: fields/buttons
+    label: Buttons

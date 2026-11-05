@@ -18,6 +18,18 @@ if (
 }
 
 $fullWidth       = $model->heroFullWidth()->toBool();
+
+// Full class strings per alignment (Tailwind's scan needs to see them whole).
+// Left and right use the same container as the header, so a full width hero
+// lines up with the logo and the menu; center is a narrower centered column.
+// An empty or unknown value (a hero saved before the field existed) is center.
+$alignments = [
+  'center' => ['box' => 'max-w-5xl mx-auto px-4 sm:px-12 text-center', 'title' => '', 'text' => 'mx-auto', 'buttons' => 'justify-center'],
+  'left'   => ['box' => 'max-w-site mx-auto px-4 lg:px-8 text-left', 'title' => 'max-w-5xl', 'text' => '', 'buttons' => 'justify-start'],
+  'right'  => ['box' => 'max-w-site mx-auto px-4 lg:px-8 text-right', 'title' => 'max-w-5xl ml-auto', 'text' => 'ml-auto', 'buttons' => 'justify-end'],
+];
+$align = $alignments[$model->heroAlign()->or('center')->value()] ?? $alignments['center'];
+
 $backgroundType  = $model->heroBackgroundType()->or('image')->value();
 $backgroundImage = $model->heroBackgroundImage()->toFile();
 $hasOverlay      = $backgroundType === 'image' && $model->heroImageOverlay()->toBool();
@@ -36,41 +48,28 @@ $textStyle = $model->heroTextColor()->isNotEmpty()
   ? 'color: ' . esc($model->heroTextColor(), 'attr') . ';'
   : '';
 ?>
-<section class="<?= $fullWidth ? '' : 'max-w-6xl mx-auto px-4 pt-3' ?>">
-  <div class="relative overflow-hidden <?= $fullWidth ? '' : 'rounded-xl' ?>" style="<?= $heroStyle ?>">
+<section class="<?= $fullWidth ? '' : 'max-w-site mx-auto px-4 lg:px-8 pt-3' ?>">
+  <div class="relative overflow-hidden <?= $fullWidth ? '' : 'rounded-box' ?>" style="<?= $heroStyle ?>">
     <?php if ($hasOverlay && $model->heroOverlayColor()->isNotEmpty()): ?>
       <div class="absolute inset-0" style="background-color: <?= esc($model->heroOverlayColor(), 'attr') ?>;"></div>
     <?php endif ?>
 
-    <div class="relative max-w-5xl mx-auto px-4 sm:px-12 py-10 sm:py-20 text-center" style="<?= $textStyle ?>">
+    <div class="relative py-10 sm:py-20 <?= $align['box'] ?>" style="<?= $textStyle ?>">
       <?php if ($eyebrow->isNotEmpty()): ?>
-        <p class="text-sm font-medium uppercase tracking-wide opacity-70"><?= $eyebrow->esc() ?></p>
+        <p class="type-label opacity-70"><?= $eyebrow->esc() ?></p>
       <?php endif ?>
 
       <?php if ($heroTitle->isNotEmpty()): ?>
-        <h1 class="mt-3 text-4xl sm:text-5xl font-semibold tracking-tight"><?= $heroTitle->esc() ?></h1>
+        <h1 class="mt-4 type-display <?= $align['title'] ?>"><?= $heroTitle->esc() ?></h1>
       <?php endif ?>
 
       <?php if ($heroDescription->isNotEmpty()): ?>
-        <p class="mt-4 text-lg opacity-80 max-w-2xl mx-auto [&_a]:underline"><?= $heroDescription->kti() ?></p>
+        <p class="mt-6 text-lg sm:text-xl opacity-80 max-w-2xl <?= $align['text'] ?> text-pretty [&_a]:underline"><?= $heroDescription->kti() ?></p>
       <?php endif ?>
 
       <?php if ($heroButtons->isNotEmpty()): ?>
-        <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
-          <?php foreach ($heroButtons as $button): ?>
-            <?php
-            $btnColor     = $button->color()->or('#171717');
-            $btnTextColor = $button->textColor()->or('#ffffff');
-            ?>
-            <a href="<?= esc($button->url(), 'attr') ?>"
-               style="background-color: <?= esc($btnColor, 'attr') ?>; color: <?= esc($btnTextColor, 'attr') ?>;"
-               class="inline-flex items-center gap-2 font-medium rounded-full px-5 py-2.5 hover:opacity-90 transition-opacity [&>svg]:h-4 [&>svg]:w-4 [&>svg]:fill-current">
-              <?php if ($button->icon()->isNotEmpty()): ?>
-                <?= svg('/assets/icons/' . $button->icon()) ?>
-              <?php endif ?>
-              <?= $button->label()->esc() ?>
-            </a>
-          <?php endforeach ?>
+        <div class="mt-8 flex flex-wrap items-center gap-4 <?= $align['buttons'] ?>">
+          <?php snippet('buttons', ['buttons' => $heroButtons]) ?>
         </div>
       <?php endif ?>
     </div>

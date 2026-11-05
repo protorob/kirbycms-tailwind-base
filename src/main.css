@@ -1,10 +1,352 @@
-@import "tailwindcss";
-@plugin "@tailwindcss/typography";
+/* source(none) + explicit @source: Tailwind v4 otherwise scans every
+   non-gitignored file (README.md, CLAUDE.md, content/*.txt), and ordinary
+   words there like "menu", "table" or "select" match daisyUI component
+   classes, pulling ~80 kB of unused CSS into the build. Only templates,
+   snippets (PHP) and JS ever emit classes — not blueprints, whose YAML
+   (`type: select`, `tabs:`) would match too. */
+@import "tailwindcss" source(none);
+@source "../site/**/*.php";
+@source "../src/**/*.js";
+
+/* daisyUI 5 component classes (btn, card, input, menu, dropdown, …). The
+   built-in themes are disabled; "monochrome" below is the only theme. Change its
+   values to brand a client project. */
+@plugin "daisyui" {
+  themes: false;
+  /* Components this site doesn't use, but whose names are ordinary words
+     in PHP and JS comments, ids and snippet names ("Tab-away", "collapse
+     animation", #menu-toggle, snippet('hero'), <footer>…). Tailwind's
+     scanner can't tell those apart from class names, and each match pulls
+     in the whole component (~27 kB together). Remove a name from this list
+     before using that component. Used today: btn, card, dropdown, menu. */
+  exclude: alert, aura, badge, checkbox, collapse, divider, filter, footer, hero, label, list, loading, modal, select, tab, table, toggle;
+}
+
+/* Monochrome UI (https://trends.daisyui.com/trend/monochrome-ui/): one
+   neutral family, hierarchy from tonal steps, scale and weight rather than
+   hue. Values follow Tailwind's neutral scale:
+     base-100/200/300 = white / neutral-50ish / neutral-200 (surfaces, borders)
+     base-content     = neutral-800 (body text)
+     primary          = neutral-800 (the strongest step: main buttons)
+     secondary        = neutral-600 (a quieter neighbouring step)
+   Status colors stay gray too, except error, which keeps a muted red so a
+   validation error is never signalled by tone alone. Photos are NOT
+   desaturated — only the interface is monochrome. */
+@plugin "daisyui/theme" {
+  name: "monochrome";
+  default: true;
+  prefersdark: false;
+  color-scheme: light;
+
+  --color-base-100: oklch(100% 0 0);
+  --color-base-200: oklch(97% 0 0);
+  --color-base-300: oklch(92.2% 0 0);
+  --color-base-content: oklch(26.9% 0 0);
+
+  --color-primary: oklch(26.9% 0 0);
+  --color-primary-content: oklch(100% 0 0);
+  --color-secondary: oklch(43.9% 0 0);
+  --color-secondary-content: oklch(100% 0 0);
+  --color-accent: oklch(37.1% 0 0);
+  --color-accent-content: oklch(100% 0 0);
+  --color-neutral: oklch(20.5% 0 0);
+  --color-neutral-content: oklch(98.5% 0 0);
+
+  --color-info: oklch(55.6% 0 0);
+  --color-info-content: oklch(100% 0 0);
+  --color-success: oklch(43.9% 0 0);
+  --color-success-content: oklch(100% 0 0);
+  --color-warning: oklch(70.8% 0 0);
+  --color-warning-content: oklch(20.5% 0 0);
+  --color-error: oklch(50.5% 0.15 25);
+  --color-error-content: oklch(100% 0 0);
+
+  /* 0.25rem everywhere: buttons, inputs, cards, hero, dropdowns. */
+  --radius-selector: 0.25rem;
+  --radius-field: 0.25rem;
+  --radius-box: 0.25rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  /* Flat: no faux-3D shading on buttons/inputs; texture comes from noise. */
+  --depth: 0;
+  --noise: 1;
+}
 
 /* No --font-sans override: Tailwind's default is the system UI stack
    (ui-sans-serif, system-ui, sans-serif, emoji). To use a webfont, load it
    first (e.g. @font-face or a <link> in header.php), then set it here. */
 @theme {
+  /* Page container: max-w-site mx-auto px-4 lg:px-8 (1440px, content 1376px). */
+  --container-site: 90rem;
+}
+
+/* Type roles. Use these instead
+   of repeating size/weight/tracking utilities in templates.
+     type-display  hero headline              36px → 60px (sm) → 72px (lg)
+     type-title    page <h1> without a hero   40px → 64px (sm)
+     type-heading  section headings           30px → 36px (sm)
+     type-subhead  card titles, small heads   20px            
+     type-label    buttons, eyebrows, labels  13px mono, uppercase, 600
+     type-meta     small monospace metadata   12px mono */
+@utility type-display {
+  @apply text-4xl sm:text-6xl lg:text-7xl font-semibold tracking-tighter leading-[1.05] text-balance;
+}
+@utility type-title {
+  @apply text-[2.5rem] sm:text-[4rem] font-semibold tracking-tighter leading-[1.02] text-balance;
+}
+@utility type-heading {
+  @apply text-3xl sm:text-4xl font-semibold tracking-tighter leading-[1.1] text-balance;
+}
+@utility type-subhead {
+  @apply text-xl font-semibold tracking-tight leading-[1.3];
+}
+@utility type-label {
+  @apply font-mono text-[0.8125rem] font-semibold uppercase tracking-[0.02em] leading-none;
+}
+@utility type-meta {
+  @apply font-mono text-xs;
+}
+
+/* Desktop nav link (header.php): 16px text in a 48px
+   tall hover area with 16px side padding, links touching (no gap), a light
+   tonal background on hover instead of a color change. */
+@utility nav-link {
+  @apply inline-flex h-12 items-center whitespace-nowrap rounded-field px-4 text-base transition-colors hover:bg-base-200;
+}
+
+/* daisyUI's .card-title → the type-subhead size. */
+.card-title {
+  font-size: var(--text-xl);
+  letter-spacing: var(--tracking-tight);
+}
+
+/* Block content: Kirby's core blocks (text, heading, list, quote, image,
+   gallery, video, line, code, markdown, table) rendered by
+   snippets/page-blocks.php inside <div class="content">. Replaces the
+   @tailwindcss/typography plugin (.prose), whose own type scale and spacing
+   had to be overridden piece by piece.
+
+   Every core block renders as a DIRECT child of the wrapper, so rules use
+   `.content > …`. That leaves nested markup alone — e.g. the Child pages
+   block's card grid needs no opt-out class (the old `not-prose`).
+
+   Body is 18px. Text blocks are capped at ~68 characters per line, since the
+   page container is far too wide to read across; images, galleries, videos and custom blocks keep the full width. */
+.content {
+  font-size: var(--text-lg);
+  line-height: 1.65;
+}
+.content > :where(p, ul, ol, blockquote, h2, h3, h4, h5, h6, pre, table) {
+  max-width: 68ch;
+}
+.content > * + * {
+  margin-top: 1.5rem;
+}
+.content > :where(h2) {
+  font-size: var(--text-4xl);
+  line-height: 1.1;
+  font-weight: 600;
+  letter-spacing: var(--tracking-tighter);
+  text-wrap: balance;
+}
+.content > :where(h3) {
+  font-size: var(--text-xl);
+  line-height: 1.3;
+  font-weight: 600;
+  letter-spacing: var(--tracking-tight);
+}
+.content > :where(h4, h5, h6) {
+  font-size: var(--text-lg);
+  font-weight: 600;
+}
+.content > * + :where(h2) { margin-top: 4rem; }
+.content > * + :where(h3) { margin-top: 2.5rem; }
+.content > * + :where(h4, h5, h6) { margin-top: 2rem; }
+.content > :where(h2, h3, h4, h5, h6) + * { margin-top: 1rem; }
+
+.content > :where(ul) { list-style: disc; padding-left: 1.25em; }
+.content > :where(ol) { list-style: decimal; padding-left: 1.25em; }
+.content > :where(ul, ol) > li + li { margin-top: 0.5em; }
+.content > :where(ul, ol) > li::marker { color: color-mix(in oklab, currentColor 40%, transparent); }
+
+.content > :where(p, ul, ol, blockquote, table) a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  text-decoration-color: color-mix(in oklab, currentColor 35%, transparent);
+  transition: text-decoration-color 0.15s;
+}
+.content > :where(p, ul, ol, blockquote, table) a:hover { text-decoration-color: currentColor; }
+.content :where(strong, b) { font-weight: 600; }
+
+.content > :where(blockquote) {
+  border-left: 2px solid currentColor;
+  padding-left: 1.5rem;
+  font-size: var(--text-2xl);
+  line-height: 1.35;
+  letter-spacing: var(--tracking-tight);
+}
+.content > :where(blockquote) footer {
+  margin-top: 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: color-mix(in oklab, currentColor 60%, transparent);
+}
+.content > :where(blockquote) footer:empty { display: none; }
+
+.content > :where(figure) img,
+.content > :where(figure) video,
+.content > :where(figure) iframe {
+  width: 100%;
+  border-radius: var(--radius-box);
+}
+.content > :where(figure) iframe { aspect-ratio: 16 / 9; height: auto; }
+.content > :where(figure) > ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: 1rem;
+}
+.content > :where(figure) figcaption {
+  margin-top: 0.75rem;
+  font-size: var(--text-sm);
+  color: color-mix(in oklab, currentColor 60%, transparent);
+}
+.content > :where(figure) figcaption:empty { display: none; }
+
+.content > :where(hr) {
+  border-top: 1px solid var(--color-base-300);
+  margin-block: 3rem;
+}
+
+.content :where(code) {
+  font-family: var(--font-mono);
+  font-size: 0.875em;
+}
+.content > :where(p, ul, ol) code {
+  background: var(--color-base-200);
+  padding: 0.1em 0.35em;
+  border-radius: var(--radius-field);
+}
+.content > :where(pre) {
+  background: var(--color-neutral);
+  color: var(--color-neutral-content);
+  padding: 1.25rem;
+  border-radius: var(--radius-box);
+  overflow-x: auto;
+  font-size: var(--text-sm);
+  line-height: 1.6;
+}
+
+.content > :where(table) { width: 100%; border-collapse: collapse; font-size: var(--text-base); }
+.content > :where(table) :where(th, td) {
+  text-align: left;
+  padding: 0.75rem 1rem 0.75rem 0;
+  border-bottom: 1px solid var(--color-base-300);
+}
+.content > :where(table) th {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+/* A boxed Section needs more air than the text block above it. */
+.content > * + section { margin-top: 3rem; }
+
+/* A heading's usual 1rem gap is too tight above a grid of cards. */
+.content > * + .block-cards { margin-top: 2.5rem; }
+
+/* Buttons block: a little more air than a text block above it. */
+.content > * + .block-buttons { margin-top: 2rem; }
+
+/* Section block with a picked text color: the parts of .content that use theme
+   colors follow that color instead, so they stay readable on any background. */
+.section-custom-color .content > :where(hr),
+.section-custom-color .content > :where(table) :where(th, td) {
+  border-color: color-mix(in oklab, currentColor 25%, transparent);
+}
+.section-custom-color .content > :where(p, ul, ol) code {
+  background: color-mix(in oklab, currentColor 12%, transparent);
+}
+
+/* Section block set to Center: only direct children are aligned, so blocks with
+   their own layout (Cards, Child pages) stay as they are. Text blocks keep their
+   ~68ch cap, centered as a column. */
+.section-centered .content > :where(p, ul, ol, blockquote, h2, h3, h4, h5, h6, figure) {
+  text-align: center;
+}
+.section-centered .content > :where(p, ul, ol, blockquote, h2, h3, h4, h5, h6, pre, table) {
+  margin-inline: auto;
+}
+/* A centered Section reads as a banner, so its opening heading is display sized
+   (type-title's scale) and an h3 right after it becomes a lead line. */
+.section-centered .content > h2:first-child {
+  font-size: var(--text-4xl);
+  line-height: 1.05;
+}
+@media (width >= 40rem) {
+  .section-centered .content > h2:first-child {
+    font-size: var(--text-6xl);
+  }
+}
+.section-centered .content > h2:first-child + h3 {
+  margin-top: 1.25rem;
+  font-size: var(--text-xl);
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: var(--tracking-tight);
+  text-wrap: balance;
+}
+@media (width >= 40rem) {
+  .section-centered .content > h2:first-child + h3 {
+    font-size: var(--text-2xl);
+  }
+}
+.section-centered .content > h2:first-child + h3 + * {
+  margin-top: 2rem;
+}
+.section-centered .content > .block-buttons {
+  justify-content: center;
+}
+.section-centered .content > :where(ul, ol) {
+  list-style-position: inside;
+  padding-left: 0;
+}
+.section-centered .content > :where(blockquote) {
+  border-left: 0;
+  padding-left: 0;
+}
+
+/* Section block set to Heading beside content: from lg, an opening h2 takes the
+   left third and every other block the right two thirds, so running text fills
+   the page width without exceeding its ~68ch cap by much. */
+@media (width >= 64rem) {
+  .section-split .content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    column-gap: 3rem;
+  }
+  .section-split .content > * {
+    grid-column: 2;
+  }
+  .section-split .content > h2:first-child {
+    grid-column: 1;
+    grid-row: 1 / span 20;
+  }
+  .section-split .content > h2:first-child + * {
+    margin-top: 0;
+  }
+}
+
+/* Section background video: the poster/background image shows instead. */
+@media (prefers-reduced-motion: reduce) {
+  .section-video {
+    display: none;
+  }
 }
 
 /* Fallback for browsers without cross-document view transitions (below) —
@@ -30,4 +372,55 @@ main {
    with the rest of the page. */
 #site-header {
   view-transition-name: site-header;
+}
+
+/* Mobile / tablet side panel (header.php's <dialog id="mobile-menu">): slides
+   in from the right over a dimmed backdrop. @starting-style gives the opening
+   slide; the closing slide needs `transition-behavior: allow-discrete` on
+   display/overlay (Chromium today; other browsers just close instantly). */
+.mobile-panel {
+  position: fixed;
+  inset: 0 0 0 auto;
+  margin: 0;
+  width: min(24rem, 88vw);
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  padding: 0;
+  border: 0;
+  background-color: var(--color-base-100);
+  color: var(--color-base-content);
+  box-shadow: -1.5rem 0 3rem rgb(0 0 0 / 0.15);
+  transform: translateX(100%);
+  transition: transform 0.3s ease, display 0.3s allow-discrete, overlay 0.3s allow-discrete;
+}
+.mobile-panel[open] {
+  transform: translateX(0);
+}
+@starting-style {
+  .mobile-panel[open] {
+    transform: translateX(100%);
+  }
+}
+.mobile-panel::backdrop {
+  background-color: rgb(0 0 0 / 0);
+  transition: background-color 0.3s ease, display 0.3s allow-discrete, overlay 0.3s allow-discrete;
+}
+.mobile-panel[open]::backdrop {
+  background-color: rgb(0 0 0 / 0.5);
+}
+@starting-style {
+  .mobile-panel[open]::backdrop {
+    background-color: rgb(0 0 0 / 0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mobile-panel,
+  .mobile-panel::backdrop {
+    transition: none;
+  }
+}
+/* No page scrolling behind the open panel. */
+html:has(.mobile-panel[open]) {
+  overflow: hidden;
 }

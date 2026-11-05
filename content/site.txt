@@ -22,7 +22,7 @@ Herotitle: Start client sites with the boring parts already done.
 
 ----
 
-Herodescription: An opinionated Kirby starter that already has the header, footer, hero sections, SEO, card grids and deploy scripts set up. Clone it, run two commands, and spend your time on the parts that are specific to each client.
+Herodescription: An opinionated Kirby starter with the header, footer, hero sections, SEO, custom blocks and deploy scripts already set up. Clone it, run two commands, and spend your time on the parts that are specific to each client.
 
 ----
 
@@ -39,10 +39,20 @@ Herobuttons:
     https://github.com/protorob/kirbycms-tailwind-base
   color: '#171717'
   textcolor: '#ffffff'
+- 
+  icon: ""
+  label: Explore the custom blocks
+  url: page://kityrc7n88alxikr
+  color: '#ffffff'
+  textcolor: '#171717'
 
 ----
 
 Herofullwidth: true
+
+----
+
+Heroalign: 
 
 ----
 

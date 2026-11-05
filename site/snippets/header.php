@@ -1,6 +1,9 @@
 <?php
 $navItems = $site->children()->listed();
 $logo = $site->logo()->toFile();
+// Resized once for both placements: 400px covers the largest display size
+// (about 197px wide) on 2x screens.
+$logoImage = $logo?->resize(400);
 ?>
 <!DOCTYPE html>
 <html lang="<?= $kirby->language()?->code() ?? 'en' ?>">
@@ -18,37 +21,50 @@ $logo = $site->logo()->toFile();
   <?php endif ?>
   <link rel="stylesheet" href="<?= url('assets/css/main.css') ?>">
 </head>
-<body class="min-h-screen flex flex-col bg-white font-sans text-neutral-800 antialiased">
+<body class="min-h-screen flex flex-col bg-base-100 font-sans text-base-content antialiased">
 
 <?php /* relative z-40: keeps the desktop dropdowns above <main> (whose fade-in animation creates its own stacking context). */ ?>
-<header id="site-header" class="relative z-40 border-b border-neutral-200">
-  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+<header id="site-header" class="relative z-40 border-b border-base-300 bg-base-100">
+  <div class="max-w-site mx-auto px-4 lg:px-8 h-18 lg:h-[108px] flex items-center justify-between gap-3 lg:gap-6">
 
-    <a href="<?= $site->url() ?>" class="flex items-center font-semibold tracking-tight text-lg">
+    <a href="<?= $site->url() ?>" class="flex shrink-0 items-center font-semibold tracking-tight text-xl">
       <?php if ($logo): ?>
-        <img src="<?= $logo->url() ?>" alt="<?= esc($site->title()) ?>" class="h-8 w-auto">
+        <?php /* 48px on phones, 56px on tablets, 80px in the 108px desktop bar. The negative margin offsets the transparent padding in the file, so the artwork lines up with the page content. */ ?>
+        <img src="<?= $logoImage->url() ?>" width="<?= $logoImage->width() ?>" height="<?= $logoImage->height() ?>" alt="<?= esc($site->title()) ?>" class="-ml-1 h-12 w-auto max-w-none sm:h-14 lg:-ml-1.5 lg:h-20">
       <?php else: ?>
         <?= $site->title() ?>
       <?php endif ?>
     </a>
 
-    <div class="hidden sm:flex items-center gap-6">
-      <nav class="flex items-center gap-6 text-sm">
+    <?php /* Desktop nav from lg (1024px): at 16px the full nav needs ~1000px, so tablets get the mobile menu. */ ?>
+    <div class="hidden lg:flex items-center gap-3">
+      <nav class="flex items-center">
         <?php foreach ($navItems as $item): ?>
-          <?php $subItems = $item->children()->listed() ?>
-          <?php if ($subItems->isNotEmpty()): ?>
-            <?php /* CSS-only dropdown: shown on hover or keyboard focus (group-focus-within); `invisible` keeps hidden links out of the tab order until then. One level only. */ ?>
-            <div class="relative group">
-              <a href="<?= $item->url() ?>" class="inline-flex items-center gap-1 hover:opacity-60 transition-opacity <?= $item->isOpen() ? 'font-medium' : '' ?>">
-                <?= $item->title() ?>
-                <svg class="h-3 w-3 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>
-              </a>
-              <div class="absolute left-0 top-full z-50 pt-3 invisible opacity-0 transition-opacity group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
-                <ul class="min-w-48 rounded-lg border border-neutral-200 bg-white py-2 shadow-lg">
+          <?php $subItems = $item->navDropdown()->toBool(true) ? $item->children()->listed() : null ?>
+          <?php if ($subItems?->isNotEmpty()): ?>
+            <?php /* daisyUI dropdown, no JS: opens on hover (dropdown-hover) or when the parent link has keyboard focus (focus-within). The pt-2 wrapper bridges the gap to the panel so hover isn't lost on the way down. One level only. */ ?>
+            <div class="dropdown dropdown-hover">
+              <a href="<?= $item->url() ?>" class="nav-link <?= $item->isOpen() ? 'font-medium' : '' ?>"><?= $item->title() ?></a>
+              <div class="dropdown-content z-50 pt-2">
+                <?php /* max-h: a long list of subpages can be taller than a laptop screen. */ ?>
+                <ul class="max-h-[calc(100svh-6rem)] w-80 overflow-y-auto rounded-box border border-base-300 bg-base-100 p-3 shadow-xl">
                   <?php foreach ($subItems as $sub): ?>
+                    <?php
+                    // Same fields the Child pages block uses for its cards.
+                    $thumb   = $sub->cardImage()->toFile();
+                    $excerpt = $sub->pageExcerpt();
+                    ?>
                     <li>
-                      <a href="<?= $sub->url() ?>" class="block whitespace-nowrap px-4 py-2 hover:bg-neutral-50 <?= $sub->isOpen() ? 'font-medium' : '' ?>">
-                        <?= $sub->title() ?>
+                      <a href="<?= $sub->url() ?>" class="flex items-start gap-3 rounded-field p-3 hover:bg-base-200 transition-colors">
+                        <?php if ($thumb): ?>
+                          <img src="<?= $thumb->crop(96, 96)->url() ?>" alt="" class="size-12 shrink-0 rounded-field object-cover">
+                        <?php endif ?>
+                        <span class="min-w-0">
+                          <span class="block font-medium leading-snug"><?= $sub->title()->esc() ?></span>
+                          <?php if ($excerpt->isNotEmpty()): ?>
+                            <span class="mt-1 text-sm leading-snug text-base-content/60 line-clamp-2"><?= $excerpt->esc() ?></span>
+                          <?php endif ?>
+                        </span>
                       </a>
                     </li>
                   <?php endforeach ?>
@@ -56,44 +72,67 @@ $logo = $site->logo()->toFile();
               </div>
             </div>
           <?php else: ?>
-            <a href="<?= $item->url() ?>" class="hover:opacity-60 transition-opacity <?= $item->isOpen() ? 'font-medium' : '' ?>">
-              <?= $item->title() ?>
-            </a>
+            <a href="<?= $item->url() ?>" class="nav-link <?= $item->isOpen() ? 'font-medium' : '' ?>"><?= $item->title() ?></a>
           <?php endif ?>
         <?php endforeach ?>
-        <?php snippet('cta-button') ?>
       </nav>
-      <?php snippet('language-switcher', ['id' => 'lang-desktop']) ?>
+      <?php snippet('cta-button') ?>
+      <?php snippet('language-switcher') ?>
     </div>
 
-    <div class="flex items-center gap-3 sm:hidden">
-      <?php snippet('cta-button', ['class' => 'text-xs px-3 py-1.5']) ?>
-      <button id="menu-toggle" class="p-2" aria-label="Toggle menu">
-        <span class="block w-5 h-px bg-current mb-1.5"></span>
-        <span class="block w-5 h-px bg-current mb-1.5"></span>
-        <span class="block w-5 h-px bg-current"></span>
+    <div class="flex items-center gap-2 lg:hidden">
+      <?php /* Below 360px the logo, CTA and menu button don't fit in one row; the side panel still has the CTA. */ ?>
+      <div class="max-[359px]:hidden"><?php snippet('cta-button', ['size' => 'h-11 px-3']) ?></div>
+      <button id="menu-toggle" class="btn btn-square size-11 border-0 bg-base-200 hover:bg-base-300" aria-label="<?= esc(t('nav.menu', 'Menu'), 'attr') ?>" aria-expanded="false" aria-controls="mobile-menu" aria-haspopup="dialog">
+        <svg class="size-5" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16"/></svg>
       </button>
     </div>
   </div>
+</header>
 
-  <nav id="mobile-menu" class="sm:hidden grid grid-rows-[0fr] opacity-0 -translate-y-1 pointer-events-none transition-all duration-200">
-    <div class="overflow-hidden">
-      <div class="border-t border-neutral-200 px-4 py-4 flex flex-col gap-4 text-sm">
-        <?php foreach ($navItems as $item): ?>
-          <div class="flex flex-col gap-3">
-            <a href="<?= $item->url() ?>" class="<?= $item->isOpen() ? 'font-medium' : '' ?>">
-              <?= $item->title() ?>
-            </a>
-            <?php /* Mobile has no hover, so children are always listed (indented) under their parent. */ ?>
-            <?php foreach ($item->children()->listed() as $sub): ?>
-              <a href="<?= $sub->url() ?>" class="pl-4 text-neutral-500 <?= $sub->isOpen() ? 'font-medium text-neutral-800' : '' ?>">
-                <?= $sub->title() ?>
-              </a>
-            <?php endforeach ?>
-          </div>
-        <?php endforeach ?>
-        <?php snippet('language-list') ?>
+<?php /* Mobile / tablet menu (below lg): a side panel sliding in from the right, on a native <dialog> opened with showModal() (Esc, focus handling and an inert page behind for free; opened by #menu-toggle in src/main.js, styled by .mobile-panel in main.css). */ ?>
+<?php $panelCta = snippet('cta-button', ['size' => 'h-12 px-5'], true) ?>
+<dialog id="mobile-menu" class="mobile-panel lg:hidden" aria-label="<?= esc(t('nav.menu', 'Menu'), 'attr') ?>">
+  <div class="flex h-full flex-col">
+    <div class="flex h-18 shrink-0 items-center justify-between gap-3 border-b border-base-300 px-6">
+      <a href="<?= $site->url() ?>" class="flex shrink-0 items-center font-semibold tracking-tight text-xl">
+        <?php if ($logo): ?>
+          <img src="<?= $logoImage->url() ?>" width="<?= $logoImage->width() ?>" height="<?= $logoImage->height() ?>" alt="<?= esc($site->title()) ?>" class="-ml-1 h-12 w-auto max-w-none">
+        <?php else: ?>
+          <?= $site->title() ?>
+        <?php endif ?>
+      </a>
+      <div class="flex items-center gap-2">
+        <?php snippet('language-switcher', ['size' => 'h-10 px-4']) ?>
+        <button type="button" class="btn btn-square size-10 border-0 bg-base-200 hover:bg-base-300" data-close-menu aria-label="<?= esc(t('nav.close', 'Close'), 'attr') ?>">
+          <svg class="size-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg>
+        </button>
       </div>
     </div>
-  </nav>
-</header>
+
+    <?php /* Only this part scrolls; the top row and the CTA stay put. */ ?>
+    <nav class="flex-1 overflow-y-auto px-6 pb-6" aria-label="<?= esc(t('nav.menu', 'Menu'), 'attr') ?>">
+      <?php /* Large rows with dividers. No hover on touch screens, so children are always listed under their parent. */ ?>
+      <ul>
+        <?php foreach ($navItems as $item): ?>
+          <li class="border-b border-base-300 py-4">
+            <a href="<?= $item->url() ?>" class="block text-lg <?= $item->isOpen() ? 'font-medium' : '' ?>"><?= $item->title() ?></a>
+            <?php if ($item->navDropdown()->toBool(true) && $item->children()->listed()->isNotEmpty()): ?>
+              <ul class="mt-2 flex flex-col">
+                <?php foreach ($item->children()->listed() as $sub): ?>
+                  <li><a href="<?= $sub->url() ?>" class="block py-1.5 pl-4 <?= $sub->isOpen() ? 'font-medium' : 'text-base-content/60' ?>"><?= $sub->title() ?></a></li>
+                <?php endforeach ?>
+              </ul>
+            <?php endif ?>
+          </li>
+        <?php endforeach ?>
+      </ul>
+    </nav>
+
+    <?php if (trim($panelCta) !== ''): ?>
+      <div class="shrink-0 border-t border-base-300 p-6 [&>.btn]:w-full">
+        <?= $panelCta ?>
+      </div>
+    <?php endif ?>
+  </div>
+</dialog>

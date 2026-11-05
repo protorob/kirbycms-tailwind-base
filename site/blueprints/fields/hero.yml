@@ -39,44 +39,8 @@ fields:
     default: "#ffffff"
 
   heroButtons:
+    extends: fields/buttons
     label: Buttons
-    type: structure
-    fields:
-      icon:
-        label: Icon
-        type: icon
-        folder: assets/icons
-        max: 1
-      label:
-        label: Label
-        type: text
-        required: true
-      url:
-        label: URL
-        type: link
-        options: [url, email, tel, anchor]
-        required: true
-      color:
-        label: Button color
-        type: color
-        options: *heroSwatches
-        default: "#171717"
-      textColor:
-        label: Text color
-        type: color
-        options: *heroSwatches
-        default: "#ffffff"
-    columns:
-      icon:
-        width: 1/12
-      label:
-        width: 3/12
-      url:
-        width: 4/12
-      color:
-        width: 2/12
-      textColor:
-        width: 2/12
 
   heroBackgroundHeadline:
     type: headline
@@ -88,6 +52,18 @@ fields:
     text:
       - Contained
       - Full width
+
+  heroAlign:
+    label: Text alignment
+    type: toggles
+    default: center
+    # Not `required`: Site settings saved before this field existed would refuse
+    # to save. reset: false only stops an editor deselecting the current option.
+    reset: false
+    options:
+      center: Center
+      left: Left
+      right: Right
 
   heroBackgroundType:
     label: Background type

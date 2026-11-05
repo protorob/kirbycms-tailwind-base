@@ -1,8 +1,8 @@
 {
   "type": "module",
   "devDependencies": {
-    "@tailwindcss/typography": "^0.5.4",
     "@tailwindcss/vite": "^4.2.2",
+    "daisyui": "5.7.50",
     "vite": "^8.0.2"
   },
   "scripts": {

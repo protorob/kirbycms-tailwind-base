@@ -1,0 +1,46 @@
+# Shared list of buttons: the hero's `heroButtons` and the Buttons block's
+# `buttons`, both pulled in via `extends: fields/buttons` and both rendered by
+# site/snippets/buttons.php. `page` links store a page://uuid reference, which
+# that snippet resolves to the page's URL in the current language.
+type: structure
+fields:
+  icon:
+    label: Icon
+    type: icon
+    folder: assets/icons
+    max: 1
+  label:
+    label: Label
+    type: text
+    required: true
+  url:
+    label: Link
+    type: link
+    options: [page, url, email, tel, anchor]
+    required: true
+  color:
+    label: Button color
+    type: color
+    options: &buttonSwatches
+      "#ffffff": White
+      "#e5e5e5": Gray
+      "#404040": Dark gray
+      "#171717": Ink
+      "#000000": Black
+    default: "#171717"
+  textColor:
+    label: Text color
+    type: color
+    options: *buttonSwatches
+    default: "#ffffff"
+columns:
+  icon:
+    width: 1/12
+  label:
+    width: 3/12
+  url:
+    width: 4/12
+  color:
+    width: 2/12
+  textColor:
+    width: 2/12

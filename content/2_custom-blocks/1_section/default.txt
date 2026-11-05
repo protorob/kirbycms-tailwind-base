@@ -1,0 +1,93 @@
+Title: Section
+
+----
+
+Text: [{"content":{"text":"<p>A Section holds other blocks and gives them their own background. It's how a page gets bands of color or imagery that reach the edges of the screen, while the content inside stays lined up with the rest of the page. It can hold any block except another Section.</p>"},"id":"6c90992d-d0d9-4928-b668-625c33bfb1e6","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Layout"},"id":"42e8e8f7-ea98-454b-a6f8-8f9d8190179b","isHidden":false,"type":"heading"},{"content":{"text":"<p>Set under <strong>Design → Layout</strong>. <em>Full width</em> takes the background to the screen edges, like the bands further down this page. <em>Box</em> stays at page width, as a rounded surface:</p>"},"id":"7d2902f3-9d76-4d70-9162-71a2611a1a5d","isHidden":false,"type":"text"},{"content":{"inner":"[{\"content\":{\"level\":\"h3\",\"text\":\"This is a boxed Section\"},\"id\":\"1787ab04-64ab-4a24-8f4c-ff883419d1f2\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>With no color picked, a box gets a quiet gray surface so it always reads as a box.</p>\"},\"id\":\"5b45e986-b7da-453d-902f-24a770a79175\",\"isHidden\":false,\"type\":\"text\"}]","layout":"box","textalign":"left","textcolor":"","backgroundtype":"color","backgroundcolor":"","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"3ca7066a-4f55-40b9-bd20-04e2a7d7c7a6","isHidden":false,"type":"section"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"A full width Section\"},\"id\":\"fd3bdaa1-67a4-42ec-8865-74a9d4f1bdf9\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>This one has a dark background color and a white text color. Links and rules inside follow the text color, so they stay readable on any background.</p>\"},\"id\":\"4793a5b7-28fc-4c9d-b7c8-4d838097eac4\",\"isHidden\":false,\"type\":\"text\"}]","layout":"full","textalign":"left","textcolor":"#ffffff","backgroundtype":"color","backgroundcolor":"#171717","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"82a5e86e-7d97-4fd5-b9c0-157ba8f57e84","isHidden":false,"type":"section"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"Alignment: Center\"},\"id\":\"de5d1eb9-3cc2-4251-a4ad-e7c4133ac8a1\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"level\":\"h3\",\"text\":\"The opening heading becomes display sized, and an h3 right after it becomes a lead line\"},\"id\":\"b7967c6d-e1de-4249-a6ec-d421605b9b02\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>Text blocks are centered as a column. Blocks with their own layout, like Cards, keep it.</p>\"},\"id\":\"31bacc14-2b3f-4e1a-91a7-3df328731914\",\"isHidden\":false,\"type\":\"text\"}]","layout":"full","textalign":"center","textcolor":"","backgroundtype":"color","backgroundcolor":"#f7f7f7","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"8c977845-adfb-49ad-aebf-0a5ffe41875c","isHidden":false,"type":"section"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"Alignment: Heading beside content\"},\"id\":\"a039cfc2-0981-4b91-93a0-26ac2fd029a7\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>From laptop width up, an opening h2 takes the left third and every other block the right two thirds. On smaller screens they stack.</p>\"},\"id\":\"94440799-c667-45a6-bc62-242d1fd61a4c\",\"isHidden\":false,\"type\":\"text\"},{\"content\":{\"text\":\"<p>It's a good fit for long text, since it uses the width of the page without making lines too long to read.</p>\"},\"id\":\"1a38bbcf-5940-4183-9de3-10d474fcc15c\",\"isHidden\":false,\"type\":\"text\"}]","layout":"full","textalign":"split","textcolor":"","backgroundtype":"color","backgroundcolor":"","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"7840e71c-9487-4729-a7d7-277b65a2eae4","isHidden":false,"type":"section"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"Background: image\"},\"id\":\"183dfd4a-6194-44aa-a947-7312e8e8097c\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>The background can be a solid color, an image like this one, or a muted looping video with a poster image. Images and videos can take a color overlay, to keep the text readable on top of them.</p>\"},\"id\":\"c89777cd-cda9-4acb-80e1-b3a738846ecb\",\"isHidden\":false,\"type\":\"text\"}]","layout":"full","textalign":"left","textcolor":"#ffffff","backgroundtype":"image","backgroundcolor":"","backgroundimage":["file://2fmprcqqmb2cii7e"],"backgroundvideo":[],"videoposter":[],"overlay":"true","overlaycolor":"#00000066"},"id":"b23aaf38-92c9-49fd-8d5e-105405a668d8","isHidden":false,"type":"section"},{"content":{"level":"h2","text":"Good to know"},"id":"11f0e853-0e7c-4144-b035-93fc6eba0d55","isHidden":false,"type":"heading"},{"content":{"text":"<ul><li><p>Design settings live inside the block, so on a multi-language site they're set once per language.</p></li><li><p>A Section outside the normal page content, in a template that uses plain <code>toBlocksHtml()</code>, renders as a box. Only <code>snippets/page-blocks.php</code> can place one at full width.</p></li><li><p>Visitors who ask for reduced motion see the poster image instead of a video.</p></li></ul>"},"id":"14e4da0e-a127-40ee-8ce6-c8881c6fc0ad","isHidden":false,"type":"list"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: A container for other blocks with its own background, full width or boxed.
+
+----
+
+Cardimage: - file://tnclefnbedeuygre
+
+----
+
+Herotoggle: false
+
+----
+
+Eyebrow: 
+
+----
+
+Herotitle: 
+
+----
+
+Herodescription: 
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: center
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: The Section block: a container for other blocks with its own background, full width or as a box, with left, centered or split alignment.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: 7nj4xngvxi6jun8r
