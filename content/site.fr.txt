@@ -122,3 +122,27 @@ Description:
 ----
 
 Thumbnail: 
+
+----
+
+Noticetext: Voici la barre d'avis, réglée dans Site → Notice &amp; popup. <a href="#site-popup">Ouvrir la fenêtre popup</a>
+
+----
+
+Popuptitle: Voici la fenêtre popup
+
+----
+
+Popuptext: <p>Les deux se règlent dans <strong>Site → Notice &amp; popup</strong>. La fenêtre popup peut s'ouvrir d'elle-même peu après l'arrivée d'un visiteur, ou seulement depuis un lien vers <strong>#site-popup</strong>, comme celui de la barre ci-dessus.</p><p>Quand un visiteur ferme la barre ou la fenêtre, elles restent masquées pendant le nombre de jours choisi, sans cookies.</p>
+
+----
+
+Popupimagealt: 
+
+----
+
+Popupbuttonlabel: 
+
+----
+
+Popupbuttonurl: 

@@ -122,3 +122,27 @@ Description:
 ----
 
 Thumbnail: 
+
+----
+
+Noticetext: Das ist die Hinweisleiste, eingestellt unter Site → Notice &amp; popup. <a href="#site-popup">Popup öffnen</a>
+
+----
+
+Popuptitle: Das ist das Popup
+
+----
+
+Popuptext: <p>Beides wird unter <strong>Site → Notice &amp; popup</strong> eingestellt. Das Popup kann sich kurz nach dem Seitenaufruf von selbst öffnen oder nur über einen Link auf <strong>#site-popup</strong>, wie den in der Leiste oben.</p><p>Schließt ein Besucher die Leiste oder das Popup, bleibt es für die gewählte Anzahl an Tagen ausgeblendet, ohne Cookies.</p>
+
+----
+
+Popupimagealt: 
+
+----
+
+Popupbuttonlabel: 
+
+----
+
+Popupbuttonurl: 

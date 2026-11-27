@@ -91,26 +91,39 @@ notice?.querySelector('[data-dismiss-close]')?.addEventListener('click', () => {
   setTimeout(() => notice.remove(), 600) // in case transitionend never fires
 })
 
-// The popup opens 1.5s after load, or once its image has loaded if that takes
-// longer (up to 6s), so it never appears half-drawn. Not on top of another
-// open dialog (the mobile menu).
+// With "Open automatically" on, the popup opens 1.5s after load, or once its
+// image has loaded if that takes longer (up to 6s), so it never appears
+// half-drawn. Not on top of another open dialog (the mobile menu).
 const popup = document.getElementById('site-popup')
-if (popup && !isDismissed(popup)) {
+if (popup) {
   const image = popup.querySelector('img')
-  let imageReady = Promise.resolve()
-  if (image) {
-    image.loading = 'eager' // lazy images in a closed dialog never load
-    if (!image.complete) {
+  if (image) image.loading = 'eager' // lazy images in a closed dialog never load
+  if (popup.dataset.autoOpen !== 'false' && !isDismissed(popup)) {
+    let imageReady = Promise.resolve()
+    if (image && !image.complete) {
       imageReady = new Promise((resolve) => {
         image.addEventListener('load', resolve, { once: true })
         image.addEventListener('error', resolve, { once: true })
         setTimeout(resolve, 6000)
       })
     }
+    const wait = new Promise((resolve) => setTimeout(resolve, 1500))
+    Promise.all([imageReady, wait]).then(() => {
+      if (!document.querySelector('dialog[open]')) popup.showModal()
+    })
   }
-  const wait = new Promise((resolve) => setTimeout(resolve, 1500))
-  Promise.all([imageReady, wait]).then(() => {
-    if (!document.querySelector('dialog[open]')) popup.showModal()
+  // A link to #site-popup (e.g. an Anchor link in the notice bar or in page
+  // text) or an element with data-open-popup opens it, even if dismissed,
+  // closing the mobile menu first if the link is in it.
+  document.addEventListener('click', (event) => {
+    const opener = event.target.closest('a[href$="#site-popup"], [data-open-popup]')
+    if (!opener || popup.open) return
+    const href = opener.getAttribute('href')
+    if (href && !href.startsWith('#') && new URL(href, location.href).pathname !== location.pathname) return
+    event.preventDefault()
+    document.querySelector('dialog[open]')?.close()
+    popup.classList.remove('is-closing')
+    popup.showModal()
   })
   // Close button, its link button, a click on the backdrop (the dialog element
   // itself, since its content fills it) and Esc all fade it out first

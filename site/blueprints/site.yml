@@ -137,6 +137,17 @@ tabs:
         text:
           - "Off"
           - "On"
+      popupAutoOpen:
+        label: Open automatically
+        type: toggle
+        default: true
+        translate: false
+        text:
+          - "No"
+          - "Yes"
+        help: "Yes = it opens by itself shortly after a visitor arrives, until they close it. No = only from a link to #site-popup (e.g. in the notice bar: a link of type Anchor, site-popup). Such links open it either way."
+        when:
+          popupToggle: true
       popupImage:
         label: Image
         type: files
@@ -191,6 +202,7 @@ tabs:
         help: How long the popup stays hidden for a visitor who closed it. 0 = until they close the browser. Changing its content shows it again to everyone.
         when:
           popupToggle: true
+          popupAutoOpen: true
 
   companyInfo:
     label: Company information

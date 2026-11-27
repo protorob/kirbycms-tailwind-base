@@ -122,3 +122,27 @@ Description:
 ----
 
 Thumbnail: 
+
+----
+
+Noticetext: Esta é a barra de avisos, definida em Site → Notice &amp; popup. <a href="#site-popup">Abrir o popup</a>
+
+----
+
+Popuptitle: Este é o popup
+
+----
+
+Popuptext: <p>Ambos se definem em <strong>Site → Notice &amp; popup</strong>. O popup pode abrir sozinho pouco depois da chegada de um visitante, ou apenas a partir de uma ligação para <strong>#site-popup</strong>, como a da barra acima.</p><p>Quando um visitante fecha a barra ou o popup, ficam ocultos durante os dias que escolheres, sem cookies.</p>
+
+----
+
+Popupimagealt: 
+
+----
+
+Popupbuttonlabel: 
+
+----
+
+Popupbuttonurl: 

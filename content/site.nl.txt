@@ -122,3 +122,27 @@ Description:
 ----
 
 Thumbnail: 
+
+----
+
+Noticetext: Dit is de meldingsbalk, ingesteld in Site → Notice &amp; popup. <a href="#site-popup">Open de pop-up</a>
+
+----
+
+Popuptitle: Dit is de pop-up
+
+----
+
+Popuptext: <p>Beide stel je in bij <strong>Site → Notice &amp; popup</strong>. De pop-up kan vanzelf openen kort nadat een bezoeker binnenkomt, of alleen via een link naar <strong>#site-popup</strong>, zoals die in de balk hierboven.</p><p>Sluit een bezoeker de balk of de pop-up, dan blijft die verborgen voor het aantal dagen dat je kiest, zonder cookies.</p>
+
+----
+
+Popupimagealt: 
+
+----
+
+Popupbuttonlabel: 
+
+----
+
+Popupbuttonurl: 

@@ -122,3 +122,27 @@ Description:
 ----
 
 Thumbnail: 
+
+----
+
+Noticetext: Esta es la barra de avisos, configurada en Site → Notice &amp; popup. <a href="#site-popup">Abrir la ventana emergente</a>
+
+----
+
+Popuptitle: Esta es la ventana emergente
+
+----
+
+Popuptext: <p>Ambas se configuran en <strong>Site → Notice &amp; popup</strong>. La ventana emergente puede abrirse sola poco después de que llegue un visitante, o solo desde un enlace a <strong>#site-popup</strong>, como el de la barra de arriba.</p><p>Cuando un visitante cierra la barra o la ventana, quedan ocultas durante los días que elijas, sin cookies.</p>
+
+----
+
+Popupimagealt: 
+
+----
+
+Popupbuttonlabel: 
+
+----
+
+Popupbuttonurl: 

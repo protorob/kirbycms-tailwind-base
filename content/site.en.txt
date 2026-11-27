@@ -122,3 +122,63 @@ Description:
 ----
 
 Thumbnail: 
+
+----
+
+Noticetoggle: true
+
+----
+
+Noticeclosable: true
+
+----
+
+Noticedays: 0
+
+----
+
+Noticebackground: 
+
+----
+
+Noticetextcolor: 
+
+----
+
+Popuptoggle: true
+
+----
+
+Popupautoopen: false
+
+----
+
+Popupimage: 
+
+----
+
+Popupdays: 7
+
+----
+
+Noticetext: This is the notice bar, set in Site → Notice &amp; popup. <a href="#site-popup">Open the popup</a>
+
+----
+
+Popuptitle: This is the popup
+
+----
+
+Popuptext: <p>Both are set in <strong>Site → Notice &amp; popup</strong>. The popup can open by itself shortly after a visitor arrives, or only from a link to <strong>#site-popup</strong>, like the one in the bar above.</p><p>Once a visitor closes the bar or the popup, it stays hidden for the number of days you choose, without cookies.</p>
+
+----
+
+Popupimagealt: 
+
+----
+
+Popupbuttonlabel: 
+
+----
+
+Popupbuttonurl: 

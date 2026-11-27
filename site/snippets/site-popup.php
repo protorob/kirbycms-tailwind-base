@@ -6,6 +6,9 @@
 // it, or following its button, saves the dismissal like the notice bar does
 // (see notice-bar.php). The version is a hash of the content, so editing it
 // shows the popup again. Styled by .site-popup in main.css.
+// Any link to #site-popup (or element with data-open-popup) opens it on
+// click, dismissed or not; with "Open automatically" off (popupAutoOpen),
+// that's the only way it opens (data-auto-open="false").
 if (!$site->popupToggle()->toBool()) {
     return;
 }
@@ -18,9 +21,12 @@ $href  = $label->isNotEmpty() ? $site->popupButtonUrl()->toUrl() : null;
 if (!$image && $title->isEmpty() && $text->isEmpty()) {
     return;
 }
-$version = substr(md5(implode('|', [$image?->id(), $title->value(), $text->value(), $label->value(), $href])), 0, 10);
+$autoOpen = $site->popupAutoOpen()->toBool(true);
+// The auto flag is part of the version, so turning it on shows the popup to
+// visitors who had closed it after opening it from a link.
+$version  = substr(md5(implode('|', [$image?->id(), $title->value(), $text->value(), $label->value(), $href, $autoOpen ? 'auto' : 'link'])), 0, 10);
 ?>
-<dialog id="site-popup" class="site-popup print:hidden" data-dismiss="popup" data-version="<?= esc($version, 'attr') ?>" data-days="<?= (int) $site->popupDays()->or(7)->value() ?>"
+<dialog id="site-popup" class="site-popup print:hidden" data-dismiss="popup" data-version="<?= esc($version, 'attr') ?>" data-days="<?= (int) $site->popupDays()->or(7)->value() ?>" data-auto-open="<?= $autoOpen ? 'true' : 'false' ?>"
   <?= $title->isNotEmpty() ? 'aria-labelledby="site-popup-title"' : 'aria-label="' . esc(t('popup.label', 'Announcement'), 'attr') . '"' ?>>
   <div class="relative">
     <?php if ($image): ?>
