@@ -12,5 +12,8 @@ return [
         'nav.menu' => 'Menü',
         'nav.close' => 'Schließen',
         'placeholder.image' => 'Bildplatzhalter',
+        'notice.close' => 'Hinweis schließen',
+        'popup.label' => 'Hinweis',
+        'popup.close' => 'Schließen',
     ],
 ];

@@ -7,6 +7,15 @@ tabs:
       pages:
         type: pages
         sortable: true
+      files:
+        type: files
+        label: Files
+        layout: cards
+        size: small
+        image:
+          cover: true
+        info: "{{ file.dimensions }} · {{ file.niceSize }}"
+        help: Files uploaded to the site itself (logo, homepage hero, popup and sharing images). Delete one only if nothing uses it any more; each page's own files are in that page's Files section.
 
   header:
     label: Header
@@ -37,6 +46,151 @@ tabs:
 
       hero:
         extends: fields/hero
+
+  announcements:
+    label: Notice & popup
+    fields:
+      noticeHeadline:
+        type: headline
+        label: Notice bar
+        help: A thin bar above the header on every page, which visitors can close.
+      noticeToggle:
+        label: Show notice bar
+        type: toggle
+        default: false
+        translate: false
+        text:
+          - "Off"
+          - "On"
+      noticeText:
+        label: Text
+        type: writer
+        inline: true
+        marks: [bold, italic, link]
+        help: One or two short sentences. Set it in each language.
+        when:
+          noticeToggle: true
+      noticeClosable:
+        label: Visitors can close it
+        type: toggle
+        default: true
+        translate: false
+        width: 1/2
+        text:
+          - "No"
+          - "Yes"
+        help: Off = no close button, the bar stays on every page while it's on.
+        when:
+          noticeToggle: true
+      noticeDays:
+        label: Show again after
+        type: number
+        min: 0
+        max: 365
+        step: 1
+        default: 30
+        after: days
+        width: 1/2
+        translate: false
+        help: How long the bar stays hidden for a visitor who closed it. 0 = until they close the browser. Changing the text shows it again to everyone.
+        when:
+          noticeToggle: true
+          noticeClosable: true
+      # Keep these in sync with the theme in src/main.css, like fields/hero.yml's swatches.
+      noticeBackground:
+        label: Background color
+        type: color
+        width: 1/2
+        translate: false
+        help: Empty = the theme's neutral (near black).
+        options: &noticeSwatches
+          "#ffffff": White
+          "#fafafa": Neutral 50
+          "#f5f5f5": Neutral 100
+          "#e5e5e5": Neutral 200
+          "#a3a3a3": Neutral 400
+          "#404040": Neutral 700
+          "#262626": Neutral 800
+          "#171717": Neutral 900
+          "#000000": Black
+        when:
+          noticeToggle: true
+      noticeTextColor:
+        label: Text color
+        type: color
+        width: 1/2
+        translate: false
+        help: Empty = the theme's neutral content (near white). Links use the text color, underlined.
+        options: *noticeSwatches
+        when:
+          noticeToggle: true
+
+      popupHeadline:
+        type: headline
+        label: Popup
+        help: A window shown over the page shortly after a visitor arrives, on every page until they close it.
+      popupToggle:
+        label: Show popup
+        type: toggle
+        default: false
+        translate: false
+        text:
+          - "Off"
+          - "On"
+      popupImage:
+        label: Image
+        type: files
+        multiple: false
+        query: site.images
+        translate: false
+        help: Shown at 3:2 above the text.
+        when:
+          popupToggle: true
+      popupImageAlt:
+        label: Image alt text
+        type: text
+        help: What the image shows, for screen readers. Leave empty if it's only decorative. Set it in each language.
+        when:
+          popupToggle: true
+      popupTitle:
+        label: Title
+        type: text
+        when:
+          popupToggle: true
+      popupText:
+        label: Text
+        type: writer
+        marks: [bold, italic, link]
+        nodes: [paragraph, bulletList]
+        when:
+          popupToggle: true
+      popupButtonLabel:
+        label: Button label
+        type: text
+        width: 1/2
+        help: Optional. No label = no button.
+        when:
+          popupToggle: true
+      popupButtonUrl:
+        label: Button link
+        type: link
+        options: [page, url, email, tel, anchor]
+        width: 1/2
+        when:
+          popupToggle: true
+      popupDays:
+        label: Show again after
+        type: number
+        min: 0
+        max: 365
+        step: 1
+        default: 7
+        after: days
+        width: 1/2
+        translate: false
+        help: How long the popup stays hidden for a visitor who closed it. 0 = until they close the browser. Changing its content shows it again to everyone.
+        when:
+          popupToggle: true
 
   companyInfo:
     label: Company information

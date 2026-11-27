@@ -12,5 +12,8 @@ return [
         'nav.menu' => 'Menu',
         'nav.close' => 'Fermer',
         'placeholder.image' => 'Espace réservé pour image',
+        'notice.close' => 'Fermer l\'avis',
+        'popup.label' => 'Annonce',
+        'popup.close' => 'Fermer',
     ],
 ];

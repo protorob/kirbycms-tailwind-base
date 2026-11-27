@@ -13,5 +13,8 @@ return [
         'nav.menu' => 'Menu',
         'nav.close' => 'Close',
         'placeholder.image' => 'Image placeholder',
+        'notice.close' => 'Close notice',
+        'popup.label' => 'Announcement',
+        'popup.close' => 'Close',
     ],
 ];

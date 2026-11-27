@@ -2,7 +2,7 @@ Title: Política de cookies
 
 ----
 
-Text: [{"content":{"text":"<p>Sustituye este texto por la política de cookies real del sitio antes de publicarlo.</p>"},"id":"657fe236-c1bb-4d02-a9c0-67b733bdd9ac","isHidden":false,"type":"text"}]
+Text: [{"content":{"text":"<p>Sustituye este texto por la política de cookies real del sitio antes de publicarlo.</p>"},"id":"657fe236-c1bb-4d02-a9c0-67b733bdd9ac","isHidden":false,"type":"text"},{"content":{"text":"<p>Si la barra de avisos o la ventana emergente del sitio están activadas (Site → Notice & popup) y se pueden cerrar, describe aquí la entrada <code>site-dismissed</code> que guardan en el Local Storage (o Session Storage) del navegador: técnica, sin cookies, sin enviar nada al servidor, conservada durante los días configurados allí (365 como máximo).</p>"},"id":"20430a29-a9b0-4648-8fed-4b1004e620e2","isHidden":false,"type":"text"}]
 
 ----
 

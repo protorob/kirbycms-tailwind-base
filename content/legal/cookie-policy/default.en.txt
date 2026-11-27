@@ -2,7 +2,7 @@ Title: Cookie Policy
 
 ----
 
-Text: [{"content":{"text":"<p>Replace this with the site's actual cookie policy before going live.</p>"},"id":"657fe236-c1bb-4d02-a9c0-67b733bdd9ac","isHidden":false,"type":"text"}]
+Text: [{"content":{"text":"<p>Replace this with the site's actual cookie policy before going live.</p>"},"id":"657fe236-c1bb-4d02-a9c0-67b733bdd9ac","isHidden":false,"type":"text"},{"content":{"text":"<p>If the site's notice bar or popup is switched on (Site → Notice & popup) and visitors can close it, describe the <code>site-dismissed</code> entry it saves in the browser's Local Storage (or Session Storage): technical, no cookie, nothing sent to the server, kept for the number of days set there (at most 365).</p>"},"id":"20430a29-a9b0-4648-8fed-4b1004e620e2","isHidden":false,"type":"text"}]
 
 ----
 

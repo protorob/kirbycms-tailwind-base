@@ -12,5 +12,8 @@ return [
         'nav.menu' => 'Menu',
         'nav.close' => 'Sluiten',
         'placeholder.image' => 'Tijdelijke afbeelding',
+        'notice.close' => 'Melding sluiten',
+        'popup.label' => 'Mededeling',
+        'popup.close' => 'Sluiten',
     ],
 ];

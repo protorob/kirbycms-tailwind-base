@@ -99,7 +99,9 @@ When this base itself improves (a new convention, a fixed gotcha, a better defau
 
 Every site built from this base needs the same chrome — a header CTA, company info, social links, and privacy/cookie policy links — so it's wired in by default instead of being rebuilt per project. It all lives in `site/blueprints/site.yml`, under Panel → Site Settings:
 
+- **Content tab** — the site's pages and, below them, a **Files** section listing the files uploaded to the site itself (logo, homepage hero, popup and sharing images), so unused ones can be deleted from the Panel. Kirby doesn't warn when a file is still in use, so check first; each page's own files are in that page's Files section.
 - **Header tab** — an icon/label/URL call-to-action button. Rendered by `site/snippets/cta-button.php`, called from `site/snippets/header.php` at the end of the desktop nav, next to the menu button on phones and tablets (hidden there below 360px), and pinned to the bottom of the side panel. Renders nothing if the label or URL is empty.
+- **Notice & popup tab** — a site-wide notice bar and popup, both off by default, see [Notice bar and popup](#notice-bar-and-popup).
 - **Company information tab** — a site logo upload (shown in the header in place of the text title, once set), company name/address/phone/email, and a repeatable social links structure (icon + label + URL).
   - **Legal pages** is a repeatable structure (one `page` picker per row), not a fixed pair of fields — add as many legal pages as a project needs (privacy policy, cookie policy, terms of service, imprint, GDPR, etc.), in whatever order they should appear in the footer. Each row just picks a page; the link text is that page's own title.
   - `content/legal/privacy/` and `content/legal/cookie-policy/` are placeholder pages, grouped under an unlisted `content/legal/` parent page (so none of them appear in the main nav). Add more legal pages as further children of `legal/`. Replace their text with the real policies per project, and add them as rows in this tab's Legal pages structure so the footer links appear.
@@ -107,6 +109,17 @@ Every site built from this base needs the same chrome — a header CTA, company 
 - Icons (CTA and social links) use [`tobimori/kirby-icon-field`](https://github.com/tobimori/kirby-icon-field) (installed via Composer, `type: icon` in the blueprint), reading SVGs from `assets/icons/` (tracked in git, unlike `assets/css`/`assets/js`). A starter set of common platforms ships in that folder (Facebook, Instagram, X, LinkedIn, YouTube, TikTok, WhatsApp, Pinterest) — drop in more `.svg` files there as needed and they show up in the field's picker automatically.
   - The plugin's cache is on (`'tobimori.icon-field' => ['cache' => true]` in `site/config/config.php`), because without it every icon field re-reads and sanitizes all its SVGs, which makes Panel saves on pages with Cards blocks take several seconds. It's keyed by the field's config (folder/sprite/include/exclude) rather than the folder's contents, so **after adding an `.svg`, delete `site/cache/<host>/tobimori/`** or it won't show up in the picker.
   - The Cards block has its own set: the Lucide line icons in `assets/icons/features/` (license alongside them). Add more SVGs there as a project needs them.
+
+### Notice bar and popup
+
+*Site → Notice & popup* switches on, separately, two site-wide announcements that visitors can close:
+
+- **Notice bar** (`site/snippets/notice-bar.php`) — a thin bar above the header on every page, with one or two sentences (bold, italic, links). Background and text colors come from the same neutral swatches as the hero (keep them in sync with the theme); left empty, it uses daisyUI's `neutral`/`neutral-content`. Links take the text color, underlined. Closing it slides it up. With *Visitors can close it* off it has no close button and stays on every page while it's on.
+- **Popup** (`site/snippets/site-popup.php`, rendered by `footer.php`) — a native `<dialog>` with an optional image (cropped to 3:2, with its own translatable alt text field, since the base has no file blueprints), title, text (paragraphs and bullet lists) and an optional button, whose link can be a page (resolved to its URL in the current language), URL, email, phone or anchor. `src/main.js` opens it with `showModal()` 1.5 s after load, or once its image has loaded (up to 6 s), and never on top of another open dialog such as the mobile menu. It fades and rises in and out (`.site-popup` in `src/main.css`, plain CSS since daisyUI's `modal` is excluded); Esc, the backdrop, the close button and the button link all close it.
+
+For each, *Show again after* sets how many days (0–365) it stays hidden for a visitor who closed it; 0 means until they close the browser. The text and title are per language; the toggles, days and colors are not (`translate: false`).
+
+Dismissals are not a cookie: `src/main.js` saves `{ v: version, until: expiry }` per item under one `site-dismissed` key in Local Storage (Session Storage for 0 days), and deletes expired or outdated entries on the next visit. The version is a hash of the content, so editing the text (or, for the popup, the image, title or button) shows it again to everyone. The bar is hidden before the first paint by a tiny inline script that `header.php` prints in `<head>` (`snippet('notice-bar', ['part' => 'head'])`), which reads the same key, so there's no flash or layout shift; rename the key in both places if a project needs its own. The placeholder Cookie Policy has a reminder paragraph: when the bar or popup is used, describe this entry in the real policy.
 
 ### URL fields use Kirby's `link` field
 
@@ -143,7 +156,7 @@ This base ships in seven languages: English (default, at `/`), Italian, Spanish,
 - **Switcher:** `site/snippets/language-switcher.php` is a daisyUI dropdown, in the desktop header and in the top row of the mobile side panel (smaller, via its `$size` param). Closed, it shows the current language code; open, it lists the full language names. It uses daisyUI's focus method, so no JS: it closes on an outside click or when focus leaves.
 - **`<head>`:** `<html lang>` follows the current language, and every page gets `<link rel="alternate" hreflang>` tags for its other language versions plus `x-default`.
 
-The screen reader labels for the menu, breadcrumbs and image placeholders are the `translations` in each `site/languages/{code}.php`. Block names and Panel field names (Section, Cards, *Display children*, …) stay in English in the translated copy, because that's what editors see in the Panel. Portuguese is European Portuguese (`pt_PT`).
+The screen reader labels for the menu, breadcrumbs, image placeholders, notice bar and popup are the `translations` in each `site/languages/{code}.php`. Block names and Panel field names (Section, Cards, *Display children*, …) stay in English in the translated copy, because that's what editors see in the Panel. Portuguese is European Portuguese (`pt_PT`).
 
 **Hero and Section design settings are stored per language.** Their fields aren't `translate: false`, so changing a page's hero alignment or background in English doesn't change it in the other six.
 
@@ -392,13 +405,14 @@ site/
     fields/     ← reusable field fragments (hero.yml, buttons.yml), pulled in via `extends:`
     sections/   ← sidebar fragments (display-children, nav-dropdown, card-fields)
     pages/      ← page blueprints (default.yml has the Content + Hero + SEO tabs)
-    site.yml    ← Header/Company info/SEO tabs (site-wide hero, CTA, socials, legal pages, SEO defaults)
+    site.yml    ← Content (pages + site files)/Header/Notice & popup/Company info/SEO tabs (site-wide hero, CTA, notice bar, popup, socials, legal pages, SEO defaults)
   config/       ← config.php (plugins, SEO, block list; secrets come from .env)
   plugins/      ← custom plugins (blocks-html/, committed) and composer-managed ones (gitignored)
   templates/    ← PHP templates
   snippets/     ← reusable template partials (header, footer, hero, cta-button, breadcrumbs,
                   language-switcher, buttons, page-blocks, page-card, child-cards, placeholder,
-                  feature-icon, blocks/child-pages, blocks/cards, blocks/section, blocks/buttons)
+                  feature-icon, notice-bar, site-popup, blocks/child-pages, blocks/cards,
+                  blocks/section, blocks/buttons)
 ```
 
 ## Notes

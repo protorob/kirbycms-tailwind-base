@@ -2,7 +2,7 @@ Title: Cookie-Richtlinie
 
 ----
 
-Text: [{"content":{"text":"<p>Ersetze dies vor dem Livegang durch die echte Cookie-Richtlinie der Website.</p>"},"id":"657fe236-c1bb-4d02-a9c0-67b733bdd9ac","isHidden":false,"type":"text"}]
+Text: [{"content":{"text":"<p>Ersetze dies vor dem Livegang durch die echte Cookie-Richtlinie der Website.</p>"},"id":"657fe236-c1bb-4d02-a9c0-67b733bdd9ac","isHidden":false,"type":"text"},{"content":{"text":"<p>Wenn die Hinweisleiste oder das Popup der Website aktiv ist (Site → Notice & popup) und Besucher sie schließen können, beschreibe hier den Eintrag <code>site-dismissed</code>, den sie im Local Storage (oder Session Storage) des Browsers speichern: technisch notwendig, kein Cookie, nichts wird an den Server gesendet, gespeichert für die dort eingestellte Anzahl an Tagen (höchstens 365).</p>"},"id":"20430a29-a9b0-4648-8fed-4b1004e620e2","isHidden":false,"type":"text"}]
 
 ----
 

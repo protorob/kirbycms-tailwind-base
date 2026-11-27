@@ -20,8 +20,12 @@ $logoImage = $logo?->resize(400);
     <link rel="alternate" hreflang="x-default" href="<?= $page->url($kirby->defaultLanguage()->code()) ?>">
   <?php endif ?>
   <link rel="stylesheet" href="<?= url('assets/css/main.css') ?>">
+  <?php snippet('notice-bar', ['part' => 'head']) ?>
 </head>
 <body class="min-h-screen flex flex-col bg-base-100 font-sans text-base-content antialiased">
+
+<?php /* Site-wide notice bar (Site → Notice & popup), above the header. */ ?>
+<?php snippet('notice-bar') ?>
 
 <?php /* relative z-40: keeps the desktop dropdowns above <main> (whose fade-in animation creates its own stacking context). */ ?>
 <header id="site-header" class="relative z-40 border-b border-base-300 bg-base-100">
