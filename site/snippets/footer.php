@@ -53,6 +53,7 @@ $legalPages = $site->legalPages()->toStructure();
 </footer>
 
 <?php snippet('site-popup') ?>
-<script type="module" src="<?= url('assets/js/main.js') ?>"></script>
+<?php $mainJs = asset('assets/js/main.js') /* ?v=: see the stylesheet in header.php */ ?>
+<script type="module" src="<?= $mainJs->url() ?>?v=<?= $mainJs->exists() ? $mainJs->modified() : 0 ?>"></script>
 </body>
 </html>

@@ -281,6 +281,8 @@ npm run build   # production build → assets/css/ and assets/js/
 - `site/snippets/header.php` / `site/snippets/footer.php` — shared page chrome, styled with Tailwind utility classes
 - `site/templates/default.php` — default page template
 
+**Cache busting:** `header.php` and `footer.php` append the file's modification time to `main.css` and `main.js` (`?v=…`), which changes with every `npm run build`. After a deploy, visitors get the new CSS and JS on their next page load, with no hard refresh, even when the server sends no caching headers.
+
 ### daisyUI
 
 [daisyUI 5](https://daisyui.com) is a dev dependency, CSS only, loaded with `@plugin "daisyui"` in `main.css`.

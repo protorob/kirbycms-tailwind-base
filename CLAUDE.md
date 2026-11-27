@@ -32,7 +32,7 @@ Panel: `http://localhost:8000/panel` (prompts to create the first admin account)
 
 The port is configurable: `PORT=8001 composer start` (default 8000). `composer.json`'s start script uses `${PORT:-8000}`, which `@php` passes through `sh`, so it works on Linux/macOS/WSL but not native Windows `cmd`.
 
-Always run `npm run build` (or keep `npm run dev` running) after changing CSS classes or JS — templates reference `assets/css/main.css` and `assets/js/main.js` directly, not the `src/` files.
+Always run `npm run build` (or keep `npm run dev` running) after changing CSS classes or JS — templates reference `assets/css/main.css` and `assets/js/main.js` directly, not the `src/` files. `header.php`/`footer.php` add `?v=<file modification time>` (`asset()->modified()`) to both, because a server that sends no `Cache-Control` lets browsers keep serving a stale copy after a deploy; rsync's `-t` (part of `-a`) carries the build's mtime to the server, and an FTP upload gives it a new one, so each build changes the URL. Lazy chunks (Vite's `chunkFileNames`) keep fixed, unversioned names: they only change when their npm packages are updated, and then a hard refresh (or hashed `chunkFileNames`) is needed.
 
 ## Project structure
 

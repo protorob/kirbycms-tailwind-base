@@ -19,7 +19,9 @@ $logoImage = $logo?->resize(400);
     <?php endforeach ?>
     <link rel="alternate" hreflang="x-default" href="<?= $page->url($kirby->defaultLanguage()->code()) ?>">
   <?php endif ?>
-  <link rel="stylesheet" href="<?= url('assets/css/main.css') ?>">
+  <?php /* ?v= is the build's modification time, so browsers fetch the new file after every build and deploy instead of reusing a cached copy (when the server sends no Cache-Control). */ ?>
+  <?php $mainCss = asset('assets/css/main.css') ?>
+  <link rel="stylesheet" href="<?= $mainCss->url() ?>?v=<?= $mainCss->exists() ? $mainCss->modified() : 0 ?>">
   <?php snippet('notice-bar', ['part' => 'head']) ?>
 </head>
 <body class="min-h-screen flex flex-col bg-base-100 font-sans text-base-content antialiased">
