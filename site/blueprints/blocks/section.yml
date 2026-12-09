@@ -6,15 +6,9 @@
 #
 # Background settings can't be shared between languages: a block lives inside
 # the page's translated blocks field, so `translate: false` wouldn't apply.
-.swatches: &swatches
-  "#ffffff": White
-  "#f7f7f7": Light gray
-  "#e5e5e5": Gray
-  "#737373": Mid gray
-  "#404040": Dark gray
-  "#262626": Charcoal
-  "#171717": Ink
-  "#000000": Black
+#
+# Text and background colors are theme roles (theme-color field, see
+# site/plugins/theme), so sections follow the palette and dark mode.
 
 name: Section
 icon: box
@@ -68,9 +62,8 @@ tabs:
           split: Heading beside content
       textColor:
         label: Text color
-        type: color
-        options: *swatches
-        help: Leave empty for the default text color.
+        type: theme-color
+        help: Leave empty for the default text color. On a colored background, pick its text role (Neutral → Text on neutral).
       backgroundType:
         label: Background type
         type: radio
@@ -82,8 +75,7 @@ tabs:
           video: Video
       backgroundColor:
         label: Background color
-        type: color
-        options: *swatches
+        type: theme-color
         help: Leave empty for none on full width sections, and a light gray surface on boxes.
         when:
           backgroundType: color
@@ -120,7 +112,10 @@ tabs:
         label: Overlay color
         type: color
         alpha: true
-        options: *swatches
+        options:
+          "#00000066": Black, 40%
+          "#00000099": Black, 60%
+          "#ffffff99": White, 60%
         default: "#00000066"
         help: Use the transparency slider, an opaque color hides the background completely.
         when:

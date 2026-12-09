@@ -25,7 +25,7 @@ $legalPages = $site->legalPages()->toStructure();
       <?php if ($social->isNotEmpty()): ?>
         <div class="flex items-center gap-4">
           <?php foreach ($social as $link): ?>
-            <a href="<?= esc($link->url(), 'attr') ?>" target="_blank" rel="noopener noreferrer" aria-label="<?= esc($link->label()) ?>" class="text-base-content/60 hover:text-base-content transition-colors [&>svg]:h-5 [&>svg]:w-5 [&>svg]:fill-current">
+            <a href="<?= esc($link->url(), 'attr') ?>" target="_blank" rel="noopener noreferrer" aria-label="<?= esc($link->label()) ?>" class="text-base-content/70 hover:text-base-content transition-colors [&>svg]:h-5 [&>svg]:w-5 [&>svg]:fill-current">
               <?php if ($link->icon()->isNotEmpty()): ?>
                 <?= svg('/assets/icons/' . $link->icon()) ?>
               <?php endif ?>
@@ -35,7 +35,7 @@ $legalPages = $site->legalPages()->toStructure();
       <?php endif ?>
     </div>
 
-    <div class="pt-8 border-t border-base-300 text-sm text-base-content/60 flex flex-col sm:flex-row items-center justify-between gap-2">
+    <div class="pt-8 border-t border-base-300 text-sm text-base-content/70 flex flex-col sm:flex-row items-center justify-between gap-2">
       <span>&copy; <?= date('Y') ?> <?= $site->title() ?></span>
 
       <?php if ($legalPages->isNotEmpty()): ?>
@@ -53,6 +53,9 @@ $legalPages = $site->legalPages()->toStructure();
 </footer>
 
 <?php snippet('site-popup') ?>
+<?php /* Theme customizer (removable plugin): the Customize button, and the panel on /customizer. Print nothing once the plugin is removed. */ ?>
+<?php snippet('theme-customizer/launcher') ?>
+<?php snippet('theme-customizer/panel') ?>
 <?php $mainJs = asset('assets/js/main.js') /* ?v=: see the stylesheet in header.php */ ?>
 <script type="module" src="<?= $mainJs->url() ?>?v=<?= $mainJs->exists() ? $mainJs->modified() : 0 ?>"></script>
 </body>

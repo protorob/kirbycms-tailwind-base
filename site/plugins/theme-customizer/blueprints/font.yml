@@ -1,0 +1,37 @@
+# Font files uploaded in Site → Design → Font files (site/plugins/theme).
+# Files with the same family name form one family; Theme::uploadedFonts()
+# prints an @font-face rule per file. Empty fields are guessed from the
+# filename (e.g. Brand-BoldItalic.woff2 → 700 italic).
+title: Font
+accept:
+  extension: woff2, woff, ttf, otf
+fields:
+  family:
+    label: Family name
+    type: text
+    translate: false
+    help: Same name on every file of the family, e.g. "Brand Sans". Empty = guessed from the filename.
+  fontWeight:
+    label: Weight
+    type: text
+    translate: false
+    width: 1/3
+    placeholder: "400"
+    help: "400, 700, … or a range like 100 900 for a variable font."
+  fontStyle:
+    label: Style
+    type: toggles
+    translate: false
+    width: 1/3
+    options:
+      normal: Normal
+      italic: Italic
+  category:
+    label: Fallback
+    type: toggles
+    translate: false
+    width: 1/3
+    default: sans-serif
+    options:
+      sans-serif: Sans-serif
+      serif: Serif

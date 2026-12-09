@@ -23,6 +23,10 @@
     "start": [
       "Composer\\Config::disableProcessTimeout",
       "@php -S localhost:${PORT:-8000} kirby/router.php"
+    ],
+    "theme:bake": [
+      "Composer\\Config::disableProcessTimeout",
+      "@php site/plugins/theme-customizer/bake.php"
     ]
   }
 }

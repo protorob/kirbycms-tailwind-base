@@ -1,0 +1,298 @@
+# Site → Design, from the theme-customizer plugin (site.yml: design: tabs/theme-customizer).
+# Saved by the customizer's Save button; composer theme:bake writes it into
+# src/main.css and clears it. Empty values keep main.css's.
+label: Design
+icon: palette
+sections:
+  themeFields:
+    type: fields
+    fields:
+      themeHeadline:
+        type: headline
+        label: Theme
+        help: Usually set with the customizer (the Customize button on the site while logged in, or /customizer), then Save. Everything can also be edited here; empty values use the defaults in src/main.css. Once the design is final, run composer theme:bake to write it into src/main.css and remove the customizer.
+      themeCustomizer:
+        label: Customizer for visitors
+        type: toggle
+        translate: false
+        text:
+          - "Off: admins only"
+          - "On: everyone can preview"
+        help: "On: every visitor gets a Customize button and can try palettes and fonts, stored only in their own browser. Admins always have it."
+      themeLight:
+        label: Light palette
+        type: object
+        translate: false
+        help: Every pair (Text on Background, Text on primary, …) should reach 4.5:1 contrast; the customizer checks this for you.
+        fields:
+          base_100:
+            label: Background
+            type: color
+            format: hex
+            alpha: false
+            width: 1/4
+          base_200:
+            label: Surface
+            type: color
+            format: hex
+            alpha: false
+            width: 1/4
+          base_300:
+            label: Border tone
+            type: color
+            format: hex
+            alpha: false
+            width: 1/4
+          base_content:
+            label: Text
+            type: color
+            format: hex
+            alpha: false
+            width: 1/4
+          primary:
+            label: Primary
+            type: color
+            format: hex
+            alpha: false
+            width: 1/4
+          primary_content:
+            label: Text on primary
+            type: color
+            format: hex
+            alpha: false
+            width: 1/4
+          secondary:
+            label: Secondary
+            type: color
+            format: hex
+            alpha: false
+            width: 1/4
+          secondary_content:
+            label: Text on secondary
+            type: color
+            format: hex
+            alpha: false
+            width: 1/4
+          accent:
+            label: Accent
+            type: color
+            format: hex
+            alpha: false
+            width: 1/4
+          accent_content:
+            label: Text on accent
+            type: color
+            format: hex
+            alpha: false
+            width: 1/4
+          neutral:
+            label: Neutral
+            type: color
+            format: hex
+            alpha: false
+            width: 1/4
+          neutral_content:
+            label: Text on neutral
+            type: color
+            format: hex
+            alpha: false
+            width: 1/4
+      themeDark:
+        label: Dark palette
+        type: object
+        translate: false
+        help: Used when the light/dark switch (Header tab) is on and a visitor picks dark (or their system is dark).
+        fields:
+          base_100:
+            label: Background
+            type: color
+            format: hex
+            alpha: false
+            width: 1/4
+          base_200:
+            label: Surface
+            type: color
+            format: hex
+            alpha: false
+            width: 1/4
+          base_300:
+            label: Border tone
+            type: color
+            format: hex
+            alpha: false
+            width: 1/4
+          base_content:
+            label: Text
+            type: color
+            format: hex
+            alpha: false
+            width: 1/4
+          primary:
+            label: Primary
+            type: color
+            format: hex
+            alpha: false
+            width: 1/4
+          primary_content:
+            label: Text on primary
+            type: color
+            format: hex
+            alpha: false
+            width: 1/4
+          secondary:
+            label: Secondary
+            type: color
+            format: hex
+            alpha: false
+            width: 1/4
+          secondary_content:
+            label: Text on secondary
+            type: color
+            format: hex
+            alpha: false
+            width: 1/4
+          accent:
+            label: Accent
+            type: color
+            format: hex
+            alpha: false
+            width: 1/4
+          accent_content:
+            label: Text on accent
+            type: color
+            format: hex
+            alpha: false
+            width: 1/4
+          neutral:
+            label: Neutral
+            type: color
+            format: hex
+            alpha: false
+            width: 1/4
+          neutral_content:
+            label: Text on neutral
+            type: color
+            format: hex
+            alpha: false
+            width: 1/4
+      fontsHeadline:
+        type: headline
+        label: Fonts
+      themeBodySource:
+        label: Body font
+        type: toggles
+        translate: false
+        default: system
+        options:
+          system: System
+          curated: Curated
+          bunny: Bunny Fonts
+          upload: Uploaded
+      themeBodyFont:
+        label: "Body font: curated font"
+        type: select
+        translate: false
+        help: Self-hosted in assets/fonts/ (open licenses, no third-party requests).
+        options:
+          type: query
+          query: site.themeCuratedFonts
+          text: "{{ item.family }} ({{ item.category }})"
+          value: "{{ item.slug }}"
+        when:
+          themeBodySource: curated
+      themeBodyBunny:
+        label: "Body font: Bunny Fonts family"
+        type: text
+        translate: false
+        placeholder: Space Grotesk
+        help: Any family on fonts.bunny.net, spelled as there. Loaded from Bunny Fonts (EU-based, no tracking), a third-party request to mention in the privacy policy.
+        when:
+          themeBodySource: bunny
+      themeBodyUpload:
+        label: "Body font: uploaded font"
+        type: select
+        translate: false
+        help: Families from the Font files below.
+        options:
+          type: query
+          query: site.themeUploadedFonts
+          text: "{{ item.family }}"
+          value: "{{ item.family }}"
+        when:
+          themeBodySource: upload
+      themeHeadingSource:
+        label: Heading font
+        type: toggles
+        translate: false
+        default: body
+        options:
+          body: Same as body
+          system: System
+          curated: Curated
+          bunny: Bunny Fonts
+          upload: Uploaded
+      themeHeadingFont:
+        label: "Heading font: curated font"
+        type: select
+        translate: false
+        help: Self-hosted in assets/fonts/ (open licenses, no third-party requests).
+        options:
+          type: query
+          query: site.themeCuratedFonts
+          text: "{{ item.family }} ({{ item.category }})"
+          value: "{{ item.slug }}"
+        when:
+          themeHeadingSource: curated
+      themeHeadingBunny:
+        label: "Heading font: Bunny Fonts family"
+        type: text
+        translate: false
+        placeholder: Space Grotesk
+        help: Any family on fonts.bunny.net, spelled as there. Loaded from Bunny Fonts (EU-based, no tracking), a third-party request to mention in the privacy policy.
+        when:
+          themeHeadingSource: bunny
+      themeHeadingUpload:
+        label: "Heading font: uploaded font"
+        type: select
+        translate: false
+        help: Families from the Font files below.
+        options:
+          type: query
+          query: site.themeUploadedFonts
+          text: "{{ item.family }}"
+          value: "{{ item.family }}"
+        when:
+          themeHeadingSource: upload
+      shapeHeadline:
+        type: headline
+        label: Shape and type
+      themeRadius:
+        label: Corner radius
+        type: toggles
+        translate: false
+        default: soft
+        width: 1/2
+        options:
+          sharp: Sharp
+          soft: Soft
+          round: Round
+      themeScale:
+        label: Heading style
+        type: toggles
+        translate: false
+        default: default
+        width: 1/2
+        options:
+          default: Default
+          classic: Classic
+          editorial: Editorial
+          compact: Compact
+  fontFiles:
+    type: files
+    label: Font files
+    template: font
+    help: Upload .woff2 (best), .woff, .ttf or .otf files, one per weight/style or one variable file. Set each file's family name, then pick it under "Uploaded" above. Only upload fonts whose license allows web use.
+    info: "{{ file.family.or(file.name) }}"
+    uploads:
+      template: font
+      accept: .woff2,.woff,.ttf,.otf

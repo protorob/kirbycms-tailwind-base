@@ -1,0 +1,37 @@
+Title: Personalizador
+
+----
+
+Text: [{"content":{"text":"<p>El personalizador cambia el aspecto del sitio sin tocar código: una paleta de doce roles de color, una fuente para el texto y otra para los títulos, el redondeo de las esquinas y el estilo de los títulos. Se abre en una página hecha con todos los bloques, y todo se actualiza sobre la marcha.</p>"},"id":"37d8591b-5364-5e3d-b581-36e0ab744c8e","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Probar un tema"},"id":"9b3abfd7-d95c-5397-948b-9ce2021727ee","isHidden":false,"type":"heading"},{"content":{"text":"<p>Los administradores con sesión iniciada ven siempre un botón <strong>Personalizar</strong> abajo a la izquierda. Activa <em>Customizer for visitors</em> en Site → Design y lo tendrán todos. Una vista previa se guarda solo en ese navegador y acompaña al visitante por todo el sitio, hasta que pulsa Restablecer.</p>"},"id":"aa92d775-92e0-5f4b-97e6-441137f3e2f6","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><p><strong>Paletas</strong>: doce preajustes claros y seis oscuros, todos conformes con WCAG AA. Al elegir uno claro se fija también su pareja oscura.</p></li><li><p><strong>Colores</strong>: edita cualquier rol. Cada color de texto muestra su relación de contraste con su fondo, y Auto elige el más legible.</p></li><li><p><strong>Fuentes</strong>: doce familias de código abierto alojadas en el sitio, cualquier familia de Bunny Fonts o archivos de fuentes subidos en Site → Design.</p></li><li><p><strong>Forma y texto</strong>: esquinas rectas, suaves o redondeadas, y cuatro estilos de títulos.</p></li></ul>"},"id":"38be12c2-ccf7-547e-b23f-45401dcc244a","isHidden":false,"type":"list"},{"content":{"level":"h2","text":"Guardarlo"},"id":"8c29b364-6be7-52d3-a34d-3189c556780b","isHidden":false,"type":"heading"},{"content":{"text":"<p>Los administradores tienen un botón <strong>Guardar</strong>, que escribe el tema en Site → Design para todos los visitantes; una paleta que no supera una comprobación de contraste pide confirmación antes. <strong>Exportar CSS</strong> da el mismo tema como código para <code>src/main.css</code>, para integrarlo definitivamente en un proyecto.</p>"},"id":"64039178-8aba-500b-83ec-c0085b9fd7bd","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Los colores siguen la paleta"},"id":"2f1cfd17-babf-5df9-bada-1d557403c87b","isHidden":false,"type":"heading"},{"content":{"text":"<p>Los campos de color del hero, de los bloques Section y Buttons y de la barra de avisos guardan un rol de la paleta, como Primario o Superficie, no un color fijo. Cambias la paleta y todos la siguen. Para las excepciones sigue habiendo un color personalizado.</p>"},"id":"9b39d871-ac10-5418-b64f-00184ed49894","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Claro y oscuro"},"id":"9ff5caa5-278a-5fc6-a0dc-b169c60b27c8","isHidden":false,"type":"heading"},{"content":{"text":"<p>Con <em>Light/dark switch</em> activado, en la cabecera aparece un botón con sol y luna. Sigue el ajuste del sistema del visitante hasta que elige, y recuerda su elección.</p>"},"id":"7d4d0057-ff13-5b82-a96c-939d384b199e","isHidden":false,"type":"text"},{"content":{"buttons":[{"icon":"","label":"Abrir el personalizador","url":"/es/customizer","color":"primary","textcolor":"primary-content"}]},"id":"4f212c44-8e27-56e0-b98d-06dc9f8c2485","isHidden":false,"type":"buttons"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Prueba paletas, fuentes, esquinas y estilos de títulos en directo y guárdalos para todos los visitantes.
+
+----
+
+Cardimage: - file://cardcstmzr000001
+
+----
+
+Herotoggle: false
+
+----
+
+Description: El personalizador del tema de este starter de Kirby: paletas accesibles, fuentes incluidas, de Bunny y subidas, redondeo de esquinas, estilos de títulos y modo oscuro.
+
+----
+
+Uuid: ftrcstmzr0000001
+
+----
+
+Slug: personalizador

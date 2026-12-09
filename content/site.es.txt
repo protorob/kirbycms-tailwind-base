@@ -26,7 +26,7 @@ Herodescription: Un starter de Kirby con criterio propio: cabecera, pie de pági
 
 ----
 
-Herotextcolor: #262626
+Herotextcolor: base-content
 
 ----
 
@@ -37,14 +37,14 @@ Herobuttons:
   label: Ver en GitHub
   url: >
     https://github.com/protorob/kirbycms-tailwind-base
-  color: '#171717'
-  textcolor: '#ffffff'
+  color: primary
+  textcolor: primary-content
 - 
   icon: ""
   label: Explora los bloques personalizados
   url: page://kityrc7n88alxikr
-  color: '#ffffff'
-  textcolor: '#171717'
+  color: base-100
+  textcolor: base-content
 
 ----
 
@@ -72,7 +72,7 @@ Herooverlaycolor:
 
 ----
 
-Herobackgroundcolor: #e5e5e5
+Herobackgroundcolor: base-300
 
 ----
 

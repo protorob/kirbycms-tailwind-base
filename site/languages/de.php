@@ -15,5 +15,6 @@ return [
         'notice.close' => 'Hinweis schließen',
         'popup.label' => 'Hinweis',
         'popup.close' => 'Schließen',
+        'theme.dark' => 'Dunkelmodus',
     ],
 ];

@@ -2,7 +2,7 @@ Title: Hinweisleiste und Popup
 
 ----
 
-Text: [{"content":{"text":"<p>Zwei websiteweite Hinweise, einzeln einzuschalten unter <strong>Site → Notice &amp; popup</strong>, und beide von Besuchern schließbar. Die Leiste oben auf dieser Seite und das Popup, das sie öffnet, sind die Live-Demo.</p>"},"id":"7bc81728-971b-53a9-8870-19b3aec9dffd","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Hinweisleiste"},"id":"ecb3a101-d204-5e95-92e5-afde42aad59c","isHidden":false,"type":"heading"},{"content":{"text":"<p>Eine schmale Leiste über dem Header auf jeder Seite, mit ein oder zwei kurzen Sätzen. Text kann fett, kursiv oder ein Link sein. Hintergrund- und Textfarbe sind optional: Leer gelassen nutzt die Leiste das Fast-Schwarz und Fast-Weiß des Themes.</p>"},"id":"08fc5193-bacf-5eb5-b6b2-d28704a812c6","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><p><strong>Visitors can close it</strong>: Aus entfernt den Schließen-Button, die Leiste bleibt dann auf jeder Seite, solange sie eingeschaltet ist.</p></li><li><p><strong>Show again after</strong>: wie viele Tage sie für Besucher, die sie geschlossen haben, verborgen bleibt. 0 bedeutet, bis sie den Browser schließen.</p></li></ul>"},"id":"7ab9d69f-f0f0-5bb1-a500-a96a765c1a9b","isHidden":false,"type":"list"},{"content":{"level":"h2","text":"Popup"},"id":"d06d3993-c9cc-5e66-b889-095c697e06b4","isHidden":false,"type":"heading"},{"content":{"text":"<p>Ein Fenster über der Seite, mit optionalem Bild (auf 3:2 zugeschnitten), Titel, Text und optionalem Button. Esc, ein Klick daneben und der Schließen-Button schließen es.</p>"},"id":"a6761414-04f1-504a-9607-064da52c75f7","isHidden":false,"type":"text"},{"content":{"text":"<p>Mit <strong>Open automatically</strong> erscheint es kurz nach dem Besuch einer Seite, bis es geschlossen wird. Ausgeschaltet, wie auf dieser Website, öffnet es sich nur über einen Link auf <code>#site-popup</code>, wie den Button unten. In einem Textfeld ist das ein Link vom Typ <em>Anchor</em> mit <code>site-popup</code>.</p>"},"id":"68e3fba6-9583-5ff1-b053-f6ce0d77bdab","isHidden":false,"type":"text"},{"content":{"buttons":[{"icon":"","label":"Popup öffnen","url":"#site-popup","color":"#171717","textcolor":"#ffffff"}]},"id":"3f95ee43-b1a3-5818-95a2-e63cededbfc9","isHidden":false,"type":"buttons"},{"content":{"level":"h2","text":"Geschlossen bleibt geschlossen, bis sich der Inhalt ändert"},"id":"b244f89c-1325-54f2-8172-eb7d2af64d0a","isHidden":false,"type":"heading"},{"content":{"text":"<p>Dass Leiste oder Popup geschlossen wurden, merkt sich der Browser im Local Storage, nicht in einem Cookie. Wer den Text bearbeitet (oder Bild, Titel oder Button des Popups), zeigt sie allen wieder an. Nutzt ein Projekt sie, gehört das in die Cookie-Richtlinie: Die Platzhalter-Richtlinie enthält einen Hinweis darauf.</p>"},"id":"40a528a9-3cca-5532-a7af-74b4d8b18e66","isHidden":false,"type":"text"}]
+Text: [{"content":{"text":"<p>Zwei websiteweite Hinweise, einzeln einzuschalten unter <strong>Site → Notice &amp; popup</strong>, und beide von Besuchern schließbar. Die Leiste oben auf dieser Seite und das Popup, das sie öffnet, sind die Live-Demo.</p>"},"id":"7bc81728-971b-53a9-8870-19b3aec9dffd","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Hinweisleiste"},"id":"ecb3a101-d204-5e95-92e5-afde42aad59c","isHidden":false,"type":"heading"},{"content":{"text":"<p>Eine schmale Leiste über dem Header auf jeder Seite, mit ein oder zwei kurzen Sätzen. Text kann fett, kursiv oder ein Link sein. Hintergrund- und Textfarbe sind optional: Leer gelassen nutzt die Leiste das Fast-Schwarz und Fast-Weiß des Themes.</p>"},"id":"08fc5193-bacf-5eb5-b6b2-d28704a812c6","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><p><strong>Visitors can close it</strong>: Aus entfernt den Schließen-Button, die Leiste bleibt dann auf jeder Seite, solange sie eingeschaltet ist.</p></li><li><p><strong>Show again after</strong>: wie viele Tage sie für Besucher, die sie geschlossen haben, verborgen bleibt. 0 bedeutet, bis sie den Browser schließen.</p></li></ul>"},"id":"7ab9d69f-f0f0-5bb1-a500-a96a765c1a9b","isHidden":false,"type":"list"},{"content":{"level":"h2","text":"Popup"},"id":"d06d3993-c9cc-5e66-b889-095c697e06b4","isHidden":false,"type":"heading"},{"content":{"text":"<p>Ein Fenster über der Seite, mit optionalem Bild (auf 3:2 zugeschnitten), Titel, Text und optionalem Button. Esc, ein Klick daneben und der Schließen-Button schließen es.</p>"},"id":"a6761414-04f1-504a-9607-064da52c75f7","isHidden":false,"type":"text"},{"content":{"text":"<p>Mit <strong>Open automatically</strong> erscheint es kurz nach dem Besuch einer Seite, bis es geschlossen wird. Ausgeschaltet, wie auf dieser Website, öffnet es sich nur über einen Link auf <code>#site-popup</code>, wie den Button unten. In einem Textfeld ist das ein Link vom Typ <em>Anchor</em> mit <code>site-popup</code>.</p>"},"id":"68e3fba6-9583-5ff1-b053-f6ce0d77bdab","isHidden":false,"type":"text"},{"content":{"buttons":[{"icon":"","label":"Popup öffnen","url":"#site-popup","color":"primary","textcolor":"primary-content"}]},"id":"3f95ee43-b1a3-5818-95a2-e63cededbfc9","isHidden":false,"type":"buttons"},{"content":{"level":"h2","text":"Geschlossen bleibt geschlossen, bis sich der Inhalt ändert"},"id":"b244f89c-1325-54f2-8172-eb7d2af64d0a","isHidden":false,"type":"heading"},{"content":{"text":"<p>Dass Leiste oder Popup geschlossen wurden, merkt sich der Browser im Local Storage, nicht in einem Cookie. Wer den Text bearbeitet (oder Bild, Titel oder Button des Popups), zeigt sie allen wieder an. Nutzt ein Projekt sie, gehört das in die Cookie-Richtlinie: Die Platzhalter-Richtlinie enthält einen Hinweis darauf.</p>"},"id":"40a528a9-3cca-5532-a7af-74b4d8b18e66","isHidden":false,"type":"text"}]
 
 ----
 
@@ -38,7 +38,7 @@ Herodescription:
 
 ----
 
-Herotextcolor: #ffffff
+Herotextcolor: neutral-content
 
 ----
 
@@ -66,11 +66,11 @@ Heroimageoverlay: false
 
 ----
 
-Herooverlaycolor: #000000
+Herooverlaycolor: #00000066
 
 ----
 
-Herobackgroundcolor: #171717
+Herobackgroundcolor: neutral
 
 ----
 

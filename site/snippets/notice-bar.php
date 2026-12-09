@@ -16,10 +16,10 @@ if (!$site->noticeToggle()->toBool() || $text->isEmpty()) {
 }
 $version  = substr(md5($text->value()), 0, 10);
 $closable = $site->noticeClosable()->toBool(true);
-// Colors are picked at runtime in the Panel, so they're inline styles, not
-// classes. Default: the theme's neutral / neutral-content (classes below).
-$background = $site->noticeBackground()->value();
-$textColor  = $site->noticeTextColor()->value();
+// Theme roles or custom hex values (theme-color field), as inline styles.
+// Default: the theme's neutral / neutral-content (classes below).
+$background = $site->noticeBackground()->toThemeColor();
+$textColor  = $site->noticeTextColor()->toThemeColor();
 $style = implode(' ', array_filter([
     $background ? 'background-color: ' . $background . ';' : null,
     $textColor ? 'color: ' . $textColor . ';' : null,

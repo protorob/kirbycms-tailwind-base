@@ -100,8 +100,9 @@ When this base itself improves (a new convention, a fixed gotcha, a better defau
 Every site built from this base needs the same chrome — a header CTA, company info, social links, and privacy/cookie policy links — so it's wired in by default instead of being rebuilt per project. It all lives in `site/blueprints/site.yml`, under Panel → Site Settings:
 
 - **Content tab** — the site's pages and, below them, a **Files** section listing the files uploaded to the site itself (logo, homepage hero, popup and sharing images), so unused ones can be deleted from the Panel. Kirby doesn't warn when a file is still in use, so check first; each page's own files are in that page's Files section.
-- **Header tab** — an icon/label/URL call-to-action button. Rendered by `site/snippets/cta-button.php`, called from `site/snippets/header.php` at the end of the desktop nav, next to the menu button on phones and tablets (hidden there below 360px), and pinned to the bottom of the side panel. Renders nothing if the label or URL is empty.
+- **Header tab** — the header layout (see [Header layout](#header-layout)), the light/dark switch (see [Theme customizer](#theme-customizer)) and an icon/label/URL call-to-action button. Rendered by `site/snippets/cta-button.php`, called from `site/snippets/header.php` at the end of the desktop nav, next to the menu button on phones and tablets (hidden there below 360px), and pinned to the bottom of the side panel. Renders nothing if the label or URL is empty.
 - **Notice & popup tab** — a site-wide notice bar and popup (on in this repo as a demo of themselves; switch them off in a new project), see [Notice bar and popup](#notice-bar-and-popup).
+- **Design tab** — from the removable theme-customizer plugin: palettes, fonts, corners and heading style, see [Theme customizer](#theme-customizer). The light/dark switch is in the Header tab.
 - **Company information tab** — a site logo upload (shown in the header in place of the text title, once set), company name/address/phone/email, and a repeatable social links structure (icon + label + URL).
   - **Legal pages** is a repeatable structure (one `page` picker per row), not a fixed pair of fields — add as many legal pages as a project needs (privacy policy, cookie policy, terms of service, imprint, GDPR, etc.), in whatever order they should appear in the footer. Each row just picks a page; the link text is that page's own title.
   - `content/legal/privacy/` and `content/legal/cookie-policy/` are placeholder pages, grouped under an unlisted `content/legal/` parent page (so none of them appear in the main nav). Add more legal pages as further children of `legal/`. Replace their text with the real policies per project, and add them as rows in this tab's Legal pages structure so the footer links appear.
@@ -114,7 +115,7 @@ Every site built from this base needs the same chrome — a header CTA, company 
 
 *Site → Notice & popup* switches on, separately, two site-wide announcements that visitors can close:
 
-- **Notice bar** (`site/snippets/notice-bar.php`) — a thin bar above the header on every page, with one or two sentences (bold, italic, links). Background and text colors come from the same neutral swatches as the hero (keep them in sync with the theme); left empty, it uses daisyUI's `neutral`/`neutral-content`. Links take the text color, underlined. Closing it slides it up. With *Visitors can close it* off it has no close button and stays on every page while it's on.
+- **Notice bar** (`site/snippets/notice-bar.php`) — a thin bar above the header on every page, with one or two sentences (bold, italic, links). Background and text colors are theme colors (see [Theme customizer](#theme-customizer)); left empty, it uses daisyUI's `neutral`/`neutral-content`. Links take the text color, underlined. Closing it slides it up. With *Visitors can close it* off it has no close button and stays on every page while it's on.
 - **Popup** (`site/snippets/site-popup.php`, rendered by `footer.php`) — a native `<dialog>` with an optional image (cropped to 3:2, with its own translatable alt text field, since the base has no file blueprints), title, text (paragraphs and bullet lists) and an optional button, whose link can be a page (resolved to its URL in the current language), URL, email, phone or anchor. `src/main.js` opens it with `showModal()` 1.5 s after load, or once its image has loaded (up to 6 s), and never on top of another open dialog such as the mobile menu. With *Open automatically* off (`popupAutoOpen`) it never opens by itself, only from a link. It fades and rises in and out (`.site-popup` in `src/main.css`, plain CSS since daisyUI's `modal` is excluded); Esc, the backdrop, the close button and the button link all close it.
 
 **Opening the popup from a link:** any link to `#site-popup` opens it, whatever *Open automatically* says and even if the visitor already closed it. In a writer field (the notice bar's text, a Text block, …) add a link of type *Anchor* with `site-popup`; in a template, use `<a href="#site-popup">` or add `data-open-popup` to any element (e.g. a `<button>`). A link to `/some-page#site-popup` only opens it when it points to the current page. If the link is inside the mobile menu, the menu closes first. When the popup is switched off such links do nothing. The demo in this repo works this way: the notice bar is on, with an *Open the popup* link, and the popup is set to open only from links.
@@ -132,6 +133,17 @@ The `page`/`file` options are excluded from `ctaUrl` and `social.url`: those sto
 ## Navigation and breadcrumbs
 
 - **Desktop nav** (from `lg`, 1024px) — `header.php` lists `$site->children()->listed()`. A page with listed children gets a CSS-only daisyUI `dropdown dropdown-hover` (opens on hover or keyboard focus, no JS), where each row shows the child's Card image and Page excerpt. One level deep only, and capped with `max-h` plus scrolling for long lists. `#site-header` is `relative z-40` so the dropdowns stay above `<main>`, whose fade-in animation creates its own stacking context.
+
+### Header layout
+
+*Site → Header → Header layout* (also in the [theme customizer](#theme-customizer), with a live preview; Save writes these fields):
+
+- **Sticky header** — off by default. On, `#site-header` is `position: sticky` and, from `lg`, compacts from 108 to 72px (logo 80 → 48px) once the page has scrolled past it: `src/main.js` adds `.is-scrolled`, measured from `#site-header-start` (below the notice bar), and the header's bottom margin grows by what the bar loses, so the page never jumps.
+- **Header width** — *Content* (the `max-w-site` container, aligned with the page) or *Wide* (up to 1920px, with 3rem side padding from 1536px). Only differs on screens wider than the site container.
+- **Menu position** — *Right* (logo left, menu and buttons right) or *Centered* (a `1fr auto 1fr` grid: menu centered on the page, buttons right). From `lg`; below it the menu button opens the side panel either way.
+- **Language switcher** — *Labels*, *Flags* or *Flags + labels*, with a choice of flag for English (UK/US) and Portuguese (Portugal/Brazil). See [Multi-language support](#multi-language-support).
+
+`Base\Theme::headerAttributes()` (core theme plugin) prints them on `<html>` as `data-header-sticky`, `data-header-width`, `data-header-layout`, `data-lang-display` and `data-dark-switch`, and `main.css` (*Header layout* and *Language switcher* rules) styles each variant from those attributes. That keeps the markup identical between variants, which is what lets the customizer preview them by changing one attribute.
 - **Show subpages in main menu** — a per-page toggle (`navDropdown`, `sections/nav-dropdown.yml`, in the page's sidebar). Off makes a top-level page a plain menu link, on desktop and in the side panel. It's read with `toBool(true)`, so pages saved before the field existed keep their dropdown.
 - **Side panel** (below `lg`) — the menu button opens a native `<dialog id="mobile-menu">` with `showModal()` (`src/main.js`, styled by `.mobile-panel` in `main.css`). Esc, the backdrop and the close button all close it, and page scrolling is locked behind it. It has the logo, language dropdown and close button on top, the scrolling page list (children always listed, indented, as there's no hover on touch screens) and the CTA pinned at the bottom.
 - **Breadcrumbs** — `site/snippets/breadcrumbs.php` renders Home › Parent › Current on any nested page (it's skipped on top-level pages), below the hero when there is one, otherwise above the page title. It's an accessible `<nav aria-label>` with an ordered list, and it also outputs schema.org `BreadcrumbList` JSON-LD for search engines. Called from `default.php`.
@@ -147,7 +159,7 @@ The hero banner's fields (eyebrow, title, description, buttons, background) live
 - **Layout toggle**: "Full width" vs "Contained" (`heroFullWidth`) — contained shows the hero as a rounded, inset card; full width bleeds it edge-to-edge with square corners, flush against the header.
 - **Text alignment**: Center (default), Left or Right (`heroAlign`). Left and right use the same container as the header, so a full width hero lines up with the logo and the menu; center is a narrower centered column. Eyebrow, title, description and buttons all follow it. A hero saved before the field existed renders centered.
 - **Background**: a radio picks Image or Solid color; the relevant fields (image upload, "add color overlay" toggle + overlay color, or background color) appear conditionally via blueprint `when:` — each condition is a single exact-value match, since Kirby's `when` only supports "and" logic natively (no plugin needed here).
-- Color fields use Kirby's [color field](https://getkirby.com/docs/reference/panel/fields/color) with a shared set of swatches (a YAML anchor `&heroSwatches` at the top of `fields/hero.yml`) matching this base's default neutral palette — update those hex values (and the ones in `blocks/section.yml`) once a project defines its own brand colors in `src/main.css`'s daisyUI theme.
+- Background, text and button colors are `theme-color` fields: they store a palette role (Primary, Surface, …) so they follow the theme, or a custom hex color. See [Theme customizer](#theme-customizer). The overlay color is a plain color field with transparency.
 - Renders nothing if eyebrow/title/description/buttons are all empty — a page with the toggle on but no hero content shows nothing extra (and no `<h1>` at all, so fill in at least a title).
 - Colors are applied via inline `style` attributes (not Tailwind classes) since they're arbitrary values chosen at runtime in the Panel, not known at Tailwind's build time. Each dynamic value is escaped once with `esc($value, 'attr')` (the attribute-embedding context) — escaping with `'css'` first and `'attr'` again double-encodes and corrupts the style string.
 
@@ -155,7 +167,7 @@ The hero banner's fields (eyebrow, title, description, buttons, background) live
 
 This base ships in seven languages: English (default, at `/`), Italian, Spanish, Portuguese, Dutch, German and French (at `/it`, `/es`, and so on). `'languages' => true` is on in `config.php`, and every page in `content/` has one `.{code}.txt` file per language, with a translated `Slug:` where the URL differs. No translation plugin is installed: the translations are plain content, editable in the Panel. On each page:
 
-- **Switcher:** `site/snippets/language-switcher.php` is a daisyUI dropdown, in the desktop header and in the top row of the mobile side panel (smaller, via its `$size` param). Closed, it shows the current language code; open, it lists the full language names. It uses daisyUI's focus method, so no JS: it closes on an outside click or when focus leaves.
+- **Switcher:** `site/snippets/language-switcher.php` is a daisyUI dropdown, in the desktop header and in the top row of the mobile side panel (smaller, via its `$size` param). Closed, it shows the current language code; open, it lists the full language names. *Site → Header → Language switcher* can show flags instead, or both: flags are the 4:3 SVGs in `assets/flags/` ([flag-icons](https://github.com/lipis/flag-icons), MIT, license alongside), named by country code and picked by `Base\Theme::flag()`; English and Portuguese use the flag set in Site → Header. A language without a flag file shows its label; in flags mode names stay for screen readers and as tooltips. Add a flag file per new language (e.g. `ja.svg`). It uses daisyUI's focus method, so no JS: it closes on an outside click or when focus leaves.
 - **`<head>`:** `<html lang>` follows the current language, and every page gets `<link rel="alternate" hreflang>` tags for its other language versions plus `x-default`.
 
 The screen reader labels for the menu, breadcrumbs, image placeholders, notice bar and popup are the `translations` in each `site/languages/{code}.php`. Block names and Panel field names (Section, Cards, *Display children*, …) stay in English in the translated copy, because that's what editors see in the Panel. Portuguese is European Portuguese (`pt_PT`).
@@ -267,17 +279,56 @@ Handled by `kirby-helpers`, configured in `site/config/config.php` under `'johan
 
 **`/robots.txt`** allows all crawlers and points to the sitemap.
 
+## Theme customizer
+
+A palette, fonts, corner radius and heading style that can be tried and set without touching code, while a project's design is being decided — then baked into `src/main.css` and removed, so the finished site carries none of it. It's two plugins:
+
+- **`site/plugins/theme/` — stays.** The `theme-color` Panel field and `$field->toThemeColor()`, the light/dark switch and the heading variables. Content colors (hero, Section, Buttons, notice bar) store a palette role (`primary`, `base-200`, `neutral-content`, …) or a custom hex, and `toThemeColor()` turns them into `var(--color-primary)` or the hex, so they follow whatever palette `main.css` has. The field's swatches are read from the built `assets/css/main.css`. Overlay colors stay plain color fields, since they need transparency.
+- **`site/plugins/theme-customizer/` — removable.** Everything else, in one folder: the `/customizer` page, the panel (plain JS/CSS served from the plugin's `assets/`, no build step), the 12 self-hosted fonts, the palette presets, Site → Design, the Save route and the Customize button. The base only has one line for it in `site.yml` (`design: tabs/theme-customizer`) and the `theme-customizer/*` snippet calls in `header.php`/`footer.php`, which print nothing when the plugin is gone.
+
+### Using the customizer
+
+`/customizer` is a virtual page served by the plugin (no `content/` folder, `noindex`, not in the sitemap): the site's own default layout with a hero and every block type and color role, in all languages (`showcase/<lang>.txt`; its Child pages block shows the first listed page with subpages). It opens from a **Customize** button at the bottom left of every page, shown to logged-in admins, or to everyone when *Site → Design → Customizer for visitors* is on; otherwise it's a 404. The panel offers:
+
+- **Palettes** — 12 light and 6 dark presets (`palettes.json`); a light one also picks its dark partner. Every preset passes WCAG AA (4.5:1) on each text/background pair; after editing `palettes.json`, run `npm run check:palettes`.
+- **Colors** — each of daisyUI's 12 roles, with live contrast ratios (text on background, surface and border tone, muted text at 70%, each `*-content` on its color) and an *Auto* button that picks the most readable text color. The math is `assets/contrast.js`.
+- **Fonts** — body and headings (headings follow the body unless set): the system stack; 12 variable fonts (Fontsource woff2, latin, OFL, `assets/fonts/fonts.json`); any family on [Bunny Fonts](https://fonts.bunny.net) (checked when loaded); or font files uploaded in *Site → Design → Font files* (woff2/woff/ttf/otf, file blueprint `files/font`: family, weight or variable range, style, serif/sans fallback; empty fields are guessed from the filename).
+- **Header** — sticky, width, menu position, language switcher (labels/flags/both, and the English and Portuguese flags) and the **light/dark switch**: the [header layout](#header-layout) options of Site → Header, previewed live. They belong to the core, so they stay when the customizer is removed (bake doesn't touch them).
+- **Corners** (sharp/soft/round → `--radius-*`) and **heading style** (default/classic/editorial/compact → `--heading-weight`, `--heading-tracking`, `--heading-scale`).
+- **Light/Dark** to preview either palette.
+
+Changes apply instantly through `<style id="theme-preview">` (header options through the `<html>` attributes), and the preview is kept in Local Storage (`site-theme-preview`, re-applied before the first paint on every page), so it follows the visitor around the site until they press **Reset**, in the panel or on the Customize button. Visitors never change the site for anyone else. Admins get **Save**, which posts to `/theme/save` (admin only, CSRF-checked) and writes Site → Design for everyone; a palette failing a contrast check asks first. The saved theme is printed after `main.css` as a small `<style id="theme">` (only what differs), plus a Bunny `<link>` if needed. **Export CSS** shows the same theme as code.
+
+### Baking it in and removing it
+
+When the design is final:
+
+```bash
+composer theme:bake                # Site → Design → src/main.css, then clears Site → Design
+npm run build
+composer theme:bake -- --remove    # bake (if anything's left) and delete the customizer
+npm run build
+```
+
+`theme:bake` writes the palette and corners into the `monochrome` theme block, the dark palette into `html[data-theme="dark"]`, the heading style into `:root`, and the fonts into `@theme` (`--font-sans`, `--font-heading`) with their `@font-face` rules between `/* Fonts, from composer theme:bake … */` markers. Font files go to `src/fonts/<family>/` (tracked) and Vite emits them to `assets/fonts/` (gitignored, deployed with the build): curated and uploaded files are copied, **Bunny fonts are downloaded** (latin and latin-ext subsets), so the finished site makes no third-party font requests. `--dry-run` shows what would change. `--remove` then deletes `site/plugins/theme-customizer/`, its line in `site.yml`, the snippet calls, and the `theme:bake`/`check:palettes` scripts. Afterwards, delete the Customizer page from the Features demo pages (if they're still there) and the `site-theme-preview` paragraph from the Cookie Policy. The core plugin and the content colors keep working unchanged.
+
+To bring the customizer back into a project, copy the folder from this repo and re-add the `site.yml` line and the three snippet calls; it starts from whatever `main.css` has.
+
+**Light/dark switch.** With *Site → Header → Light/dark switch* on, a sun/moon button (`theme/toggle.php`) sits in the header bar and the side panel. It follows the visitor's system setting until they choose; the choice is saved as `theme-mode` in Local Storage, and an inline `<head>` script sets `<html data-theme="dark">` before the first paint, so there's no flash. The dark palette is the `html[data-theme="dark"]` block in `main.css`. Off, the site is light only.
+
+**Privacy.** `theme-mode` and `site-theme-preview` are Local Storage entries, not cookies; the placeholder Cookie Policy reminds editors to describe them. Bunny Fonts, while the customizer is in use, is a third-party request (EU-based, no tracking); baking makes it self-hosted. Only upload fonts whose license allows web use.
+
 ## Frontend build
 
 The frontend uses [Tailwind CSS v4](https://tailwindcss.com) via the `@tailwindcss/vite` plugin. Source files live in `src/` and compile to `assets/` (gitignored, rebuilt on every deploy).
 
 ```bash
 npm run dev     # watch mode, rebuilds on changes to src/, templates, snippets
-npm run build   # production build → assets/css/ and assets/js/
+npm run build   # production build → assets/css/, assets/js/ (and assets/fonts/ once a theme is baked)
 ```
 
 - `src/main.css` — Tailwind and daisyUI entry point, the `monochrome` theme, `@theme`, type roles (`type-display`, `type-title`, …), `.content` block styles, Section and side panel styles
-- `src/main.js` — entry point for JS behavior (the mobile side panel)
+- `src/main.js` — entry point for JS behavior (the mobile side panel, notice bar and popup, light/dark switch)
 - `site/snippets/header.php` / `site/snippets/footer.php` — shared page chrome, styled with Tailwind utility classes
 - `site/templates/default.php` — default page template
 
@@ -287,7 +338,7 @@ npm run build   # production build → assets/css/ and assets/js/
 
 [daisyUI 5](https://daisyui.com) is a dev dependency, CSS only, loaded with `@plugin "daisyui"` in `main.css`.
 
-- **Theming:** the built-in themes are off, and `main.css` defines one theme, `monochrome` (neutral grays, 0.25rem corners). To brand a client project, change its values there. Use its tokens in templates (`bg-base-100`, `text-base-content`, `border-base-300`, `btn-primary`), not Tailwind's `neutral-*`, so a new theme applies everywhere. Hero and Section color swatches are plain hex values in `fields/hero.yml` and `blocks/section.yml`: keep them in sync.
+- **Theming:** the built-in themes are off, and `main.css` defines one theme, `monochrome` (neutral grays, 0.25rem corners). To brand a client project, change its values there (or design it in the [customizer](#theme-customizer) and use *Export CSS*). Use its tokens in templates (`bg-base-100`, `text-base-content`, `border-base-300`, `btn-primary`), not Tailwind's `neutral-*`, so a new theme, a saved palette and dark mode apply everywhere.
 - **Page width:** the container is `max-w-site mx-auto px-4 lg:px-8`, with `--container-site: 90rem` (1440px) in `@theme`. Change it there, not per template.
 - **Class scanning:** `main.css` uses `source(none)` and scans only `site/**/*.php` and `src/**/*.js`, because daisyUI emits a whole component when its name appears as *any* word in a scanned file. For the same reason its `exclude:` list drops components whose names are ordinary words (`hero`, `footer`, `list`, `tab`, `toggle`, …). **To use an excluded component, remove it from `exclude:` first, or its classes silently do nothing.**
 
@@ -403,15 +454,16 @@ Unlike the SSH deploy, `vendor/`, `kirby/` and `site/plugins/` **are** uploaded,
 content/        ← pages and uploaded files (includes legal/ placeholders, the 1_going-multilingual/ guide, the 2_custom-blocks/ and the 3_features/ pages)
 src/            ← Tailwind CSS + JS source (compiles to assets/)
 assets/icons/   ← social icon SVGs for the icon field, features/ for the Cards block (tracked in git)
+assets/flags/   ← language switcher flags (flag-icons, MIT; tracked in git)
 site/
   blueprints/
     blocks/     ← custom blocks (child-pages.yml, cards.yml, section.yml, buttons.yml)
     fields/     ← reusable field fragments (hero.yml, buttons.yml), pulled in via `extends:`
     sections/   ← sidebar fragments (display-children, nav-dropdown, card-fields)
     pages/      ← page blueprints (default.yml has the Content + Hero + SEO tabs)
-    site.yml    ← Content (pages + site files)/Header/Notice & popup/Company info/SEO tabs (site-wide hero, CTA, notice bar, popup, socials, legal pages, SEO defaults)
+    site.yml    ← Content (pages + site files)/Header/Notice & popup/Company info/Design/SEO tabs (site-wide hero, CTA, light/dark switch, notice bar, popup, socials, legal pages, theme customizer, SEO defaults)
   config/       ← config.php (plugins, SEO, block list; secrets come from .env)
-  plugins/      ← custom plugins (blocks-html/, committed) and composer-managed ones (gitignored)
+  plugins/      ← custom plugins (blocks-html/, theme/ and the removable theme-customizer/, committed) and composer-managed ones (gitignored)
   templates/    ← PHP templates
   snippets/     ← reusable template partials (header, footer, hero, cta-button, breadcrumbs,
                   language-switcher, buttons, page-blocks, page-card, child-cards, placeholder,

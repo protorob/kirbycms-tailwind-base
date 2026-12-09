@@ -1,0 +1,33 @@
+Title: Customizer
+
+----
+
+Text: [{"content":{"text":"<p>Der Customizer ändert das Aussehen der Website ohne Code: eine Palette aus zwölf Farbrollen, eine Schrift für Fließtext und eine für Überschriften, den Eckenradius und den Überschriftenstil. Er öffnet sich auf einer Seite aus allen Blöcken, und alles ändert sich sofort mit.</p>"},"id":"37d8591b-5364-5e3d-b581-36e0ab744c8e","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Ein Theme ausprobieren"},"id":"9b3abfd7-d95c-5397-948b-9ce2021727ee","isHidden":false,"type":"heading"},{"content":{"text":"<p>Angemeldete Admins sehen unten links immer einen Button <strong>Anpassen</strong>. Schalte <em>Customizer for visitors</em> unter Site → Design ein, dann bekommen ihn alle. Eine Vorschau wird nur in diesem Browser gespeichert und begleitet den Besucher über die Website, bis er auf Zurücksetzen klickt.</p>"},"id":"aa92d775-92e0-5f4b-97e6-441137f3e2f6","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><p><strong>Paletten</strong>: zwölf helle und sechs dunkle Vorlagen, alle WCAG-AA-konform. Eine helle zu wählen setzt auch ihr dunkles Gegenstück.</p></li><li><p><strong>Farben</strong>: jede Rolle lässt sich bearbeiten. Jede Textfarbe zeigt ihr Kontrastverhältnis zum Hintergrund, und Auto wählt die am besten lesbare.</p></li><li><p><strong>Schriften</strong>: zwölf selbst gehostete Open-Source-Familien, jede Familie von Bunny Fonts oder unter Site → Design hochgeladene Schriftdateien.</p></li><li><p><strong>Form und Typografie</strong>: eckige, weiche oder runde Ecken und vier Überschriftenstile.</p></li></ul>"},"id":"38be12c2-ccf7-547e-b23f-45401dcc244a","isHidden":false,"type":"list"},{"content":{"level":"h2","text":"Speichern"},"id":"8c29b364-6be7-52d3-a34d-3189c556780b","isHidden":false,"type":"heading"},{"content":{"text":"<p>Admins bekommen einen Button <strong>Speichern</strong>, der das Theme für alle Besucher unter Site → Design ablegt; eine Palette, die eine Kontrastprüfung nicht besteht, fragt vorher nach. <strong>CSS exportieren</strong> liefert dasselbe Theme als Code für <code>src/main.css</code>, um es fest in ein Projekt einzubauen.</p>"},"id":"64039178-8aba-500b-83ec-c0085b9fd7bd","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Farben folgen der Palette"},"id":"2f1cfd17-babf-5df9-bada-1d557403c87b","isHidden":false,"type":"heading"},{"content":{"text":"<p>Die Farbfelder des Heros, der Section- und Buttons-Blöcke und der Hinweisleiste speichern eine Rolle der Palette, etwa Primär oder Fläche, keine feste Farbe. Ändert sich die Palette, folgen sie alle. Für Ausnahmen gibt es weiterhin eine eigene Farbe.</p>"},"id":"9b39d871-ac10-5418-b64f-00184ed49894","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Hell und dunkel"},"id":"9ff5caa5-278a-5fc6-a0dc-b169c60b27c8","isHidden":false,"type":"heading"},{"content":{"text":"<p>Ist <em>Light/dark switch</em> eingeschaltet, erscheint im Header ein Button mit Sonne und Mond. Er folgt der Systemeinstellung des Besuchers, bis dieser selbst wählt, und merkt sich die Wahl.</p>"},"id":"7d4d0057-ff13-5b82-a96c-939d384b199e","isHidden":false,"type":"text"},{"content":{"buttons":[{"icon":"","label":"Customizer öffnen","url":"/de/customizer","color":"primary","textcolor":"primary-content"}]},"id":"4f212c44-8e27-56e0-b98d-06dc9f8c2485","isHidden":false,"type":"buttons"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Paletten, Schriften, Ecken und Überschriftenstile live ausprobieren und für alle Besucher speichern.
+
+----
+
+Cardimage: - file://cardcstmzr000001
+
+----
+
+Herotoggle: false
+
+----
+
+Description: Der Theme-Customizer dieses Kirby-Starters: barrierefreie Farbpaletten, mitgelieferte, Bunny- und hochgeladene Schriften, Eckenradius, Überschriftenstile und Dunkelmodus.
+
+----
+
+Uuid: ftrcstmzr0000001

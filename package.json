@@ -7,6 +7,7 @@
   },
   "scripts": {
     "dev": "vite build --watch",
-    "build": "vite build"
+    "build": "vite build",
+    "check:palettes": "node site/plugins/theme-customizer/scripts/check-palettes.mjs"
   }
 }

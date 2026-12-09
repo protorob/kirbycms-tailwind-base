@@ -15,7 +15,11 @@ export default defineConfig(({ mode }) => ({
       output: {
         entryFileNames: 'js/[name].js',
         chunkFileNames: 'js/[name].js',
-        assetFileNames: '[ext]/[name].[ext]',
+        // Fonts referenced from main.css (src/fonts/, written by
+        // composer theme:bake) → assets/fonts/; anything else by extension.
+        assetFileNames: (asset) => /\.(woff2?|ttf|otf)$/i.test(asset.names?.[0] ?? '')
+          ? 'fonts/[name].[ext]'
+          : '[ext]/[name].[ext]',
       },
     },
   },

@@ -18,21 +18,16 @@ fields:
     type: link
     options: [page, url, email, tel, anchor]
     required: true
+  # Theme roles (site/plugins/theme), so buttons follow the palette. Pair a
+  # color with its text role (primary + Text on primary, …) for safe contrast.
   color:
     label: Button color
-    type: color
-    options: &buttonSwatches
-      "#ffffff": White
-      "#e5e5e5": Gray
-      "#404040": Dark gray
-      "#171717": Ink
-      "#000000": Black
-    default: "#171717"
+    type: theme-color
+    default: primary
   textColor:
     label: Text color
-    type: color
-    options: *buttonSwatches
-    default: "#ffffff"
+    type: theme-color
+    default: primary-content
 columns:
   icon:
     width: 1/12

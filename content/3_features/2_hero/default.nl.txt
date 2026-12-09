@@ -38,7 +38,7 @@ Herodescription: Een bovenkop, een titel, een beschrijving en knoppen, op een ac
 
 ----
 
-Herotextcolor: #ffffff
+Herotextcolor: neutral-content
 
 ----
 
@@ -48,8 +48,8 @@ Herobuttons:
   icon: ""
   label: Bekijk het Buttons-blok
   url: page://ndm7t9r7ufpmbrgx
-  color: '#ffffff'
-  textcolor: '#171717'
+  color: base-100
+  textcolor: base-content
 
 ----
 
@@ -73,11 +73,11 @@ Heroimageoverlay: false
 
 ----
 
-Herooverlaycolor: #000000
+Herooverlaycolor: #00000066
 
 ----
 
-Herobackgroundcolor: #171717
+Herobackgroundcolor: neutral
 
 ----
 

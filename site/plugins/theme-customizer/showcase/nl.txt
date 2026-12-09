@@ -1,0 +1,74 @@
+Title: Aanpassen
+
+----
+
+Text: [{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"Typografie\"},\"id\":\"06fc7115-929c-5ba2-8d72-466d1130ab0e\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>Tekst gebruikt het <strong>tekstlettertype</strong>, koppen het <em>koplettertype</em>, dat het tekstlettertype volgt tenzij je een ander kiest. <a href=\\\"#customizer\\\">Links</a> en <code>inline code</code> volgen ook het palet.</p>\"},\"id\":\"f5ad698a-8bf0-5439-b301-45fc61f1faf9\",\"isHidden\":false,\"type\":\"text\"},{\"content\":{\"level\":\"h3\",\"text\":\"Een kleinere kop\"},\"id\":\"14bfc0d6-797d-5313-bb6c-6de631d2f2a6\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<ul><li><p>Koppen krijgen hun gewicht, letterafstand en grootte van de kopstijl.</p></li><li><p>Gedempte tekst, zoals de samenvattingen in het menu, is de tekstkleur op 70%.</p></li><li><p>Hoeken veranderen op knoppen, kaarten, vlakken en velden.</p></li></ul>\"},\"id\":\"7624b4e0-1239-5485-986a-2969136eb960\",\"isHidden\":false,\"type\":\"list\"},{\"content\":{\"text\":\"Goede typografie is onzichtbaar; slechte typografie is overal.\",\"citation\":\"Een oud gezegde onder letterontwerpers\"},\"id\":\"9120aa1f-967d-5716-8157-c77aede89b9b\",\"isHidden\":false,\"type\":\"quote\"}]","layout":"full","textalign":"left","textcolor":"","backgroundtype":"color","backgroundcolor":"","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"9d7c1935-debb-5bde-a090-54021532ebf0","isHidden":false,"type":"section"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"Kleuren aan het werk\"},\"id\":\"ab8fccd7-da59-5879-b313-86d72684d378\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>Een palet heeft twaalf rollen. Elk gekleurd vlak heeft een eigen tekstkleur, gecontroleerd op contrast.</p>\"},\"id\":\"e64390b0-2050-5dc9-beb8-efaf2d4ce07d\",\"isHidden\":false,\"type\":\"text\"},{\"content\":{\"columnsdesktop\":\"3\",\"columnstablet\":\"3\",\"columnsmobile\":\"1\",\"cards\":[{\"media\":\"icon\",\"icon\":\"layers.svg\",\"photo\":[],\"title\":\"Achtergrond en vlak\",\"text\":\"<p>De achtergrond van de pagina, een iets donkerder vlak voor secties zoals deze en een randtint.</p>\"},{\"media\":\"icon\",\"icon\":\"mouse-pointer-click.svg\",\"photo\":[],\"title\":\"Primair en secundair\",\"text\":\"<p>Knoppen en oproepen tot actie. De belangrijkste gebruikt primair, de andere secundair of accent.</p>\"},{\"media\":\"icon\",\"icon\":\"palette.svg\",\"photo\":[],\"title\":\"Neutraal\",\"text\":\"<p>De meldingsbalk, de hero en donkere secties: een sterke kleur met een eigen tekstkleur.</p>\"}]},\"id\":\"cf8c5e28-be8b-5ecd-a2e9-4e69826d15ad\",\"isHidden\":false,\"type\":\"cards\"},{\"content\":{\"buttons\":[{\"icon\":\"\",\"label\":\"Primair\",\"url\":\"#customizer\",\"color\":\"primary\",\"textcolor\":\"primary-content\"},{\"icon\":\"\",\"label\":\"Secundair\",\"url\":\"#customizer\",\"color\":\"secondary\",\"textcolor\":\"secondary-content\"},{\"icon\":\"\",\"label\":\"Accent\",\"url\":\"#customizer\",\"color\":\"accent\",\"textcolor\":\"accent-content\"},{\"icon\":\"\",\"label\":\"Neutraal\",\"url\":\"#customizer\",\"color\":\"neutral\",\"textcolor\":\"neutral-content\"}]},\"id\":\"abff73cc-707d-5931-92c0-1b2b5b03c8b6\",\"isHidden\":false,\"type\":\"buttons\"}]","layout":"full","textalign":"left","textcolor":"","backgroundtype":"color","backgroundcolor":"base-200","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"41a28dab-e60f-541a-8139-d221b828ff3a","isHidden":false,"type":"section"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"Een neutrale sectie\"},\"id\":\"837918be-a987-5dff-9e75-83e004c23cdf\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>Secties kunnen elke rol van het palet als achtergrond gebruiken, met de bijpassende tekstkleur, zodat ze elke wijziging volgen.</p>\"},\"id\":\"51768af9-0030-5f3e-bc02-1de209323479\",\"isHidden\":false,\"type\":\"text\"},{\"content\":{\"buttons\":[{\"icon\":\"\",\"label\":\"Oproep tot actie\",\"url\":\"#customizer\",\"color\":\"base-100\",\"textcolor\":\"base-content\"}]},\"id\":\"29b209fe-6ed2-5f2e-a84b-0ab92447121f\",\"isHidden\":false,\"type\":\"buttons\"}]","layout":"full","textalign":"center","textcolor":"neutral-content","backgroundtype":"color","backgroundcolor":"neutral","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"dcb58221-70c2-5cc6-81dd-ce93acecc4c6","isHidden":false,"type":"section"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"Een primair vlak\"},\"id\":\"3b64cba8-aa30-56d8-a2a6-13b923328c6b\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>Een Section als vlak met de primaire kleur erachter. De gesplitste indeling zet de kop links op grote schermen.</p>\"},\"id\":\"07e3f4b8-404d-55b0-924a-6b0e52d672f5\",\"isHidden\":false,\"type\":\"text\"}]","layout":"box","textalign":"split","textcolor":"primary-content","backgroundtype":"color","backgroundcolor":"primary","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"1f3ce16f-5458-53e4-8aed-0fbbccf32e8b","isHidden":false,"type":"section"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"Echte pagina’s\"},\"id\":\"4f20f37d-7c0e-5efb-909c-82543d7eac04\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>Een Child pages-blok, dat de pagina’s over de functies als kaarten toont.</p>\"},\"id\":\"67170a3b-175d-52fb-acef-2d754bdeec99\",\"isHidden\":false,\"type\":\"text\"},{\"content\":{\"page\":[\"page://0igwi61hm1qqw5lb\"],\"columns\":\"4\"},\"id\":\"fdb1ce1d-f3b1-5f5a-811f-13046b05f5e5\",\"isHidden\":false,\"type\":\"child-pages\"}]","layout":"full","textalign":"left","textcolor":"","backgroundtype":"color","backgroundcolor":"","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"16d1446e-4273-532d-9b16-209a437f0b95","isHidden":false,"type":"section"}]
+
+----
+
+Displaychildren: false
+
+----
+
+Pageexcerpt: Probeer paletten, lettertypen, hoeken en kopstijlen live, met contrastcontroles.
+
+----
+
+Herotoggle: true
+
+----
+
+Eyebrow: Thema-aanpasser
+
+----
+
+Herotitle: Maak het van jou
+
+----
+
+Herodescription: Kies een palet, lettertypen, hoeken en een kopstijl in het paneel. Alles op deze pagina verandert direct mee, en het voorbeeld gaat met je mee over de hele site.
+
+----
+
+Herotextcolor: neutral-content
+
+----
+
+Herobuttons:
+
+- 
+  icon: ""
+  label: Hoofdactie
+  url: '#customizer'
+  color: base-100
+  textcolor: base-content
+- 
+  icon: ""
+  label: Tweede actie
+  url: '#customizer'
+  color: secondary
+  textcolor: secondary-content
+
+----
+
+Herofullwidth: true
+
+----
+
+Heroalign: left
+
+----
+
+Herobackgroundtype: color
+
+----
+
+Herobackgroundcolor: neutral
+
+----
+
+Description: Probeer kleurpaletten, lettertypen, hoekafronding en kopstijlen op een pagina met alle blokken, met WCAG-contrastcontroles.
+
+----
+
+Robots: noindex

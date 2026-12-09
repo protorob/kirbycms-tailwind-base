@@ -15,5 +15,6 @@ return [
         'notice.close' => 'Cerrar el aviso',
         'popup.label' => 'Aviso',
         'popup.close' => 'Cerrar',
+        'theme.dark' => 'Modo oscuro',
     ],
 ];

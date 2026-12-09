@@ -34,19 +34,21 @@ $backgroundType  = $model->heroBackgroundType()->or('image')->value();
 $backgroundImage = $model->heroBackgroundImage()->toFile();
 $hasOverlay      = $backgroundType === 'image' && $model->heroImageOverlay()->toBool();
 
+// Colors are theme roles or custom hex values (theme-color field), turned into
+// CSS by toThemeColor(): var(--color-neutral), #1d4ed8, or null.
 // Dynamic values are escaped once for the 'attr' context, since they all
 // land inside an HTML style="..." attribute — the browser HTML-decodes
 // the attribute before handing it to the CSS parser.
-$heroStyle = '';
-if ($backgroundType === 'color' && $model->heroBackgroundColor()->isNotEmpty()) {
-  $heroStyle = 'background-color: ' . esc($model->heroBackgroundColor(), 'attr') . ';';
+$heroStyle       = '';
+$backgroundColor = $model->heroBackgroundColor()->toThemeColor();
+$textColor       = $model->heroTextColor()->toThemeColor();
+if ($backgroundType === 'color' && $backgroundColor) {
+  $heroStyle = 'background-color: ' . esc($backgroundColor, 'attr') . ';';
 } elseif ($backgroundType === 'image' && $backgroundImage) {
   $heroStyle = "background-image: url('" . esc($backgroundImage->url(), 'attr') . "'); background-size: cover; background-position: center;";
 }
 
-$textStyle = $model->heroTextColor()->isNotEmpty()
-  ? 'color: ' . esc($model->heroTextColor(), 'attr') . ';'
-  : '';
+$textStyle = $textColor ? 'color: ' . esc($textColor, 'attr') . ';' : '';
 ?>
 <section class="<?= $fullWidth ? '' : 'max-w-site mx-auto px-4 lg:px-8 pt-3' ?>">
   <div class="relative overflow-hidden <?= $fullWidth ? '' : 'rounded-box' ?>" style="<?= $heroStyle ?>">

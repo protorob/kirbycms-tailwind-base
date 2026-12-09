@@ -15,8 +15,9 @@ foreach ($buttons as $button):
     continue;
   }
 
-  $btnColor     = $button->color()->or('#171717');
-  $btnTextColor = $button->textColor()->or('#ffffff');
+  // Theme roles (primary, primary-content, …) or custom hex values, as CSS.
+  $btnColor     = $button->color()->toThemeColor() ?? 'var(--color-primary)';
+  $btnTextColor = $button->textColor()->toThemeColor() ?? 'var(--color-primary-content)';
 ?>
   <?php /* Panel-picked colors feed daisyUI's own button variables, so hover/active shades are derived from them automatically. h-auto/min-h-12/max-w-full/shrink: a long label wraps on phones instead of being cut off. */ ?>
   <a href="<?= esc($href, 'attr') ?>"

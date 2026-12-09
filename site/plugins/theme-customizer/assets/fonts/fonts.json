@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "bricolage-grotesque",
+    "family": "Bricolage Grotesque",
+    "category": "sans-serif",
+    "weight": [
+      200,
+      800
+    ],
+    "italic": false
+  },
+  {
+    "slug": "inter",
+    "family": "Inter",
+    "category": "sans-serif",
+    "weight": [
+      100,
+      900
+    ],
+    "italic": true
+  },
+  {
+    "slug": "manrope",
+    "family": "Manrope",
+    "category": "sans-serif",
+    "weight": [
+      200,
+      800
+    ],
+    "italic": false
+  },
+  {
+    "slug": "outfit",
+    "family": "Outfit",
+    "category": "sans-serif",
+    "weight": [
+      100,
+      900
+    ],
+    "italic": false
+  },
+  {
+    "slug": "source-sans-3",
+    "family": "Source Sans 3",
+    "category": "sans-serif",
+    "weight": [
+      200,
+      900
+    ],
+    "italic": true
+  },
+  {
+    "slug": "space-grotesk",
+    "family": "Space Grotesk",
+    "category": "sans-serif",
+    "weight": [
+      300,
+      700
+    ],
+    "italic": false
+  },
+  {
+    "slug": "work-sans",
+    "family": "Work Sans",
+    "category": "sans-serif",
+    "weight": [
+      100,
+      900
+    ],
+    "italic": true
+  },
+  {
+    "slug": "fraunces",
+    "family": "Fraunces",
+    "category": "serif",
+    "weight": [
+      100,
+      900
+    ],
+    "italic": true
+  },
+  {
+    "slug": "literata",
+    "family": "Literata",
+    "category": "serif",
+    "weight": [
+      200,
+      900
+    ],
+    "italic": true
+  },
+  {
+    "slug": "lora",
+    "family": "Lora",
+    "category": "serif",
+    "weight": [
+      400,
+      700
+    ],
+    "italic": true
+  },
+  {
+    "slug": "newsreader",
+    "family": "Newsreader",
+    "category": "serif",
+    "weight": [
+      200,
+      800
+    ],
+    "italic": true
+  },
+  {
+    "slug": "playfair-display",
+    "family": "Playfair Display",
+    "category": "serif",
+    "weight": [
+      400,
+      900
+    ],
+    "italic": true
+  }
+]

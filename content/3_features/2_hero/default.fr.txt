@@ -38,7 +38,7 @@ Herodescription: Un surtitre, un titre, une description et des boutons, sur une 
 
 ----
 
-Herotextcolor: #ffffff
+Herotextcolor: neutral-content
 
 ----
 
@@ -48,8 +48,8 @@ Herobuttons:
   icon: ""
   label: Voir le bloc Buttons
   url: page://ndm7t9r7ufpmbrgx
-  color: '#ffffff'
-  textcolor: '#171717'
+  color: base-100
+  textcolor: base-content
 
 ----
 
@@ -73,11 +73,11 @@ Heroimageoverlay: false
 
 ----
 
-Herooverlaycolor: #000000
+Herooverlaycolor: #00000066
 
 ----
 
-Herobackgroundcolor: #171717
+Herobackgroundcolor: neutral
 
 ----
 

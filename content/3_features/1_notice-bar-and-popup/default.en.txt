@@ -2,7 +2,7 @@ Title: Notice bar & popup
 
 ----
 
-Text: [{"content":{"text":"<p>Two site-wide announcements, each switched on separately in <strong>Site → Notice &amp; popup</strong>, and both closable by visitors. The bar at the top of this page, and the popup it opens, are the live demo.</p>"},"id":"7bc81728-971b-53a9-8870-19b3aec9dffd","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Notice bar"},"id":"ecb3a101-d204-5e95-92e5-afde42aad59c","isHidden":false,"type":"heading"},{"content":{"text":"<p>A thin bar above the header on every page, with one or two short sentences. Text can be bold, italic or a link. Background and text colors are optional: left empty, the bar uses the theme's near black and near white.</p>"},"id":"08fc5193-bacf-5eb5-b6b2-d28704a812c6","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><p><strong>Visitors can close it</strong>: off removes the close button, so the bar stays on every page while it's on.</p></li><li><p><strong>Show again after</strong>: how many days it stays hidden for a visitor who closed it. 0 means until they close the browser.</p></li></ul>"},"id":"7ab9d69f-f0f0-5bb1-a500-a96a765c1a9b","isHidden":false,"type":"list"},{"content":{"level":"h2","text":"Popup"},"id":"d06d3993-c9cc-5e66-b889-095c697e06b4","isHidden":false,"type":"heading"},{"content":{"text":"<p>A window over the page, with an optional image (cropped to 3:2), a title, text and an optional button. Esc, a click outside it and the close button all close it.</p>"},"id":"a6761414-04f1-504a-9607-064da52c75f7","isHidden":false,"type":"text"},{"content":{"text":"<p>With <strong>Open automatically</strong> on, it appears shortly after a visitor arrives, until they close it. Off, as on this site, it only opens from a link to <code>#site-popup</code>, like the button below. In a text field, that's a link of type <em>Anchor</em> with <code>site-popup</code>.</p>"},"id":"68e3fba6-9583-5ff1-b053-f6ce0d77bdab","isHidden":false,"type":"text"},{"content":{"buttons":[{"icon":"","label":"Open the popup","url":"#site-popup","color":"#171717","textcolor":"#ffffff"}]},"id":"3f95ee43-b1a3-5818-95a2-e63cededbfc9","isHidden":false,"type":"buttons"},{"content":{"level":"h2","text":"Closed means closed, until the content changes"},"id":"b244f89c-1325-54f2-8172-eb7d2af64d0a","isHidden":false,"type":"heading"},{"content":{"text":"<p>A closed bar or popup is remembered in the browser's Local Storage, not in a cookie. Editing the text (or the popup's image, title or button) shows it again to everyone. When a project uses them, mention this in its cookie policy: the placeholder one has a reminder.</p>"},"id":"40a528a9-3cca-5532-a7af-74b4d8b18e66","isHidden":false,"type":"text"}]
+Text: [{"content":{"text":"<p>Two site-wide announcements, each switched on separately in <strong>Site → Notice &amp; popup</strong>, and both closable by visitors. The bar at the top of this page, and the popup it opens, are the live demo.</p>"},"id":"7bc81728-971b-53a9-8870-19b3aec9dffd","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Notice bar"},"id":"ecb3a101-d204-5e95-92e5-afde42aad59c","isHidden":false,"type":"heading"},{"content":{"text":"<p>A thin bar above the header on every page, with one or two short sentences. Text can be bold, italic or a link. Background and text colors are optional: left empty, the bar uses the theme's near black and near white.</p>"},"id":"08fc5193-bacf-5eb5-b6b2-d28704a812c6","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><p><strong>Visitors can close it</strong>: off removes the close button, so the bar stays on every page while it's on.</p></li><li><p><strong>Show again after</strong>: how many days it stays hidden for a visitor who closed it. 0 means until they close the browser.</p></li></ul>"},"id":"7ab9d69f-f0f0-5bb1-a500-a96a765c1a9b","isHidden":false,"type":"list"},{"content":{"level":"h2","text":"Popup"},"id":"d06d3993-c9cc-5e66-b889-095c697e06b4","isHidden":false,"type":"heading"},{"content":{"text":"<p>A window over the page, with an optional image (cropped to 3:2), a title, text and an optional button. Esc, a click outside it and the close button all close it.</p>"},"id":"a6761414-04f1-504a-9607-064da52c75f7","isHidden":false,"type":"text"},{"content":{"text":"<p>With <strong>Open automatically</strong> on, it appears shortly after a visitor arrives, until they close it. Off, as on this site, it only opens from a link to <code>#site-popup</code>, like the button below. In a text field, that's a link of type <em>Anchor</em> with <code>site-popup</code>.</p>"},"id":"68e3fba6-9583-5ff1-b053-f6ce0d77bdab","isHidden":false,"type":"text"},{"content":{"buttons":[{"icon":"","label":"Open the popup","url":"#site-popup","color":"primary","textcolor":"primary-content"}]},"id":"3f95ee43-b1a3-5818-95a2-e63cededbfc9","isHidden":false,"type":"buttons"},{"content":{"level":"h2","text":"Closed means closed, until the content changes"},"id":"b244f89c-1325-54f2-8172-eb7d2af64d0a","isHidden":false,"type":"heading"},{"content":{"text":"<p>A closed bar or popup is remembered in the browser's Local Storage, not in a cookie. Editing the text (or the popup's image, title or button) shows it again to everyone. When a project uses them, mention this in its cookie policy: the placeholder one has a reminder.</p>"},"id":"40a528a9-3cca-5532-a7af-74b4d8b18e66","isHidden":false,"type":"text"}]
 
 ----
 
@@ -38,7 +38,7 @@ Herodescription:
 
 ----
 
-Herotextcolor: #ffffff
+Herotextcolor: neutral-content
 
 ----
 
@@ -66,11 +66,11 @@ Heroimageoverlay: false
 
 ----
 
-Herooverlaycolor: #000000
+Herooverlaycolor: #00000066
 
 ----
 
-Herobackgroundcolor: #171717
+Herobackgroundcolor: neutral
 
 ----
 

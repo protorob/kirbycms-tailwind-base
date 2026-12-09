@@ -6,16 +6,10 @@
 #
 # `model.images`/`model.files` below resolve against whichever model
 # (site or page) this group ends up attached to — see ModelWithContent::query().
-.hero-swatches: &heroSwatches
-  "#ffffff": White
-  "#fafafa": Neutral 50
-  "#f5f5f5": Neutral 100
-  "#e5e5e5": Neutral 200
-  "#a3a3a3": Neutral 400
-  "#404040": Neutral 700
-  "#262626": Neutral 800
-  "#171717": Neutral 900
-  "#000000": Black
+#
+# Colors use the theme-color field (site/plugins/theme): it stores a theme
+# role ("neutral", "base-content", …) so the hero follows the palette, or a
+# custom #rrggbb.
 
 type: group
 fields:
@@ -34,9 +28,8 @@ fields:
 
   heroTextColor:
     label: Text color
-    type: color
-    options: *heroSwatches
-    default: "#ffffff"
+    type: theme-color
+    default: neutral-content
 
   heroButtons:
     extends: fields/buttons
@@ -90,15 +83,19 @@ fields:
   heroOverlayColor:
     label: Overlay color
     type: color
-    options: *heroSwatches
-    default: "#000000"
+    alpha: true
+    options:
+      "#00000066": Black, 40%
+      "#00000099": Black, 60%
+      "#ffffff99": White, 60%
+    default: "#00000066"
+    help: Use the transparency slider, an opaque color hides the image completely.
     when:
       heroImageOverlay: true
 
   heroBackgroundColor:
     label: Background color
-    type: color
-    options: *heroSwatches
-    default: "#171717"
+    type: theme-color
+    default: neutral
     when:
       heroBackgroundType: color

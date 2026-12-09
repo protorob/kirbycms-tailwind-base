@@ -21,22 +21,25 @@ $image = match ($type) {
 };
 $imageUrl = $image?->resize(1920)->url();
 
-// Dynamic values land inside a style="..." attribute, so they're escaped once
-// for the 'attr' context (same as hero.php).
+// Theme roles or custom hex values (theme-color field), as CSS. Dynamic values
+// land inside a style="..." attribute, so they're escaped once for the 'attr'
+// context (same as hero.php).
+$backgroundColor = $block->backgroundColor()->toThemeColor();
+$textColor       = $block->textColor()->toThemeColor();
 $style = '';
-if ($type === 'color' && $block->backgroundColor()->isNotEmpty()) {
-  $style .= 'background-color: ' . esc($block->backgroundColor(), 'attr') . ';';
+if ($type === 'color' && $backgroundColor) {
+  $style .= 'background-color: ' . esc($backgroundColor, 'attr') . ';';
 } elseif ($imageUrl) {
   $style .= "background-image: url('" . esc($imageUrl, 'attr') . "'); background-size: cover; background-position: center;";
 }
-if ($block->textColor()->isNotEmpty()) {
-  $style .= 'color: ' . esc($block->textColor(), 'attr') . ';';
+if ($textColor) {
+  $style .= 'color: ' . esc($textColor, 'attr') . ';';
 }
 
 $hasOverlay = $type !== 'color' && $block->overlay()->toBool() && $block->overlayColor()->isNotEmpty();
 
 $classes = ['relative', 'overflow-hidden'];
-if ($block->textColor()->isNotEmpty()) {
+if ($textColor) {
   $classes[] = 'section-custom-color';
 }
 if ($block->textAlign()->value() === 'center') {
@@ -50,7 +53,7 @@ if ($fullWidth) {
 } else {
   $classes[] = 'rounded-box p-6 sm:p-10';
   // A quiet surface when nothing is picked, so a box always reads as a box.
-  if ($type === 'color' && $block->backgroundColor()->isEmpty()) {
+  if ($type === 'color' && !$backgroundColor) {
     $classes[] = 'bg-base-200';
   }
 }

@@ -157,3 +157,50 @@ if (popup) {
   })
   popup.addEventListener('close', () => saveDismissed(popup))
 }
+
+// Light/dark switch (site/plugins/theme/snippets/toggle.php, on when
+// Site → Header → "Light/dark switch" is). theme/head.php already set
+// <html data-theme> before the first paint; this flips it and remembers the
+// choice under "theme-mode" in Local Storage (described in the Cookie
+// Policy). Without a saved choice the page follows the system setting, live.
+const root = document.documentElement
+const themeToggles = document.querySelectorAll('[data-theme-toggle]')
+const syncToggles = () => themeToggles.forEach((button) => button.setAttribute('aria-pressed', String(root.dataset.theme === 'dark')))
+if (themeToggles.length) {
+  syncToggles()
+  themeToggles.forEach((button) => button.addEventListener('click', () => {
+    root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark'
+    try { localStorage.setItem('theme-mode', root.dataset.theme) } catch {}
+    syncToggles()
+  }))
+  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (event) => {
+    let saved = null
+    try { saved = localStorage.getItem('theme-mode') } catch {}
+    if (!saved && root.hasAttribute('data-dark-mode')) {
+      root.dataset.theme = event.matches ? 'dark' : 'light'
+      syncToggles()
+    }
+  })
+}
+
+// Sticky header (Site → Header → "Sticky header", <html data-header-sticky>):
+// compact once the page has scrolled past the header's full height, measured
+// from where it starts (#site-header-start, below the notice bar). main.css
+// only applies .is-scrolled while sticky is on; it's cheap to keep in sync
+// anyway, so the customizer can switch sticky on without a reload.
+const siteHeader = document.getElementById('site-header')
+const headerStart = document.getElementById('site-header-start')
+if (siteHeader && headerStart) {
+  let ticking = false
+  const update = () => {
+    ticking = false
+    siteHeader.classList.toggle('is-scrolled', window.scrollY > headerStart.offsetTop + 108)
+  }
+  window.addEventListener('scroll', () => {
+    if (!ticking) {
+      ticking = true
+      requestAnimationFrame(update)
+    }
+  }, { passive: true })
+  update()
+}

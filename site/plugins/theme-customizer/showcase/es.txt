@@ -1,0 +1,74 @@
+Title: Personalizar
+
+----
+
+Text: [{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"Tipografía\"},\"id\":\"06fc7115-929c-5ba2-8d72-466d1130ab0e\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>El texto usa la <strong>fuente del texto</strong>, los títulos la <em>fuente de títulos</em>, que sigue a la del texto si no eliges otra. Los <a href=\\\"#customizer\\\">enlaces</a> y el <code>código en línea</code> también siguen la paleta.</p>\"},\"id\":\"f5ad698a-8bf0-5439-b301-45fc61f1faf9\",\"isHidden\":false,\"type\":\"text\"},{\"content\":{\"level\":\"h3\",\"text\":\"Un título más pequeño\"},\"id\":\"14bfc0d6-797d-5313-bb6c-6de631d2f2a6\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<ul><li><p>Los títulos toman el peso, el espaciado y el tamaño del estilo de títulos.</p></li><li><p>El texto atenuado, como los extractos del menú, es el color del texto al 70 %.</p></li><li><p>Las esquinas cambian en botones, tarjetas, cajas y campos.</p></li></ul>\"},\"id\":\"7624b4e0-1239-5485-986a-2969136eb960\",\"isHidden\":false,\"type\":\"list\"},{\"content\":{\"text\":\"La buena tipografía es invisible; la mala está en todas partes.\",\"citation\":\"Un viejo dicho entre diseñadores de tipos\"},\"id\":\"9120aa1f-967d-5716-8157-c77aede89b9b\",\"isHidden\":false,\"type\":\"quote\"}]","layout":"full","textalign":"left","textcolor":"","backgroundtype":"color","backgroundcolor":"","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"9d7c1935-debb-5bde-a090-54021532ebf0","isHidden":false,"type":"section"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"Los colores en acción\"},\"id\":\"ab8fccd7-da59-5879-b313-86d72684d378\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>Una paleta tiene doce roles. Cada superficie de color tiene su propio color de texto, comprobado para el contraste.</p>\"},\"id\":\"e64390b0-2050-5dc9-beb8-efaf2d4ce07d\",\"isHidden\":false,\"type\":\"text\"},{\"content\":{\"columnsdesktop\":\"3\",\"columnstablet\":\"3\",\"columnsmobile\":\"1\",\"cards\":[{\"media\":\"icon\",\"icon\":\"layers.svg\",\"photo\":[],\"title\":\"Fondo y superficie\",\"text\":\"<p>El fondo de la página, una superficie algo más oscura para secciones como esta y un tono para los bordes.</p>\"},{\"media\":\"icon\",\"icon\":\"mouse-pointer-click.svg\",\"photo\":[],\"title\":\"Primario y secundario\",\"text\":\"<p>Botones y llamadas a la acción. El principal usa el primario; los demás, el secundario o el acento.</p>\"},{\"media\":\"icon\",\"icon\":\"palette.svg\",\"photo\":[],\"title\":\"Neutro\",\"text\":\"<p>La barra de avisos, el hero y las secciones oscuras: un color intenso con su propio color de texto.</p>\"}]},\"id\":\"cf8c5e28-be8b-5ecd-a2e9-4e69826d15ad\",\"isHidden\":false,\"type\":\"cards\"},{\"content\":{\"buttons\":[{\"icon\":\"\",\"label\":\"Primario\",\"url\":\"#customizer\",\"color\":\"primary\",\"textcolor\":\"primary-content\"},{\"icon\":\"\",\"label\":\"Secundario\",\"url\":\"#customizer\",\"color\":\"secondary\",\"textcolor\":\"secondary-content\"},{\"icon\":\"\",\"label\":\"Acento\",\"url\":\"#customizer\",\"color\":\"accent\",\"textcolor\":\"accent-content\"},{\"icon\":\"\",\"label\":\"Neutro\",\"url\":\"#customizer\",\"color\":\"neutral\",\"textcolor\":\"neutral-content\"}]},\"id\":\"abff73cc-707d-5931-92c0-1b2b5b03c8b6\",\"isHidden\":false,\"type\":\"buttons\"}]","layout":"full","textalign":"left","textcolor":"","backgroundtype":"color","backgroundcolor":"base-200","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"41a28dab-e60f-541a-8139-d221b828ff3a","isHidden":false,"type":"section"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"Una sección neutra\"},\"id\":\"837918be-a987-5dff-9e75-83e004c23cdf\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>Las secciones pueden usar cualquier rol de la paleta como fondo, con su color de texto, así siguen cada cambio.</p>\"},\"id\":\"51768af9-0030-5f3e-bc02-1de209323479\",\"isHidden\":false,\"type\":\"text\"},{\"content\":{\"buttons\":[{\"icon\":\"\",\"label\":\"Llamada a la acción\",\"url\":\"#customizer\",\"color\":\"base-100\",\"textcolor\":\"base-content\"}]},\"id\":\"29b209fe-6ed2-5f2e-a84b-0ab92447121f\",\"isHidden\":false,\"type\":\"buttons\"}]","layout":"full","textalign":"center","textcolor":"neutral-content","backgroundtype":"color","backgroundcolor":"neutral","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"dcb58221-70c2-5cc6-81dd-ce93acecc4c6","isHidden":false,"type":"section"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"Una caja primaria\"},\"id\":\"3b64cba8-aa30-56d8-a2a6-13b923328c6b\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>Una Section en caja con el color primario detrás. El diseño dividido pone el título a la izquierda en pantallas grandes.</p>\"},\"id\":\"07e3f4b8-404d-55b0-924a-6b0e52d672f5\",\"isHidden\":false,\"type\":\"text\"}]","layout":"box","textalign":"split","textcolor":"primary-content","backgroundtype":"color","backgroundcolor":"primary","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"1f3ce16f-5458-53e4-8aed-0fbbccf32e8b","isHidden":false,"type":"section"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"Páginas reales\"},\"id\":\"4f20f37d-7c0e-5efb-909c-82543d7eac04\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>Un bloque Child pages, que muestra las páginas de funcionalidades como tarjetas.</p>\"},\"id\":\"67170a3b-175d-52fb-acef-2d754bdeec99\",\"isHidden\":false,\"type\":\"text\"},{\"content\":{\"page\":[\"page://0igwi61hm1qqw5lb\"],\"columns\":\"4\"},\"id\":\"fdb1ce1d-f3b1-5f5a-811f-13046b05f5e5\",\"isHidden\":false,\"type\":\"child-pages\"}]","layout":"full","textalign":"left","textcolor":"","backgroundtype":"color","backgroundcolor":"","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"16d1446e-4273-532d-9b16-209a437f0b95","isHidden":false,"type":"section"}]
+
+----
+
+Displaychildren: false
+
+----
+
+Pageexcerpt: Prueba paletas, fuentes, esquinas y estilos de títulos en directo, con comprobaciones de contraste.
+
+----
+
+Herotoggle: true
+
+----
+
+Eyebrow: Personalizador del tema
+
+----
+
+Herotitle: Hazlo tuyo
+
+----
+
+Herodescription: Elige una paleta, fuentes, esquinas y un estilo de títulos en el panel. Todo en esta página se actualiza sobre la marcha, y la vista previa te acompaña por todo el sitio.
+
+----
+
+Herotextcolor: neutral-content
+
+----
+
+Herobuttons:
+
+- 
+  icon: ""
+  label: Acción principal
+  url: '#customizer'
+  color: base-100
+  textcolor: base-content
+- 
+  icon: ""
+  label: Acción secundaria
+  url: '#customizer'
+  color: secondary
+  textcolor: secondary-content
+
+----
+
+Herofullwidth: true
+
+----
+
+Heroalign: left
+
+----
+
+Herobackgroundtype: color
+
+----
+
+Herobackgroundcolor: neutral
+
+----
+
+Description: Prueba paletas de colores, fuentes, redondeo de esquinas y estilos de títulos en una página hecha con todos los bloques, con comprobaciones de contraste WCAG.
+
+----
+
+Robots: noindex

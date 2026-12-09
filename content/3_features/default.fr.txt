@@ -38,7 +38,7 @@ Herodescription: Ce que ce starter fait en dehors de l'éditeur de blocs : les p
 
 ----
 
-Herotextcolor: #ffffff
+Herotextcolor: neutral-content
 
 ----
 
@@ -66,11 +66,11 @@ Heroimageoverlay: false
 
 ----
 
-Herooverlaycolor: #000000
+Herooverlaycolor: #00000066
 
 ----
 
-Herobackgroundcolor: #171717
+Herobackgroundcolor: neutral
 
 ----
 

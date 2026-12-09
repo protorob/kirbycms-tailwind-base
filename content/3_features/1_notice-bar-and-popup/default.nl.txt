@@ -2,7 +2,7 @@ Title: Meldingsbalk en pop-up
 
 ----
 
-Text: [{"content":{"text":"<p>Twee sitebrede mededelingen, elk apart aan te zetten onder <strong>Site → Notice &amp; popup</strong>, en allebei door bezoekers te sluiten. De balk bovenaan deze pagina, en de pop-up die hij opent, zijn de live demo.</p>"},"id":"7bc81728-971b-53a9-8870-19b3aec9dffd","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Meldingsbalk"},"id":"ecb3a101-d204-5e95-92e5-afde42aad59c","isHidden":false,"type":"heading"},{"content":{"text":"<p>Een smalle balk boven de header op elke pagina, met een of twee korte zinnen. Tekst kan vet, cursief of een link zijn. Achtergrond- en tekstkleur zijn optioneel: leeg gelaten gebruikt de balk het bijna-zwart en bijna-wit van het thema.</p>"},"id":"08fc5193-bacf-5eb5-b6b2-d28704a812c6","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><p><strong>Visitors can close it</strong>: uit haalt de sluitknop weg, en de balk blijft op elke pagina zolang hij aan staat.</p></li><li><p><strong>Show again after</strong>: hoeveel dagen hij verborgen blijft voor een bezoeker die hem sloot. 0 betekent tot de browser gesloten wordt.</p></li></ul>"},"id":"7ab9d69f-f0f0-5bb1-a500-a96a765c1a9b","isHidden":false,"type":"list"},{"content":{"level":"h2","text":"Pop-up"},"id":"d06d3993-c9cc-5e66-b889-095c697e06b4","isHidden":false,"type":"heading"},{"content":{"text":"<p>Een venster boven de pagina, met een optionele afbeelding (bijgesneden tot 3:2), een titel, tekst en een optionele knop. Esc, een klik ernaast en de sluitknop sluiten hem.</p>"},"id":"a6761414-04f1-504a-9607-064da52c75f7","isHidden":false,"type":"text"},{"content":{"text":"<p>Met <strong>Open automatically</strong> aan verschijnt hij kort nadat een bezoeker binnenkomt, tot die hem sluit. Uit, zoals op deze site, opent hij alleen vanaf een link naar <code>#site-popup</code>, zoals de knop hieronder. In een tekstveld is dat een link van het type <em>Anchor</em> met <code>site-popup</code>.</p>"},"id":"68e3fba6-9583-5ff1-b053-f6ce0d77bdab","isHidden":false,"type":"text"},{"content":{"buttons":[{"icon":"","label":"Open de pop-up","url":"#site-popup","color":"#171717","textcolor":"#ffffff"}]},"id":"3f95ee43-b1a3-5818-95a2-e63cededbfc9","isHidden":false,"type":"buttons"},{"content":{"level":"h2","text":"Gesloten blijft gesloten, tot de inhoud verandert"},"id":"b244f89c-1325-54f2-8172-eb7d2af64d0a","isHidden":false,"type":"heading"},{"content":{"text":"<p>Dat de balk of pop-up gesloten is, wordt onthouden in de Local Storage van de browser, niet in een cookie. Wie de tekst bewerkt (of de afbeelding, titel of knop van de pop-up), laat ze weer aan iedereen zien. Gebruikt een project ze, vermeld dit dan in het cookiebeleid: het voorbeeldbeleid bevat een herinnering.</p>"},"id":"40a528a9-3cca-5532-a7af-74b4d8b18e66","isHidden":false,"type":"text"}]
+Text: [{"content":{"text":"<p>Twee sitebrede mededelingen, elk apart aan te zetten onder <strong>Site → Notice &amp; popup</strong>, en allebei door bezoekers te sluiten. De balk bovenaan deze pagina, en de pop-up die hij opent, zijn de live demo.</p>"},"id":"7bc81728-971b-53a9-8870-19b3aec9dffd","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Meldingsbalk"},"id":"ecb3a101-d204-5e95-92e5-afde42aad59c","isHidden":false,"type":"heading"},{"content":{"text":"<p>Een smalle balk boven de header op elke pagina, met een of twee korte zinnen. Tekst kan vet, cursief of een link zijn. Achtergrond- en tekstkleur zijn optioneel: leeg gelaten gebruikt de balk het bijna-zwart en bijna-wit van het thema.</p>"},"id":"08fc5193-bacf-5eb5-b6b2-d28704a812c6","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><p><strong>Visitors can close it</strong>: uit haalt de sluitknop weg, en de balk blijft op elke pagina zolang hij aan staat.</p></li><li><p><strong>Show again after</strong>: hoeveel dagen hij verborgen blijft voor een bezoeker die hem sloot. 0 betekent tot de browser gesloten wordt.</p></li></ul>"},"id":"7ab9d69f-f0f0-5bb1-a500-a96a765c1a9b","isHidden":false,"type":"list"},{"content":{"level":"h2","text":"Pop-up"},"id":"d06d3993-c9cc-5e66-b889-095c697e06b4","isHidden":false,"type":"heading"},{"content":{"text":"<p>Een venster boven de pagina, met een optionele afbeelding (bijgesneden tot 3:2), een titel, tekst en een optionele knop. Esc, een klik ernaast en de sluitknop sluiten hem.</p>"},"id":"a6761414-04f1-504a-9607-064da52c75f7","isHidden":false,"type":"text"},{"content":{"text":"<p>Met <strong>Open automatically</strong> aan verschijnt hij kort nadat een bezoeker binnenkomt, tot die hem sluit. Uit, zoals op deze site, opent hij alleen vanaf een link naar <code>#site-popup</code>, zoals de knop hieronder. In een tekstveld is dat een link van het type <em>Anchor</em> met <code>site-popup</code>.</p>"},"id":"68e3fba6-9583-5ff1-b053-f6ce0d77bdab","isHidden":false,"type":"text"},{"content":{"buttons":[{"icon":"","label":"Open de pop-up","url":"#site-popup","color":"primary","textcolor":"primary-content"}]},"id":"3f95ee43-b1a3-5818-95a2-e63cededbfc9","isHidden":false,"type":"buttons"},{"content":{"level":"h2","text":"Gesloten blijft gesloten, tot de inhoud verandert"},"id":"b244f89c-1325-54f2-8172-eb7d2af64d0a","isHidden":false,"type":"heading"},{"content":{"text":"<p>Dat de balk of pop-up gesloten is, wordt onthouden in de Local Storage van de browser, niet in een cookie. Wie de tekst bewerkt (of de afbeelding, titel of knop van de pop-up), laat ze weer aan iedereen zien. Gebruikt een project ze, vermeld dit dan in het cookiebeleid: het voorbeeldbeleid bevat een herinnering.</p>"},"id":"40a528a9-3cca-5532-a7af-74b4d8b18e66","isHidden":false,"type":"text"}]
 
 ----
 
@@ -38,7 +38,7 @@ Herodescription:
 
 ----
 
-Herotextcolor: #ffffff
+Herotextcolor: neutral-content
 
 ----
 
@@ -66,11 +66,11 @@ Heroimageoverlay: false
 
 ----
 
-Herooverlaycolor: #000000
+Herooverlaycolor: #00000066
 
 ----
 
-Herobackgroundcolor: #171717
+Herobackgroundcolor: neutral
 
 ----
 

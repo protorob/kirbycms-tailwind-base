@@ -2,7 +2,7 @@ Title: Buttons
 
 ----
 
-Text: [{"content":{"text":"<p>Ein oder mehrere Call-to-Action-Buttons an beliebiger Stelle im Inhalt. Es sind dieselben Buttons wie im Hero, mit denselben Feldern, damit alle Handlungsaufforderungen einer Seite zusammenpassen.</p>"},"id":"7e01967c-226c-4167-83d8-7e6b478e1994","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Linktypen"},"id":"15c2e3de-cab4-45df-b6bc-6d58a294ee49","isHidden":false,"type":"heading"},{"content":{"text":"<p>Jeder Button kann auf eine Seite der Website, eine URL, eine E-Mail-Adresse, eine Telefonnummer oder einen Anker verlinken. Seitenlinks funktionieren weiter, wenn die Seite umzieht, und folgen der aktuellen Sprache.</p>"},"id":"4c2788a8-8248-4ee7-8b2c-6332ed261638","isHidden":false,"type":"text"},{"content":{"buttons":[{"icon":"","label":"Eine Seite dieser Website","url":"page://kityrc7n88alxikr","color":"#171717","textcolor":"#ffffff"},{"icon":"","label":"Eine URL","url":"https://github.com/protorob/kirbycms-tailwind-base","color":"#e5e5e5","textcolor":"#171717"},{"icon":"","label":"Eine E-Mail-Adresse","url":"mailto:hello@example.com","color":"#404040","textcolor":"#ffffff"}]},"id":"ca552580-a79b-40ea-a6ac-18128b27d825","isHidden":false,"type":"buttons"},{"content":{"level":"h2","text":"Farben und Symbole"},"id":"c0a3ef2b-b658-4047-aa37-5d95fc1ec20b","isHidden":false,"type":"heading"},{"content":{"text":"<p>Jeder Button hat eine eigene Farbe und Textfarbe, und die Hover-Töne werden daraus abgeleitet. Ein optionales Symbol kommt aus <code>assets/icons/</code>, demselben Ordner wie die Social-Links.</p>"},"id":"635b46e5-ffbc-470c-aac0-467fe6eae591","isHidden":false,"type":"text"},{"content":{"buttons":[{"icon":"github.svg","label":"Mit Symbol","url":"https://github.com/protorob/kirbycms-tailwind-base","color":"#171717","textcolor":"#ffffff"},{"icon":"","label":"Hellgrau","url":"https://github.com/protorob/kirbycms-tailwind-base","color":"#e5e5e5","textcolor":"#171717"}]},"id":"72cab9e8-6df6-4703-8fd6-e4d4fbd80a51","isHidden":false,"type":"buttons"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"In einer zentrierten Section\"},\"id\":\"4f8d636a-39a7-4c2a-b6cf-9a5eb6bd849f\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>Buttons sind auf der Seite linksbündig und in einer auf Center gestellten Section zentriert.</p>\"},\"id\":\"ad84afd9-41c0-4ff9-a623-d35ea01720b1\",\"isHidden\":false,\"type\":\"text\"},{\"content\":{\"buttons\":[{\"icon\":\"\",\"label\":\"Zum Section-Block\",\"url\":\"page://7nj4xngvxi6jun8r\",\"color\":\"#ffffff\",\"textcolor\":\"#171717\"}]},\"id\":\"c4407f0f-2fde-4bce-9bff-e85dcd59c558\",\"isHidden\":false,\"type\":\"buttons\"}]","layout":"full","textalign":"center","textcolor":"#ffffff","backgroundtype":"color","backgroundcolor":"#171717","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"8e46cee3-d264-4430-8b8c-3022e4244b7a","isHidden":false,"type":"section"}]
+Text: [{"content":{"text":"<p>Ein oder mehrere Call-to-Action-Buttons an beliebiger Stelle im Inhalt. Es sind dieselben Buttons wie im Hero, mit denselben Feldern, damit alle Handlungsaufforderungen einer Seite zusammenpassen.</p>"},"id":"7e01967c-226c-4167-83d8-7e6b478e1994","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Linktypen"},"id":"15c2e3de-cab4-45df-b6bc-6d58a294ee49","isHidden":false,"type":"heading"},{"content":{"text":"<p>Jeder Button kann auf eine Seite der Website, eine URL, eine E-Mail-Adresse, eine Telefonnummer oder einen Anker verlinken. Seitenlinks funktionieren weiter, wenn die Seite umzieht, und folgen der aktuellen Sprache.</p>"},"id":"4c2788a8-8248-4ee7-8b2c-6332ed261638","isHidden":false,"type":"text"},{"content":{"buttons":[{"icon":"","label":"Eine Seite dieser Website","url":"page://kityrc7n88alxikr","color":"primary","textcolor":"primary-content"},{"icon":"","label":"Eine URL","url":"https://github.com/protorob/kirbycms-tailwind-base","color":"base-300","textcolor":"base-content"},{"icon":"","label":"Eine E-Mail-Adresse","url":"mailto:hello@example.com","color":"secondary","textcolor":"secondary-content"}]},"id":"ca552580-a79b-40ea-a6ac-18128b27d825","isHidden":false,"type":"buttons"},{"content":{"level":"h2","text":"Farben und Symbole"},"id":"c0a3ef2b-b658-4047-aa37-5d95fc1ec20b","isHidden":false,"type":"heading"},{"content":{"text":"<p>Jeder Button hat eine eigene Farbe und Textfarbe, und die Hover-Töne werden daraus abgeleitet. Ein optionales Symbol kommt aus <code>assets/icons/</code>, demselben Ordner wie die Social-Links.</p>"},"id":"635b46e5-ffbc-470c-aac0-467fe6eae591","isHidden":false,"type":"text"},{"content":{"buttons":[{"icon":"github.svg","label":"Mit Symbol","url":"https://github.com/protorob/kirbycms-tailwind-base","color":"primary","textcolor":"primary-content"},{"icon":"","label":"Hellgrau","url":"https://github.com/protorob/kirbycms-tailwind-base","color":"base-300","textcolor":"base-content"}]},"id":"72cab9e8-6df6-4703-8fd6-e4d4fbd80a51","isHidden":false,"type":"buttons"},{"content":{"inner":"[{\"content\":{\"level\":\"h2\",\"text\":\"In einer zentrierten Section\"},\"id\":\"4f8d636a-39a7-4c2a-b6cf-9a5eb6bd849f\",\"isHidden\":false,\"type\":\"heading\"},{\"content\":{\"text\":\"<p>Buttons sind auf der Seite linksbündig und in einer auf Center gestellten Section zentriert.</p>\"},\"id\":\"ad84afd9-41c0-4ff9-a623-d35ea01720b1\",\"isHidden\":false,\"type\":\"text\"},{\"content\":{\"buttons\":[{\"icon\":\"\",\"label\":\"Zum Section-Block\",\"url\":\"page://7nj4xngvxi6jun8r\",\"color\":\"base-100\",\"textcolor\":\"base-content\"}]},\"id\":\"c4407f0f-2fde-4bce-9bff-e85dcd59c558\",\"isHidden\":false,\"type\":\"buttons\"}]","layout":"full","textalign":"center","textcolor":"neutral-content","backgroundtype":"color","backgroundcolor":"neutral","backgroundimage":[],"backgroundvideo":[],"videoposter":[],"overlay":"false","overlaycolor":""},"id":"8e46cee3-d264-4430-8b8c-3022e4244b7a","isHidden":false,"type":"section"}]
 
 ----
 
@@ -38,7 +38,7 @@ Herodescription:
 
 ----
 
-Herotextcolor: #ffffff
+Herotextcolor: neutral-content
 
 ----
 
@@ -66,11 +66,11 @@ Heroimageoverlay: false
 
 ----
 
-Herooverlaycolor: #000000
+Herooverlaycolor: #00000066
 
 ----
 
-Herobackgroundcolor: #171717
+Herobackgroundcolor: neutral
 
 ----
 

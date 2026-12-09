@@ -39,6 +39,86 @@ tabs:
         type: link
         options: [url, email, tel, anchor]
 
+      layoutHeadline:
+        type: headline
+        label: Header layout
+        help: Also set in the theme customizer, with a live preview.
+
+      headerSticky:
+        label: Sticky header
+        type: toggle
+        translate: false
+        width: 1/3
+        text:
+          - "Off: scrolls away"
+          - "On: stays at the top"
+        help: Shrinks once the page scrolls (from lg).
+
+      headerWidth:
+        label: Header width
+        type: toggles
+        translate: false
+        width: 1/3
+        default: content
+        options:
+          content: Content
+          wide: Wide
+        help: "Content: aligned with the page. Wide: up to 1920px."
+
+      headerLayout:
+        label: Menu position
+        type: toggles
+        translate: false
+        width: 1/3
+        default: right
+        options:
+          right: Right
+          center: Centered
+        help: From lg; smaller screens use the menu button.
+
+      languageSwitcher:
+        label: Language switcher
+        type: toggles
+        translate: false
+        width: 1/3
+        default: labels
+        options:
+          labels: Labels
+          flags: Flags
+          both: Flags + labels
+        help: Only shown with 2+ languages. Labels show the code in the bar and the full name in the list.
+
+      flagEnglish:
+        label: Flag for English
+        type: toggles
+        translate: false
+        width: 1/3
+        default: gb
+        options:
+          gb: United Kingdom
+          us: United States
+        help: Only used when flags are shown.
+
+      flagPortuguese:
+        label: Flag for Portuguese
+        type: toggles
+        translate: false
+        width: 1/3
+        default: pt
+        options:
+          pt: Portugal
+          br: Brazil
+        help: Only used when flags are shown.
+
+      themeDarkMode:
+        label: Light/dark switch
+        type: toggle
+        translate: false
+        text:
+          - "Off: light only"
+          - "On: visitors can switch"
+        help: A sun/moon button in the header. Follows the visitor's system setting until they choose. The dark palette is the html[data-theme="dark"] block in src/main.css (or the theme customizer's).
+
       heroHeadline:
         type: headline
         label: Homepage hero section
@@ -96,32 +176,23 @@ tabs:
         when:
           noticeToggle: true
           noticeClosable: true
-      # Keep these in sync with the theme in src/main.css, like fields/hero.yml's swatches.
+      # Theme roles (theme-color field, site/plugins/theme); empty = neutral.
       noticeBackground:
         label: Background color
-        type: color
+        type: theme-color
         width: 1/2
         translate: false
+        placeholder: Default (Neutral)
         help: Empty = the theme's neutral (near black).
-        options: &noticeSwatches
-          "#ffffff": White
-          "#fafafa": Neutral 50
-          "#f5f5f5": Neutral 100
-          "#e5e5e5": Neutral 200
-          "#a3a3a3": Neutral 400
-          "#404040": Neutral 700
-          "#262626": Neutral 800
-          "#171717": Neutral 900
-          "#000000": Black
         when:
           noticeToggle: true
       noticeTextColor:
         label: Text color
-        type: color
+        type: theme-color
         width: 1/2
         translate: false
-        help: Empty = the theme's neutral content (near white). Links use the text color, underlined.
-        options: *noticeSwatches
+        placeholder: Default (Text on neutral)
+        help: Empty = text on neutral (near white). Links use the text color, underlined.
         when:
           noticeToggle: true
 
@@ -279,6 +350,9 @@ tabs:
           url:
             width: 3/6
 
+  # Theme customizer (site/plugins/theme-customizer/): delete this line when
+  # removing the plugin (composer theme:bake -- --remove does it).
+  design: tabs/theme-customizer
   seo:
     label: SEO
     fields:

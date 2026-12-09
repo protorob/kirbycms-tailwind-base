@@ -38,7 +38,7 @@ Herodescription: Eine Dachzeile, ein Titel, eine Beschreibung und Buttons, auf e
 
 ----
 
-Herotextcolor: #ffffff
+Herotextcolor: neutral-content
 
 ----
 
@@ -48,8 +48,8 @@ Herobuttons:
   icon: ""
   label: Zum Buttons-Block
   url: page://ndm7t9r7ufpmbrgx
-  color: '#ffffff'
-  textcolor: '#171717'
+  color: base-100
+  textcolor: base-content
 
 ----
 
@@ -73,11 +73,11 @@ Heroimageoverlay: false
 
 ----
 
-Herooverlaycolor: #000000
+Herooverlaycolor: #00000066
 
 ----
 
-Herobackgroundcolor: #171717
+Herobackgroundcolor: neutral
 
 ----
 

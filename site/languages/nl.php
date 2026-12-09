@@ -15,5 +15,6 @@ return [
         'notice.close' => 'Melding sluiten',
         'popup.label' => 'Mededeling',
         'popup.close' => 'Sluiten',
+        'theme.dark' => 'Donkere modus',
     ],
 ];
