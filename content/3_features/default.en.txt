@@ -1,0 +1,93 @@
+Title: Features
+
+----
+
+Text: [{"content":{"level":"h2","text":"Features, not blocks"},"id":"bece4410-f19d-502c-84d1-8113c4d86ab5","isHidden":false,"type":"heading"},{"content":{"text":"<p>Custom blocks are things an editor places inside a page's content. The features below work around the content instead: the hero at the top of a page, the menu and breadcrumbs, the notice bar and popup, the footer and the SEO tags. Most are set once in <strong>Site</strong> in the Panel, a few in each page's own tabs.</p><p>Each page below explains one of them, and shows it live where it can. The cards come from this page's <em>Display children</em> toggle.</p>"},"id":"4b36402d-2ef3-51b5-884a-275db69992e4","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: The site-wide parts of this starter: hero, navigation, notice bar and popup, Site settings and SEO.
+
+----
+
+Cardimage: 
+
+----
+
+Herotoggle: true
+
+----
+
+Eyebrow: Site-wide
+
+----
+
+Herotitle: Features
+
+----
+
+Herodescription: What this starter does outside the block editor: the parts every page shares, set once for the whole site or in a page's own tabs.
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: true
+
+----
+
+Heroalign: left
+
+----
+
+Herobackgroundtype: color
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: The site-wide features of this Kirby starter: hero sections, navigation and breadcrumbs, a notice bar and popup, Site settings and SEO.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: 0igwi61hm1qqw5lb

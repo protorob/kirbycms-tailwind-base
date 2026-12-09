@@ -1,0 +1,100 @@
+Title: Hero
+
+----
+
+Text: [{"content":{"text":"<p>Een hero is de banner bovenaan een pagina. Die van de homepage stel je in onder <strong>Site → Header</strong>. Op elke andere pagina zet je <strong>Show hero section</strong> aan in het tabblad <strong>Hero</strong> van de pagina. De hero hierboven is die van deze pagina zelf.</p>"},"id":"72a746b3-dabc-59af-b276-79ed9465533c","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Wat erin staat"},"id":"63eca9b3-b75e-5b5d-8374-9e224f7ec3a7","isHidden":false,"type":"heading"},{"content":{"text":"<ul><li><p>Een <strong>Eyebrow</strong> (bovenkop), een <strong>Title</strong> en een <strong>Description</strong>, allemaal optioneel.</p></li><li><p><strong>Buttons</strong>: dezelfde als die van het Buttons-blok, met een link naar een pagina, een URL, een e-mailadres, een telefoonnummer of een anker.</p></li><li><p>Een <strong>Text color</strong> voor alles erin.</p></li></ul>"},"id":"5e78da21-5b2d-5039-b7af-1e990e76e68d","isHidden":false,"type":"list"},{"content":{"level":"h2","text":"Indeling en uitlijning"},"id":"09915b70-1ef8-55a7-9616-caa2f209f722","isHidden":false,"type":"heading"},{"content":{"text":"<p><em>Full width</em> loopt tot de randen van het scherm, direct onder de header, zoals die van de homepage. <em>Contained</em> is een afgeronde kaart op paginabreedte, zoals deze. De tekst kan gecentreerd zijn, of links of rechts uitgelijnd, waar hij gelijk staat met het logo en het menu.</p>"},"id":"a25f6ec6-d601-56c0-a4cb-ef8c4e3f5c9f","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Achtergrond"},"id":"118d51dc-c6ff-51fd-a3e1-50fe9789b418","isHidden":false,"type":"heading"},{"content":{"text":"<p>Een effen kleur, of een afbeelding met een optionele kleurlaag zodat de tekst leesbaar blijft. Deze gebruikt een afbeelding. De afbeelding is een van de eigen bestanden van de pagina.</p>"},"id":"167979d9-90db-53ee-8405-27a296d19323","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Goed om te weten"},"id":"0128ffb4-c1ae-5964-9999-0bebe3da22b6","isHidden":false,"type":"heading"},{"content":{"text":"<ul><li><p>Met de hero aan is zijn titel de kop van de pagina, dus de gewone paginatitel wordt niet ook nog getoond.</p></li><li><p>Een hero waarin niets is ingevuld toont niets, dus geef hem op zijn minst een titel.</p></li><li><p>De instellingen gelden per taal, net als de rest van de pagina.</p></li><li><p>De kleurstalen komen overeen met de grijstinten van het thema. Krijgt een project eigen kleuren, pas ze dan ook aan in <code>site/blueprints/fields/hero.yml</code>.</p></li></ul>"},"id":"716230c2-8b7f-5d85-b3bd-815e4e69be76","isHidden":false,"type":"list"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Een banner bovenaan een pagina, met een titel, tekst en knoppen op een kleur of afbeelding.
+
+----
+
+Cardimage: - file://u4kl9x1c9uhszo11
+
+----
+
+Herotoggle: true
+
+----
+
+Eyebrow: Paginahero
+
+----
+
+Herotitle: Dit is een hero
+
+----
+
+Herodescription: Een bovenkop, een titel, een beschrijving en knoppen, op een achtergrondkleur of afbeelding. De homepage heeft er een, en elke andere pagina kan er een aanzetten, zoals deze.
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons:
+
+- 
+  icon: ""
+  label: Bekijk het Buttons-blok
+  url: page://ndm7t9r7ufpmbrgx
+  color: '#ffffff'
+  textcolor: '#171717'
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: left
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: - file://am53yxjjo5wik377
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: De hero-sectie: een banner bovenaan een pagina met bovenkop, titel, beschrijving en knoppen, over de volle breedte of ingesloten, op een kleur of afbeelding.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: pov0hef1c01z23km

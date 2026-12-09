@@ -1,0 +1,97 @@
+Title: Functies
+
+----
+
+Text: [{"content":{"level":"h2","text":"Functies, geen blokken"},"id":"bece4410-f19d-502c-84d1-8113c4d86ab5","isHidden":false,"type":"heading"},{"content":{"text":"<p>Aangepaste blokken plaats je in de inhoud van een pagina. De functies hieronder werken juist rondom de inhoud: de hero bovenaan een pagina, het menu en de broodkruimels, de meldingsbalk en pop-up, de footer en de SEO-tags. De meeste stel je één keer in onder <strong>Site</strong> in het Panel, een paar in de tabbladen van elke pagina.</p><p>Elke pagina hieronder legt er één uit, en laat die waar het kan live zien. De kaarten komen van de schakelaar <em>Display children</em> van deze pagina.</p>"},"id":"4b36402d-2ef3-51b5-884a-275db69992e4","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: De onderdelen van deze starter die voor de hele site gelden: hero, navigatie, meldingsbalk en pop-up, site-instellingen en SEO.
+
+----
+
+Cardimage: 
+
+----
+
+Herotoggle: true
+
+----
+
+Eyebrow: Hele site
+
+----
+
+Herotitle: Functies
+
+----
+
+Herodescription: Wat deze starter buiten de blokeditor doet: de onderdelen die elke pagina deelt, één keer ingesteld voor de hele site of in de tabbladen van een pagina.
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: true
+
+----
+
+Heroalign: left
+
+----
+
+Herobackgroundtype: color
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: De sitebrede functies van deze Kirby-starter: hero-secties, navigatie en broodkruimels, een meldingsbalk en pop-up, site-instellingen en SEO.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: 0igwi61hm1qqw5lb
+
+----
+
+Slug: functies

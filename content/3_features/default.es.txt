@@ -1,0 +1,97 @@
+Title: Funcionalidades
+
+----
+
+Text: [{"content":{"level":"h2","text":"Funcionalidades, no bloques"},"id":"bece4410-f19d-502c-84d1-8113c4d86ab5","isHidden":false,"type":"heading"},{"content":{"text":"<p>Los bloques personalizados son elementos que se colocan dentro del contenido de una página. Las funcionalidades de abajo trabajan alrededor del contenido: el hero al principio de la página, el menú y las migas de pan, la barra de avisos y la ventana emergente, el pie de página y las etiquetas SEO. Casi todas se configuran una sola vez en <strong>Site</strong> en el Panel, y algunas en las pestañas de cada página.</p><p>Cada página de abajo explica una de ellas y, cuando se puede, la muestra en vivo. Las tarjetas vienen del interruptor <em>Display children</em> de esta página.</p>"},"id":"4b36402d-2ef3-51b5-884a-275db69992e4","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Las partes de este starter que afectan a todo el sitio: hero, navegación, barra de avisos y ventana emergente, ajustes del sitio y SEO.
+
+----
+
+Cardimage: 
+
+----
+
+Herotoggle: true
+
+----
+
+Eyebrow: Todo el sitio
+
+----
+
+Herotitle: Funcionalidades
+
+----
+
+Herodescription: Lo que este starter hace fuera del editor de bloques: las partes que comparten todas las páginas, configuradas una vez para todo el sitio o en las pestañas de cada página.
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: true
+
+----
+
+Heroalign: left
+
+----
+
+Herobackgroundtype: color
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: Las funcionalidades de este starter de Kirby para todo el sitio: secciones hero, navegación y migas de pan, barra de avisos y ventana emergente, ajustes del sitio y SEO.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: 0igwi61hm1qqw5lb
+
+----
+
+Slug: funcionalidades

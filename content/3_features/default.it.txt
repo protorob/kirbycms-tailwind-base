@@ -1,0 +1,97 @@
+Title: Funzionalità
+
+----
+
+Text: [{"content":{"level":"h2","text":"Funzionalità, non blocchi"},"id":"bece4410-f19d-502c-84d1-8113c4d86ab5","isHidden":false,"type":"heading"},{"content":{"text":"<p>I blocchi personalizzati sono elementi che si inseriscono nel contenuto di una pagina. Le funzionalità qui sotto lavorano invece intorno al contenuto: l'hero in cima alla pagina, il menu e i breadcrumb, la barra degli avvisi e il popup, il footer e i tag SEO. Quasi tutte si impostano una volta sola in <strong>Site</strong> nel Panel, alcune nelle schede di ogni pagina.</p><p>Ogni pagina qui sotto ne spiega una e, dove possibile, la mostra dal vivo. Le card vengono dall'interruttore <em>Display children</em> di questa pagina.</p>"},"id":"4b36402d-2ef3-51b5-884a-275db69992e4","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Le parti di questo starter valide per tutto il sito: hero, navigazione, barra degli avvisi e popup, impostazioni del sito e SEO.
+
+----
+
+Cardimage: 
+
+----
+
+Herotoggle: true
+
+----
+
+Eyebrow: Tutto il sito
+
+----
+
+Herotitle: Funzionalità
+
+----
+
+Herodescription: Quello che questo starter fa fuori dall'editor a blocchi: le parti che tutte le pagine condividono, impostate una volta per tutto il sito o nelle schede di ogni pagina.
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: true
+
+----
+
+Heroalign: left
+
+----
+
+Herobackgroundtype: color
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: Le funzionalità di questo starter Kirby valide per tutto il sito: sezioni hero, navigazione e breadcrumb, barra degli avvisi e popup, impostazioni del sito e SEO.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: 0igwi61hm1qqw5lb
+
+----
+
+Slug: funzionalita

@@ -1,0 +1,97 @@
+Title: Barra de avisos y ventana emergente
+
+----
+
+Text: [{"content":{"text":"<p>Dos avisos para todo el sitio, que se activan por separado en <strong>Site → Notice &amp; popup</strong> y que los visitantes pueden cerrar. La barra de arriba de esta página, y la ventana emergente que abre, son la demo en vivo.</p>"},"id":"7bc81728-971b-53a9-8870-19b3aec9dffd","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Barra de avisos"},"id":"ecb3a101-d204-5e95-92e5-afde42aad59c","isHidden":false,"type":"heading"},{"content":{"text":"<p>Una barra fina encima de la cabecera de cada página, con una o dos frases cortas. El texto puede ir en negrita, en cursiva o ser un enlace. Los colores de fondo y de texto son opcionales: si se dejan vacíos, la barra usa el casi negro y el casi blanco del tema.</p>"},"id":"08fc5193-bacf-5eb5-b6b2-d28704a812c6","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><p><strong>Visitors can close it</strong>: desactivado, quita el botón de cerrar y la barra sigue en todas las páginas mientras esté activa.</p></li><li><p><strong>Show again after</strong>: cuántos días sigue oculta para quien la cerró. 0 significa hasta que cierre el navegador.</p></li></ul>"},"id":"7ab9d69f-f0f0-5bb1-a500-a96a765c1a9b","isHidden":false,"type":"list"},{"content":{"level":"h2","text":"Ventana emergente"},"id":"d06d3993-c9cc-5e66-b889-095c697e06b4","isHidden":false,"type":"heading"},{"content":{"text":"<p>Una ventana sobre la página, con una imagen opcional (recortada a 3:2), un título, un texto y un botón opcional. Se cierra con Esc, con un clic fuera de ella o con el botón de cerrar.</p>"},"id":"a6761414-04f1-504a-9607-064da52c75f7","isHidden":false,"type":"text"},{"content":{"text":"<p>Con <strong>Open automatically</strong> activado, aparece poco después de que llegue el visitante, hasta que la cierre. Desactivado, como en este sitio, solo se abre desde un enlace a <code>#site-popup</code>, como el botón de abajo. En un campo de texto, es un enlace de tipo <em>Anchor</em> con <code>site-popup</code>.</p>"},"id":"68e3fba6-9583-5ff1-b053-f6ce0d77bdab","isHidden":false,"type":"text"},{"content":{"buttons":[{"icon":"","label":"Abrir la ventana emergente","url":"#site-popup","color":"#171717","textcolor":"#ffffff"}]},"id":"3f95ee43-b1a3-5818-95a2-e63cededbfc9","isHidden":false,"type":"buttons"},{"content":{"level":"h2","text":"Cerrado es cerrado, hasta que cambia el contenido"},"id":"b244f89c-1325-54f2-8172-eb7d2af64d0a","isHidden":false,"type":"heading"},{"content":{"text":"<p>Que la barra o la ventana se han cerrado se guarda en el Local Storage del navegador, no en una cookie. Al editar el texto (o la imagen, el título o el botón de la ventana) vuelven a mostrarse a todos. Si un proyecto los usa, indícalo en su política de cookies: la de ejemplo incluye un recordatorio.</p>"},"id":"40a528a9-3cca-5532-a7af-74b4d8b18e66","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Dos avisos para todo el sitio que los visitantes pueden cerrar, configurados en los ajustes del sitio.
+
+----
+
+Cardimage: - file://g6cptb208o1fx257
+
+----
+
+Herotoggle: false
+
+----
+
+Eyebrow: 
+
+----
+
+Herotitle: 
+
+----
+
+Herodescription: 
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: center
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: La barra de avisos y la ventana emergente: avisos para todo el sitio que los visitantes pueden cerrar, con un plazo para volver a mostrarse y una ventana que se abre desde cualquier enlace.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: 7dz9ls40ul24k37k
+
+----
+
+Slug: barra-de-avisos-y-ventana-emergente

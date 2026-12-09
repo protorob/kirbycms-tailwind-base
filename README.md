@@ -87,7 +87,7 @@ Then, before the first commit:
 2. **`package.json`** — no changes needed unless you rename scripts.
 3. **`site/blueprints/site.yml`** and the Panel's Site Settings — set the real site title once you log into the Panel.
 4. **Languages** — this repo ships in seven languages. Remove the ones the project doesn't need (see "Multi-language support" below, or the site's own *Going multilingual* page).
-5. **Demo content** — the homepage hero/body copy (with its screenshots), the `content/1_going-multilingual/` guide and the `content/2_custom-blocks/` pages describe this starter itself, in every language. Replace the homepage copy (Site Settings → Header for the hero, the Home page for the body) and delete those pages once you no longer need them. The notice bar and popup are switched on as a demo of themselves: turn both off in Site Settings → Notice & popup (or replace their text).
+5. **Demo content** — the homepage hero/body copy (with its screenshots), the `content/1_going-multilingual/` guide, the `content/2_custom-blocks/` pages and the `content/3_features/` pages describe this starter itself, in every language. Replace the homepage copy (Site Settings → Header for the hero, the Home page for the body) and delete those pages once you no longer need them. The notice bar and popup are switched on as a demo of themselves: turn both off in Site Settings → Notice & popup (or replace their text).
 6. **`README.md`** — replace this file's title/intro with the new project's name and description; delete this section and `CLAUDE.md`'s "Starting a new project from this base" pointer if you don't want them carried over (optional — harmless to leave).
 7. Run `composer install && npm install` and start building pages, blueprints, and templates on top of `site/templates/default.php`.
 
@@ -400,7 +400,7 @@ Unlike the SSH deploy, `vendor/`, `kirby/` and `site/plugins/` **are** uploaded,
 ## Project structure
 
 ```
-content/        ← pages and uploaded files (includes legal/ placeholders, the 1_going-multilingual/ guide and the 2_custom-blocks/ pages)
+content/        ← pages and uploaded files (includes legal/ placeholders, the 1_going-multilingual/ guide, the 2_custom-blocks/ and the 3_features/ pages)
 src/            ← Tailwind CSS + JS source (compiles to assets/)
 assets/icons/   ← social icon SVGs for the icon field, features/ for the Cards block (tracked in git)
 site/

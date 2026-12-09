@@ -1,0 +1,97 @@
+Title: Barra de avisos e popup
+
+----
+
+Text: [{"content":{"text":"<p>Dois avisos para todo o site, ativados separadamente em <strong>Site → Notice &amp; popup</strong>, e que os visitantes podem fechar. A barra no topo desta página, e o popup que ela abre, são a demonstração ao vivo.</p>"},"id":"7bc81728-971b-53a9-8870-19b3aec9dffd","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Barra de avisos"},"id":"ecb3a101-d204-5e95-92e5-afde42aad59c","isHidden":false,"type":"heading"},{"content":{"text":"<p>Uma barra fina por cima do cabeçalho de todas as páginas, com uma ou duas frases curtas. O texto pode ter negrito, itálico ou uma ligação. As cores de fundo e do texto são opcionais: se ficarem vazias, a barra usa o quase preto e o quase branco do tema.</p>"},"id":"08fc5193-bacf-5eb5-b6b2-d28704a812c6","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><p><strong>Visitors can close it</strong>: desligado, retira o botão de fechar, e a barra fica em todas as páginas enquanto estiver ligada.</p></li><li><p><strong>Show again after</strong>: quantos dias fica escondida para quem a fechou. 0 significa até fechar o navegador.</p></li></ul>"},"id":"7ab9d69f-f0f0-5bb1-a500-a96a765c1a9b","isHidden":false,"type":"list"},{"content":{"level":"h2","text":"Popup"},"id":"d06d3993-c9cc-5e66-b889-095c697e06b4","isHidden":false,"type":"heading"},{"content":{"text":"<p>Uma janela por cima da página, com uma imagem opcional (recortada em 3:2), um título, um texto e um botão opcional. Fecha com Esc, com um clique fora dela ou com o botão de fechar.</p>"},"id":"a6761414-04f1-504a-9607-064da52c75f7","isHidden":false,"type":"text"},{"content":{"text":"<p>Com <strong>Open automatically</strong> ligado, aparece pouco depois de o visitante chegar, até o fechar. Desligado, como neste site, só abre a partir de uma ligação para <code>#site-popup</code>, como o botão abaixo. Num campo de texto, é uma ligação do tipo <em>Anchor</em> com <code>site-popup</code>.</p>"},"id":"68e3fba6-9583-5ff1-b053-f6ce0d77bdab","isHidden":false,"type":"text"},{"content":{"buttons":[{"icon":"","label":"Abrir o popup","url":"#site-popup","color":"#171717","textcolor":"#ffffff"}]},"id":"3f95ee43-b1a3-5818-95a2-e63cededbfc9","isHidden":false,"type":"buttons"},{"content":{"level":"h2","text":"Fechado fica fechado, até o conteúdo mudar"},"id":"b244f89c-1325-54f2-8172-eb7d2af64d0a","isHidden":false,"type":"heading"},{"content":{"text":"<p>O fecho da barra ou do popup fica guardado no Local Storage do navegador, não num cookie. Editar o texto (ou a imagem, o título ou o botão do popup) volta a mostrá-los a todos. Se um projeto os usar, refira isto na sua política de cookies: a de exemplo tem um lembrete.</p>"},"id":"40a528a9-3cca-5532-a7af-74b4d8b18e66","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Dois avisos para todo o site que os visitantes podem fechar, definidos nas definições do site.
+
+----
+
+Cardimage: - file://g6cptb208o1fx257
+
+----
+
+Herotoggle: false
+
+----
+
+Eyebrow: 
+
+----
+
+Herotitle: 
+
+----
+
+Herodescription: 
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: center
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: A barra de avisos e o popup: avisos para todo o site que os visitantes podem fechar, com um prazo para voltarem a aparecer e um popup que abre a partir de qualquer ligação.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: 7dz9ls40ul24k37k
+
+----
+
+Slug: barra-de-avisos-e-popup

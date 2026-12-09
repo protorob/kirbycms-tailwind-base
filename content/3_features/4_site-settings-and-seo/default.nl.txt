@@ -1,0 +1,97 @@
+Title: Site-instellingen en SEO
+
+----
+
+Text: [{"content":{"text":"<p>Wat elke pagina deelt, stel je één keer in onder <strong>Site</strong> in het Panel, dus redacteuren hoeven daarvoor nooit een template aan te raken. Velden die leeg blijven, worden gewoon weggelaten.</p>"},"id":"04c2e012-a6ac-558d-829e-1484203bacaf","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Header"},"id":"60c5ee47-39f6-50dc-bbf1-e485b348619e","isHidden":false,"type":"heading"},{"content":{"text":"<p>De call-to-action aan het eind van het menu, met een icoon, een label en een link, en de hero van de homepage.</p>"},"id":"a3f7b817-9033-5121-bf2d-7213f3544a56","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Company information"},"id":"ad6cd880-915b-5d1e-9c84-5dc902a50119","isHidden":false,"type":"heading"},{"content":{"text":"<ul><li><p><strong>Site logo</strong>: staat in de header in plaats van de sitetitel, zodra het is geüpload.</p></li><li><p>Bedrijfsnaam, adres, telefoon en e-mail, in de footer.</p></li><li><p><strong>Legal pages</strong>: één rij per pagina, in de volgorde waarin ze in de footer staan. Een voorbeeld-privacybeleid en -cookiebeleid staan klaar om in te vullen.</p></li><li><p><strong>Social links</strong>: elk een icoon, een label en een link. Voor meer platforms voeg je hun SVG's toe aan <code>assets/icons/</code>.</p></li></ul>"},"id":"946fbef5-dc1b-5918-be29-54c2de9ecdf5","isHidden":false,"type":"list"},{"content":{"level":"h2","text":"Notice & popup"},"id":"8f804f32-addc-5116-96fc-ec28768b0e05","isHidden":false,"type":"heading"},{"content":{"text":"<p>De sitebrede <a href=\"/@/page/7dz9ls40ul24k37k\">meldingsbalk en pop-up</a>, elk apart aan te zetten.</p>"},"id":"c76ec885-eebe-5f8f-961f-fe4553e17aa0","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"SEO"},"id":"1bc2eb9c-0793-529f-a88f-1f6ee15c1624","isHidden":false,"type":"heading"},{"content":{"text":"<p>Elke pagina heeft een tabblad <strong>SEO</strong>, en Site ook, met de waarden waarop pagina's terugvallen:</p>"},"id":"040996f6-80d7-57ec-90ec-b18920d6a520","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><p><strong>SEO title</strong>: vervangt de paginatitel in het browsertabblad en in previews van zoekmachines en sociale media.</p></li><li><p><strong>Meta description</strong>: de tekst onder de titel in zoekresultaten.</p></li><li><p><strong>Social sharing image</strong>: de afbeelding die je ziet als de pagina gedeeld wordt, bij voorkeur 1200×630.</p></li><li><p><strong>Search engines</strong>: verbergt een pagina in zoekresultaten en in de sitemap.</p></li></ul>"},"id":"feafca3f-2281-52cc-a344-836285f3c645","isHidden":false,"type":"list"},{"content":{"text":"<p>De site levert ook <code>/sitemap.xml</code>, met elke pagina in elke taal, en een <code>/robots.txt</code> die ernaar verwijst. Beide komen van de plugin kirby-helpers, zonder iets in te stellen.</p>"},"id":"3438971e-0c5c-532f-af58-15f1295ed08c","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Header, footer en bedrijfsgegevens één keer ingesteld voor de hele site, plus SEO-tags, een sitemap en robots.txt.
+
+----
+
+Cardimage: - file://2dfoqjb6ip2950ln
+
+----
+
+Herotoggle: false
+
+----
+
+Eyebrow: 
+
+----
+
+Herotitle: 
+
+----
+
+Herodescription: 
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: center
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: Site-instellingen en SEO in deze Kirby-starter: de headerknop, bedrijfsgegevens, juridische pagina's en sociale links, plus metatags, sitemap.xml en robots.txt.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: phardjz5b3g2fbj7
+
+----
+
+Slug: site-instellingen-en-seo

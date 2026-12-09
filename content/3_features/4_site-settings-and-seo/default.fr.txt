@@ -1,0 +1,97 @@
+Title: Réglages du site et SEO
+
+----
+
+Text: [{"content":{"text":"<p>Ce que toutes les pages partagent se règle une seule fois dans <strong>Site</strong> dans le Panel, les rédacteurs n'ont donc jamais à toucher un template pour cela. Les champs laissés vides sont simplement omis.</p>"},"id":"04c2e012-a6ac-558d-829e-1484203bacaf","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Header"},"id":"60c5ee47-39f6-50dc-bbf1-e485b348619e","isHidden":false,"type":"heading"},{"content":{"text":"<p>L'appel à l'action en fin de menu, avec une icône, un libellé et un lien, et le hero de la page d'accueil.</p>"},"id":"a3f7b817-9033-5121-bf2d-7213f3544a56","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Company information"},"id":"ad6cd880-915b-5d1e-9c84-5dc902a50119","isHidden":false,"type":"heading"},{"content":{"text":"<ul><li><p><strong>Site logo</strong> : affiché dans l'en-tête à la place du titre du site, une fois téléversé.</p></li><li><p>Nom de l'entreprise, adresse, téléphone et e-mail, dans le pied de page.</p></li><li><p><strong>Legal pages</strong> : une ligne par page, dans l'ordre où elles apparaissent dans le pied de page. Une politique de confidentialité et une politique de cookies d'exemple sont prêtes à remplir.</p></li><li><p><strong>Social links</strong> : une icône, un libellé et un lien chacun. Pour d'autres plateformes, ajoutez leurs SVG dans <code>assets/icons/</code>.</p></li></ul>"},"id":"946fbef5-dc1b-5918-be29-54c2de9ecdf5","isHidden":false,"type":"list"},{"content":{"level":"h2","text":"Notice & popup"},"id":"8f804f32-addc-5116-96fc-ec28768b0e05","isHidden":false,"type":"heading"},{"content":{"text":"<p>La <a href=\"/@/page/7dz9ls40ul24k37k\">barre d'avis et la fenêtre popup</a> pour tout le site, chacune activée séparément.</p>"},"id":"c76ec885-eebe-5f8f-961f-fe4553e17aa0","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"SEO"},"id":"1bc2eb9c-0793-529f-a88f-1f6ee15c1624","isHidden":false,"type":"heading"},{"content":{"text":"<p>Chaque page a un onglet <strong>SEO</strong>, et Site aussi, avec les valeurs utilisées par défaut :</p>"},"id":"040996f6-80d7-57ec-90ec-b18920d6a520","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><p><strong>SEO title</strong> : remplace le titre de la page dans l'onglet du navigateur et dans les aperçus des moteurs de recherche et des réseaux sociaux.</p></li><li><p><strong>Meta description</strong> : le texte sous le titre dans les résultats de recherche.</p></li><li><p><strong>Social sharing image</strong> : l'image affichée quand la page est partagée, idéalement en 1200×630.</p></li><li><p><strong>Search engines</strong> : masque une page des résultats de recherche et du sitemap.</p></li></ul>"},"id":"feafca3f-2281-52cc-a344-836285f3c645","isHidden":false,"type":"list"},{"content":{"text":"<p>Le site fournit aussi <code>/sitemap.xml</code>, avec chaque page dans chaque langue, et un <code>/robots.txt</code> qui y renvoie. Les deux viennent du plugin kirby-helpers, sans rien à configurer.</p>"},"id":"3438971e-0c5c-532f-af58-15f1295ed08c","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: En-tête, pied de page et coordonnées réglés une fois pour tout le site, plus les balises SEO, un sitemap et robots.txt.
+
+----
+
+Cardimage: - file://2dfoqjb6ip2950ln
+
+----
+
+Herotoggle: false
+
+----
+
+Eyebrow: 
+
+----
+
+Herotitle: 
+
+----
+
+Herodescription: 
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: center
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: Réglages du site et SEO dans ce starter Kirby : le bouton de l'en-tête, les coordonnées de l'entreprise, les pages légales et les liens sociaux, plus les balises meta, sitemap.xml et robots.txt.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: phardjz5b3g2fbj7
+
+----
+
+Slug: reglages-du-site-et-seo

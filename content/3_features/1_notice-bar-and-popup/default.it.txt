@@ -1,0 +1,97 @@
+Title: Barra degli avvisi e popup
+
+----
+
+Text: [{"content":{"text":"<p>Due annunci per tutto il sito, che si attivano separatamente in <strong>Site → Notice &amp; popup</strong> e che i visitatori possono chiudere. La barra in cima a questa pagina, e il popup che apre, sono la demo dal vivo.</p>"},"id":"7bc81728-971b-53a9-8870-19b3aec9dffd","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Barra degli avvisi"},"id":"ecb3a101-d204-5e95-92e5-afde42aad59c","isHidden":false,"type":"heading"},{"content":{"text":"<p>Una barra sottile sopra l'header di ogni pagina, con una o due frasi brevi. Il testo può essere in grassetto, in corsivo o un link. I colori di sfondo e del testo sono facoltativi: se vuoti, la barra usa il quasi nero e il quasi bianco del tema.</p>"},"id":"08fc5193-bacf-5eb5-b6b2-d28704a812c6","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><p><strong>Visitors can close it</strong>: se disattivato, il pulsante di chiusura sparisce e la barra resta su ogni pagina finché è attiva.</p></li><li><p><strong>Show again after</strong>: per quanti giorni resta nascosta a chi l'ha chiusa. 0 significa finché non chiude il browser.</p></li></ul>"},"id":"7ab9d69f-f0f0-5bb1-a500-a96a765c1a9b","isHidden":false,"type":"list"},{"content":{"level":"h2","text":"Popup"},"id":"d06d3993-c9cc-5e66-b889-095c697e06b4","isHidden":false,"type":"heading"},{"content":{"text":"<p>Una finestra sopra la pagina, con un'immagine facoltativa (ritagliata in 3:2), un titolo, un testo e un pulsante facoltativo. Si chiude con Esc, con un clic fuori dalla finestra o con il pulsante di chiusura.</p>"},"id":"a6761414-04f1-504a-9607-064da52c75f7","isHidden":false,"type":"text"},{"content":{"text":"<p>Con <strong>Open automatically</strong> attivo, compare poco dopo l'arrivo del visitatore, finché non lo chiude. Disattivato, come in questo sito, si apre solo da un link a <code>#site-popup</code>, come il pulsante qui sotto. In un campo di testo è un link di tipo <em>Anchor</em> con <code>site-popup</code>.</p>"},"id":"68e3fba6-9583-5ff1-b053-f6ce0d77bdab","isHidden":false,"type":"text"},{"content":{"buttons":[{"icon":"","label":"Apri il popup","url":"#site-popup","color":"#171717","textcolor":"#ffffff"}]},"id":"3f95ee43-b1a3-5818-95a2-e63cededbfc9","isHidden":false,"type":"buttons"},{"content":{"level":"h2","text":"Chiuso resta chiuso, finché il contenuto non cambia"},"id":"b244f89c-1325-54f2-8172-eb7d2af64d0a","isHidden":false,"type":"heading"},{"content":{"text":"<p>La chiusura della barra o del popup viene ricordata nel Local Storage del browser, non in un cookie. Modificando il testo (o l'immagine, il titolo o il pulsante del popup) ricompaiono per tutti. Se un progetto li usa, va indicato nella sua cookie policy: quella segnaposto contiene un promemoria.</p>"},"id":"40a528a9-3cca-5532-a7af-74b4d8b18e66","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Due annunci validi per tutto il sito, che i visitatori possono chiudere, impostati nelle impostazioni del sito.
+
+----
+
+Cardimage: - file://g6cptb208o1fx257
+
+----
+
+Herotoggle: false
+
+----
+
+Eyebrow: 
+
+----
+
+Herotitle: 
+
+----
+
+Herodescription: 
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: center
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: La barra degli avvisi e il popup: annunci per tutto il sito che i visitatori possono chiudere, con un intervallo prima di ricomparire e un popup che si apre da qualsiasi link.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: 7dz9ls40ul24k37k
+
+----
+
+Slug: barra-avvisi-e-popup

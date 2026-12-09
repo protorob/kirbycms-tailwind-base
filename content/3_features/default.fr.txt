@@ -1,0 +1,97 @@
+Title: Fonctionnalités
+
+----
+
+Text: [{"content":{"level":"h2","text":"Des fonctionnalités, pas des blocs"},"id":"bece4410-f19d-502c-84d1-8113c4d86ab5","isHidden":false,"type":"heading"},{"content":{"text":"<p>Les blocs personnalisés se placent dans le contenu d'une page. Les fonctionnalités ci-dessous travaillent plutôt autour du contenu : le hero en haut de la page, le menu et le fil d'Ariane, la barre d'avis et la fenêtre popup, le pied de page et les balises SEO. La plupart se règlent une seule fois dans <strong>Site</strong> dans le Panel, quelques-unes dans les onglets de chaque page.</p><p>Chaque page ci-dessous en explique une et, quand c'est possible, la montre en direct. Les cartes viennent de l'interrupteur <em>Display children</em> de cette page.</p>"},"id":"4b36402d-2ef3-51b5-884a-275db69992e4","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Les parties de ce starter communes à tout le site : hero, navigation, barre d'avis et fenêtre popup, réglages du site et SEO.
+
+----
+
+Cardimage: 
+
+----
+
+Herotoggle: true
+
+----
+
+Eyebrow: Tout le site
+
+----
+
+Herotitle: Fonctionnalités
+
+----
+
+Herodescription: Ce que ce starter fait en dehors de l'éditeur de blocs : les parties que toutes les pages partagent, réglées une fois pour tout le site ou dans les onglets de chaque page.
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: true
+
+----
+
+Heroalign: left
+
+----
+
+Herobackgroundtype: color
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: Les fonctionnalités de ce starter Kirby communes à tout le site : sections hero, navigation et fil d'Ariane, barre d'avis et fenêtre popup, réglages du site et SEO.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: 0igwi61hm1qqw5lb
+
+----
+
+Slug: fonctionnalites

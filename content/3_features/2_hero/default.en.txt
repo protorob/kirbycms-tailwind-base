@@ -1,0 +1,100 @@
+Title: Hero
+
+----
+
+Text: [{"content":{"text":"<p>A hero is the banner at the top of a page. The homepage's is set in <strong>Site → Header</strong>. On any other page, turn on <strong>Show hero section</strong> in the page's <strong>Hero</strong> tab. The one above is this page's own.</p>"},"id":"72a746b3-dabc-59af-b276-79ed9465533c","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"What goes in it"},"id":"63eca9b3-b75e-5b5d-8374-9e224f7ec3a7","isHidden":false,"type":"heading"},{"content":{"text":"<ul><li><p>An <strong>Eyebrow</strong>, a <strong>Title</strong> and a <strong>Description</strong>, all optional.</p></li><li><p><strong>Buttons</strong>: the same ones as the Buttons block, linking to a page, a URL, an email address, a phone number or an anchor.</p></li><li><p>A <strong>Text color</strong> for everything in it.</p></li></ul>"},"id":"5e78da21-5b2d-5039-b7af-1e990e76e68d","isHidden":false,"type":"list"},{"content":{"level":"h2","text":"Layout and alignment"},"id":"09915b70-1ef8-55a7-9616-caa2f209f722","isHidden":false,"type":"heading"},{"content":{"text":"<p><em>Full width</em> reaches the edges of the screen, right under the header, like the homepage's. <em>Contained</em> is a rounded card at page width, like this one. The text can be centered, or aligned left or right, where it lines up with the logo and the menu.</p>"},"id":"a25f6ec6-d601-56c0-a4cb-ef8c4e3f5c9f","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Background"},"id":"118d51dc-c6ff-51fd-a3e1-50fe9789b418","isHidden":false,"type":"heading"},{"content":{"text":"<p>A solid color, or an image with an optional color overlay to keep the text readable. This one uses an image. The image is one of the page's own files.</p>"},"id":"167979d9-90db-53ee-8405-27a296d19323","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Good to know"},"id":"0128ffb4-c1ae-5964-9999-0bebe3da22b6","isHidden":false,"type":"heading"},{"content":{"text":"<ul><li><p>With the hero on, its title is the page's heading, so the plain page title isn't shown as well.</p></li><li><p>A hero with nothing filled in shows nothing, so give it at least a title.</p></li><li><p>Its settings are per language, like the rest of the page.</p></li><li><p>The color swatches match the theme's grays. When a project gets its own colors, change them in <code>site/blueprints/fields/hero.yml</code> too.</p></li></ul>"},"id":"716230c2-8b7f-5d85-b3bd-815e4e69be76","isHidden":false,"type":"list"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: A banner at the top of a page, with a title, text and buttons over a color or an image.
+
+----
+
+Cardimage: - file://u4kl9x1c9uhszo11
+
+----
+
+Herotoggle: true
+
+----
+
+Eyebrow: Page hero
+
+----
+
+Herotitle: This is a hero
+
+----
+
+Herodescription: An eyebrow, a title, a description and buttons, over a background color or image. The homepage has one, and any other page can turn on its own, like this one.
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons:
+
+- 
+  icon: ""
+  label: See the Buttons block
+  url: page://ndm7t9r7ufpmbrgx
+  color: '#ffffff'
+  textcolor: '#171717'
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: left
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: - file://am53yxjjo5wik377
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: The hero section: a banner at the top of a page with an eyebrow, title, description and buttons, full width or contained, over a color or an image.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: pov0hef1c01z23km

@@ -1,0 +1,97 @@
+Title: Navigatie en broodkruimels
+
+----
+
+Text: [{"content":{"text":"<p>Het menu bouwt zichzelf op uit de zichtbare pagina's van de site: voeg pagina's toe in het Panel, verberg ze of zet ze in een andere volgorde, en het menu volgt. Voor een nieuw project hoef je geen menu in te stellen.</p>"},"id":"48959ad2-d81e-533c-86e7-5c6b28bb8054","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Uitklapmenu's op desktop"},"id":"cddc7791-cbde-5a27-8d1e-f14589e88517","isHidden":false,"type":"heading"},{"content":{"text":"<p>Vanaf laptopbreedte krijgt een pagina met zichtbare subpagina's een uitklapmenu, dat opent als je eroverheen gaat of met het toetsenbord. Elke rij toont de <em>Card image</em> en het <em>Page excerpt</em> van de subpagina, ingesteld in de zijbalk. Wil je van een pagina een gewone link maken, zet dan <strong>Show subpages in main menu</strong> uit op die pagina.</p>"},"id":"4973eb3d-d37b-586a-b804-2cd162f8505d","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Zijpaneel op telefoons en tablets"},"id":"8f9e5bca-b9b7-5a29-b3af-c3bc18eb9065","isHidden":false,"type":"heading"},{"content":{"text":"<p>Onder laptopbreedte opent de menuknop een paneel vanaf de zijkant: de taalkeuze bovenaan, alle pagina's met hun subpagina's ingesprongen eronder, en de call-to-action onderaan. Esc, een tik ernaast of de sluitknop sluiten het.</p>"},"id":"dabf8238-fa2d-51c2-8f6a-6c9dc170cb09","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Broodkruimels"},"id":"985c3aaa-0ca1-5950-adc5-532ec28e3424","isHidden":false,"type":"heading"},{"content":{"text":"<p>Elke onderliggende pagina, zoals deze, toont de weg terug naar de homepage, boven de paginatitel of onder de hero. Zoekmachines krijgen ze ook, als gestructureerde gegevens, zodat ze het pad in hun resultaten kunnen tonen.</p>"},"id":"150d5a25-1bdc-5539-b820-079f89cbc9cd","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Waar je bent"},"id":"37246c58-b64c-5dfd-8cb8-7b7f636ba83b","isHidden":false,"type":"heading"},{"content":{"text":"<p>Het menu-item van de huidige pagina staat iets vetter, en dat van de bovenliggende pagina ook zolang je op een van de subpagina's bent, zoals <em>Functies</em> nu.</p>"},"id":"bb7bd4ba-0124-5425-b21e-35d4c68372d6","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Een menu dat zichzelf opbouwt uit je pagina's, met uitklapmenu's, een zijpaneel op telefoons en broodkruimels.
+
+----
+
+Cardimage: - file://iwk2pp3sa4v90w0e
+
+----
+
+Herotoggle: false
+
+----
+
+Eyebrow: 
+
+----
+
+Herotitle: 
+
+----
+
+Herodescription: 
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: center
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: Navigatie in deze Kirby-starter: een menu opgebouwd uit de zichtbare pagina's, uitklapmenu's op desktop, een zijpaneel op telefoons en tablets, en broodkruimels.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: cdbwexz5kj0bu8if
+
+----
+
+Slug: navigatie

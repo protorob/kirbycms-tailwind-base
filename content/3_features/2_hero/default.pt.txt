@@ -1,0 +1,100 @@
+Title: Hero
+
+----
+
+Text: [{"content":{"text":"<p>O hero é o banner no topo de uma página. O da página inicial define-se em <strong>Site → Header</strong>. Em qualquer outra página, ligue <strong>Show hero section</strong> no separador <strong>Hero</strong> da página. O de cima é o desta página.</p>"},"id":"72a746b3-dabc-59af-b276-79ed9465533c","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"O que leva"},"id":"63eca9b3-b75e-5b5d-8374-9e224f7ec3a7","isHidden":false,"type":"heading"},{"content":{"text":"<ul><li><p>Um <strong>Eyebrow</strong> (sobretítulo), um <strong>Title</strong> e uma <strong>Description</strong>, todos opcionais.</p></li><li><p><strong>Buttons</strong>: os mesmos do bloco Buttons, com ligação para uma página, um URL, um email, um número de telefone ou uma âncora.</p></li><li><p>Uma <strong>Text color</strong> para todo o conteúdo.</p></li></ul>"},"id":"5e78da21-5b2d-5039-b7af-1e990e76e68d","isHidden":false,"type":"list"},{"content":{"level":"h2","text":"Layout e alinhamento"},"id":"09915b70-1ef8-55a7-9616-caa2f209f722","isHidden":false,"type":"heading"},{"content":{"text":"<p><em>Full width</em> chega às margens do ecrã, logo abaixo do cabeçalho, como o da página inicial. <em>Contained</em> é um cartão arredondado com a largura da página, como este. O texto pode ficar centrado, ou alinhado à esquerda ou à direita, onde fica alinhado com o logótipo e o menu.</p>"},"id":"a25f6ec6-d601-56c0-a4cb-ef8c4e3f5c9f","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Fundo"},"id":"118d51dc-c6ff-51fd-a3e1-50fe9789b418","isHidden":false,"type":"heading"},{"content":{"text":"<p>Uma cor sólida, ou uma imagem com uma camada de cor opcional para manter o texto legível. Este usa uma imagem. A imagem é um dos ficheiros da própria página.</p>"},"id":"167979d9-90db-53ee-8405-27a296d19323","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Bom saber"},"id":"0128ffb4-c1ae-5964-9999-0bebe3da22b6","isHidden":false,"type":"heading"},{"content":{"text":"<ul><li><p>Com o hero ligado, o seu título é o título da página, por isso o título simples da página não aparece também.</p></li><li><p>Um hero sem nada preenchido não mostra nada, por isso dê-lhe pelo menos um título.</p></li><li><p>As suas definições são por idioma, como o resto da página.</p></li><li><p>As amostras de cor correspondem aos cinzentos do tema. Quando um projeto tiver as suas cores, altere-as também em <code>site/blueprints/fields/hero.yml</code>.</p></li></ul>"},"id":"716230c2-8b7f-5d85-b3bd-815e4e69be76","isHidden":false,"type":"list"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Um banner no topo de uma página, com título, texto e botões sobre uma cor ou uma imagem.
+
+----
+
+Cardimage: - file://u4kl9x1c9uhszo11
+
+----
+
+Herotoggle: true
+
+----
+
+Eyebrow: Hero de página
+
+----
+
+Herotitle: Isto é um hero
+
+----
+
+Herodescription: Um sobretítulo, um título, uma descrição e botões, sobre uma cor de fundo ou uma imagem. A página inicial tem um, e qualquer outra página pode ligar o seu, como esta.
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons:
+
+- 
+  icon: ""
+  label: Ver o bloco Buttons
+  url: page://ndm7t9r7ufpmbrgx
+  color: '#ffffff'
+  textcolor: '#171717'
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: left
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: - file://am53yxjjo5wik377
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: A secção hero: um banner no topo de uma página com sobretítulo, título, descrição e botões, a toda a largura ou contido, sobre uma cor ou uma imagem.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: pov0hef1c01z23km

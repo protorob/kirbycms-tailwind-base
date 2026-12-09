@@ -1,0 +1,97 @@
+Title: Definições do site e SEO
+
+----
+
+Text: [{"content":{"text":"<p>O que todas as páginas partilham define-se uma só vez em <strong>Site</strong> no Panel, por isso quem edita nunca precisa de mexer num template. Os campos deixados vazios simplesmente não aparecem.</p>"},"id":"04c2e012-a6ac-558d-829e-1484203bacaf","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Header"},"id":"60c5ee47-39f6-50dc-bbf1-e485b348619e","isHidden":false,"type":"heading"},{"content":{"text":"<p>A chamada à ação no fim do menu, com um ícone, uma etiqueta e uma ligação, e o hero da página inicial.</p>"},"id":"a3f7b817-9033-5121-bf2d-7213f3544a56","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Company information"},"id":"ad6cd880-915b-5d1e-9c84-5dc902a50119","isHidden":false,"type":"heading"},{"content":{"text":"<ul><li><p><strong>Site logo</strong>: aparece no cabeçalho em vez do título do site, depois de carregado.</p></li><li><p>Nome da empresa, morada, telefone e email, mostrados no rodapé.</p></li><li><p><strong>Legal pages</strong>: uma linha por página, pela ordem em que aparecem no rodapé. Há uma política de privacidade e uma de cookies de exemplo prontas a preencher.</p></li><li><p><strong>Social links</strong>: um ícone, uma etiqueta e uma ligação cada. Para mais plataformas, adicione os seus SVG a <code>assets/icons/</code>.</p></li></ul>"},"id":"946fbef5-dc1b-5918-be29-54c2de9ecdf5","isHidden":false,"type":"list"},{"content":{"level":"h2","text":"Notice & popup"},"id":"8f804f32-addc-5116-96fc-ec28768b0e05","isHidden":false,"type":"heading"},{"content":{"text":"<p>A <a href=\"/@/page/7dz9ls40ul24k37k\">barra de avisos e o popup</a> para todo o site, ativados separadamente.</p>"},"id":"c76ec885-eebe-5f8f-961f-fe4553e17aa0","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"SEO"},"id":"1bc2eb9c-0793-529f-a88f-1f6ee15c1624","isHidden":false,"type":"heading"},{"content":{"text":"<p>Cada página tem um separador <strong>SEO</strong>, e o Site também, com os valores usados quando a página não tem os seus:</p>"},"id":"040996f6-80d7-57ec-90ec-b18920d6a520","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><p><strong>SEO title</strong>: substitui o título da página no separador do navegador e nas pré-visualizações de pesquisa e redes sociais.</p></li><li><p><strong>Meta description</strong>: o texto por baixo do título nos resultados de pesquisa.</p></li><li><p><strong>Social sharing image</strong>: a imagem mostrada quando a página é partilhada, idealmente 1200×630.</p></li><li><p><strong>Search engines</strong>: esconde uma página dos resultados de pesquisa e do sitemap.</p></li></ul>"},"id":"feafca3f-2281-52cc-a344-836285f3c645","isHidden":false,"type":"list"},{"content":{"text":"<p>O site serve também <code>/sitemap.xml</code>, com todas as páginas em todos os idiomas, e um <code>/robots.txt</code> que aponta para ele. Ambos vêm do plugin kirby-helpers, sem nada para configurar.</p>"},"id":"3438971e-0c5c-532f-af58-15f1295ed08c","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Cabeçalho, rodapé e dados da empresa definidos uma vez para todo o site, além de etiquetas SEO, um sitemap e robots.txt.
+
+----
+
+Cardimage: - file://2dfoqjb6ip2950ln
+
+----
+
+Herotoggle: false
+
+----
+
+Eyebrow: 
+
+----
+
+Herotitle: 
+
+----
+
+Herodescription: 
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: center
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: Definições do site e SEO neste starter Kirby: o botão do cabeçalho, os dados da empresa, as páginas legais e as ligações sociais, além de metatags, sitemap.xml e robots.txt.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: phardjz5b3g2fbj7
+
+----
+
+Slug: definicoes-do-site-e-seo

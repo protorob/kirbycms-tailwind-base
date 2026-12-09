@@ -1,0 +1,97 @@
+Title: Funktionen
+
+----
+
+Text: [{"content":{"level":"h2","text":"Funktionen, keine Blöcke"},"id":"bece4410-f19d-502c-84d1-8113c4d86ab5","isHidden":false,"type":"heading"},{"content":{"text":"<p>Eigene Blöcke setzt man in den Inhalt einer Seite. Die Funktionen unten arbeiten dagegen rund um den Inhalt: der Hero oben auf der Seite, Menü und Breadcrumbs, Hinweisleiste und Popup, Footer und SEO-Tags. Die meisten stellt man einmal unter <strong>Site</strong> im Panel ein, einige in den Tabs jeder Seite.</p><p>Jede Seite unten erklärt eine davon und zeigt sie, wo es geht, live. Die Karten kommen vom Schalter <em>Display children</em> dieser Seite.</p>"},"id":"4b36402d-2ef3-51b5-884a-275db69992e4","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Die websiteweiten Teile dieses Starters: Hero, Navigation, Hinweisleiste und Popup, Website-Einstellungen und SEO.
+
+----
+
+Cardimage: 
+
+----
+
+Herotoggle: true
+
+----
+
+Eyebrow: Ganze Website
+
+----
+
+Herotitle: Funktionen
+
+----
+
+Herodescription: Was dieser Starter außerhalb des Block-Editors erledigt: die Teile, die alle Seiten gemeinsam haben, einmal für die ganze Website oder in den Tabs einer Seite eingestellt.
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: true
+
+----
+
+Heroalign: left
+
+----
+
+Herobackgroundtype: color
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: Die websiteweiten Funktionen dieses Kirby-Starters: Hero-Bereiche, Navigation und Breadcrumbs, eine Hinweisleiste und ein Popup, Website-Einstellungen und SEO.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: 0igwi61hm1qqw5lb
+
+----
+
+Slug: funktionen

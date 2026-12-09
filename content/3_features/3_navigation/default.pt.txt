@@ -1,0 +1,97 @@
+Title: Navegação e breadcrumbs
+
+----
+
+Text: [{"content":{"text":"<p>O menu constrói-se sozinho a partir das páginas listadas do site: adicione, esconda ou reordene páginas no Panel e o menu acompanha. Num projeto novo, não há menu nenhum para configurar.</p>"},"id":"48959ad2-d81e-533c-86e7-5c6b28bb8054","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Menus suspensos no computador"},"id":"cddc7791-cbde-5a27-8d1e-f14589e88517","isHidden":false,"type":"heading"},{"content":{"text":"<p>A partir da largura de um portátil, uma página com subpáginas listadas tem um menu suspenso, que abre ao passar o rato ou com o teclado. Cada linha mostra a <em>Card image</em> e o <em>Page excerpt</em> da subpágina, definidos na sua barra lateral. Para que uma página seja uma ligação simples, desligue <strong>Show subpages in main menu</strong> nessa página.</p>"},"id":"4973eb3d-d37b-586a-b804-2cd162f8505d","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Painel lateral em telemóveis e tablets"},"id":"8f9e5bca-b9b7-5a29-b3af-c3bc18eb9065","isHidden":false,"type":"heading"},{"content":{"text":"<p>Abaixo da largura de um portátil, o botão do menu abre um painel lateral: o seletor de idioma em cima, todas as páginas com as subpáginas recuadas por baixo, e a chamada à ação em baixo. Fecha com Esc, com um toque fora dele ou com o botão de fechar.</p>"},"id":"dabf8238-fa2d-51c2-8f6a-6c9dc170cb09","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Breadcrumbs"},"id":"985c3aaa-0ca1-5950-adc5-532ec28e3424","isHidden":false,"type":"heading"},{"content":{"text":"<p>Todas as páginas aninhadas, como esta, mostram o caminho de volta à página inicial, por cima do título da página ou por baixo do hero. Os motores de busca também os recebem, como dados estruturados, para mostrarem o caminho nos resultados.</p>"},"id":"150d5a25-1bdc-5539-b820-079f89cbc9cd","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Onde está"},"id":"37246c58-b64c-5dfd-8cb8-7b7f636ba83b","isHidden":false,"type":"heading"},{"content":{"text":"<p>A entrada do menu da página atual tem um peso um pouco mais carregado, e a da página-mãe também, enquanto estiver numa das suas subpáginas, como <em>Funcionalidades</em> agora.</p>"},"id":"bb7bd4ba-0124-5425-b21e-35d4c68372d6","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Um menu que se constrói sozinho a partir das páginas, com menus suspensos, um painel lateral no telemóvel e breadcrumbs.
+
+----
+
+Cardimage: - file://iwk2pp3sa4v90w0e
+
+----
+
+Herotoggle: false
+
+----
+
+Eyebrow: 
+
+----
+
+Herotitle: 
+
+----
+
+Herodescription: 
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: center
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: A navegação deste starter Kirby: um menu feito a partir das páginas listadas, menus suspensos no computador, um painel lateral em telemóveis e tablets, e breadcrumbs.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: cdbwexz5kj0bu8if
+
+----
+
+Slug: navegacao

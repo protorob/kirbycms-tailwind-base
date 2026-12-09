@@ -1,0 +1,97 @@
+Title: Barre d'avis et fenêtre popup
+
+----
+
+Text: [{"content":{"text":"<p>Deux annonces pour tout le site, activées séparément dans <strong>Site → Notice &amp; popup</strong>, que les visiteurs peuvent fermer. La barre en haut de cette page, et la fenêtre popup qu'elle ouvre, sont la démo en direct.</p>"},"id":"7bc81728-971b-53a9-8870-19b3aec9dffd","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Barre d'avis"},"id":"ecb3a101-d204-5e95-92e5-afde42aad59c","isHidden":false,"type":"heading"},{"content":{"text":"<p>Une fine barre au-dessus de l'en-tête de chaque page, avec une ou deux phrases courtes. Le texte peut être en gras, en italique ou un lien. Les couleurs de fond et de texte sont facultatives : laissées vides, la barre utilise le quasi-noir et le quasi-blanc du thème.</p>"},"id":"08fc5193-bacf-5eb5-b6b2-d28704a812c6","isHidden":false,"type":"text"},{"content":{"text":"<ul><li><p><strong>Visitors can close it</strong> : désactivé, le bouton de fermeture disparaît et la barre reste sur chaque page tant qu'elle est activée.</p></li><li><p><strong>Show again after</strong> : combien de jours elle reste masquée pour un visiteur qui l'a fermée. 0 signifie jusqu'à la fermeture du navigateur.</p></li></ul>"},"id":"7ab9d69f-f0f0-5bb1-a500-a96a765c1a9b","isHidden":false,"type":"list"},{"content":{"level":"h2","text":"Fenêtre popup"},"id":"d06d3993-c9cc-5e66-b889-095c697e06b4","isHidden":false,"type":"heading"},{"content":{"text":"<p>Une fenêtre au-dessus de la page, avec une image facultative (recadrée en 3:2), un titre, un texte et un bouton facultatif. Échap, un clic à côté et le bouton de fermeture la ferment.</p>"},"id":"a6761414-04f1-504a-9607-064da52c75f7","isHidden":false,"type":"text"},{"content":{"text":"<p>Avec <strong>Open automatically</strong> activé, elle apparaît peu après l'arrivée du visiteur, jusqu'à ce qu'il la ferme. Désactivé, comme sur ce site, elle ne s'ouvre que depuis un lien vers <code>#site-popup</code>, comme le bouton ci-dessous. Dans un champ de texte, c'est un lien de type <em>Anchor</em> avec <code>site-popup</code>.</p>"},"id":"68e3fba6-9583-5ff1-b053-f6ce0d77bdab","isHidden":false,"type":"text"},{"content":{"buttons":[{"icon":"","label":"Ouvrir la fenêtre popup","url":"#site-popup","color":"#171717","textcolor":"#ffffff"}]},"id":"3f95ee43-b1a3-5818-95a2-e63cededbfc9","isHidden":false,"type":"buttons"},{"content":{"level":"h2","text":"Fermé, c'est fermé, jusqu'à ce que le contenu change"},"id":"b244f89c-1325-54f2-8172-eb7d2af64d0a","isHidden":false,"type":"heading"},{"content":{"text":"<p>La fermeture de la barre ou de la fenêtre est enregistrée dans le Local Storage du navigateur, pas dans un cookie. Modifier le texte (ou l'image, le titre ou le bouton de la fenêtre) les affiche de nouveau à tous. Si un projet les utilise, mentionnez-le dans sa politique de cookies : celle d'exemple contient un rappel.</p>"},"id":"40a528a9-3cca-5532-a7af-74b4d8b18e66","isHidden":false,"type":"text"}]
+
+----
+
+Displaychildren: true
+
+----
+
+Navdropdown: true
+
+----
+
+Pageexcerpt: Deux annonces pour tout le site que les visiteurs peuvent fermer, réglées dans les réglages du site.
+
+----
+
+Cardimage: - file://g6cptb208o1fx257
+
+----
+
+Herotoggle: false
+
+----
+
+Eyebrow: 
+
+----
+
+Herotitle: 
+
+----
+
+Herodescription: 
+
+----
+
+Herotextcolor: #ffffff
+
+----
+
+Herobuttons: 
+
+----
+
+Herofullwidth: false
+
+----
+
+Heroalign: center
+
+----
+
+Herobackgroundtype: image
+
+----
+
+Herobackgroundimage: 
+
+----
+
+Heroimageoverlay: false
+
+----
+
+Herooverlaycolor: #000000
+
+----
+
+Herobackgroundcolor: #171717
+
+----
+
+Customtitle: 
+
+----
+
+Description: La barre d'avis et la fenêtre popup : des annonces pour tout le site que les visiteurs peuvent fermer, avec un délai avant de réapparaître et une fenêtre qui s'ouvre depuis n'importe quel lien.
+
+----
+
+Thumbnail: 
+
+----
+
+Robots: 
+
+----
+
+Uuid: 7dz9ls40ul24k37k
+
+----
+
+Slug: barre-davis-et-popup
