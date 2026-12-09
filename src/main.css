@@ -587,6 +587,22 @@ html[data-dark-switch="off"] .theme-toggle { display: none; }
   html[data-header-layout="center"] .site-nav { margin-left: 0; }
   html[data-header-layout="center"] .site-actions { justify-self: end; }
 }
+/* Dark background: the header (and its dropdowns) take the palette's
+   Neutral color. Its surface tones are re-pointed, so everything inside that
+   uses base-* (buttons, borders, menus, text) follows without new classes. */
+html[data-header-style="dark"] #site-header {
+  --color-base-100: var(--color-neutral);
+  --color-base-200: color-mix(in oklab, var(--color-neutral-content) 12%, var(--color-neutral));
+  --color-base-300: color-mix(in oklab, var(--color-neutral-content) 22%, var(--color-neutral));
+  --color-base-content: var(--color-neutral-content);
+  color: var(--color-base-content);
+  color-scheme: dark;
+}
+/* A faint outline keeps the CTA visible when the palette's Primary is close
+   to Neutral (monochrome's are both near-black). */
+html[data-header-style="dark"] #site-header .btn-primary {
+  box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--color-neutral-content) 30%, transparent);
+}
 /* Wide: past the page container, up to 1920px, with more room at the sides. */
 html[data-header-width="wide"] .site-header-bar { max-width: 120rem; }
 @media (width >= 96rem) {

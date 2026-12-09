@@ -44,6 +44,7 @@ class ThemeCustomizer
 	public const HEADER = [
 		'width'  => ['content', 'wide'],
 		'layout' => ['right', 'center'],
+		'style'  => ['light', 'dark'],
 		'lang'   => ['labels', 'flags', 'both'],
 		'flagEn' => ['gb', 'us'],
 		'flagPt' => ['pt', 'br'],
@@ -208,6 +209,7 @@ class ThemeCustomizer
 			'sticky' => $site->headerSticky()->toBool(),
 			'width'  => $pick('headerWidth', 'width'),
 			'layout' => $pick('headerLayout', 'layout'),
+			'style'  => $pick('headerStyle', 'style'),
 			'lang'   => $pick('languageSwitcher', 'lang'),
 			'flagEn' => $pick('flagEnglish', 'flagEn'),
 			'flagPt' => $pick('flagPortuguese', 'flagPt'),
@@ -438,6 +440,7 @@ class ThemeCustomizer
 			'headerSticky'   => ($header['sticky'] ?? false) === true ? 'true' : 'false',
 			'headerWidth'    => $header['width'] ?? self::HEADER['width'][0],
 			'headerLayout'   => $header['layout'] ?? self::HEADER['layout'][0],
+			'headerStyle'    => $header['style'] ?? self::HEADER['style'][0],
 			'languageSwitcher' => $header['lang'] ?? self::HEADER['lang'][0],
 			'flagEnglish'    => $header['flagEn'] ?? self::HEADER['flagEn'][0],
 			'flagPortuguese' => $header['flagPt'] ?? self::HEADER['flagPt'][0],

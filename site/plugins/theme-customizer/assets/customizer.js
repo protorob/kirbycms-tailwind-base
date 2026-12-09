@@ -126,6 +126,7 @@ if (dataEl && panel) {
     'data-header-sticky': s.header.sticky ? 'on' : 'off',
     'data-header-width': s.header.width,
     'data-header-layout': s.header.layout,
+    'data-header-style': s.header.style,
     'data-lang-display': s.header.lang,
     'data-dark-switch': s.darkMode ? 'on' : 'off',
   })
@@ -335,6 +336,7 @@ if (dataEl && panel) {
       check(state.darkMode, t('darkSwitch'), t('darkSwitchHelp'), (value) => { state.darkMode = value; update() }),
       field(t('width'), segmented(options('width'), state.header.width, (value) => setHeader('width', value), t('width'))),
       field(t('layout'), segmented(options('layout'), state.header.layout, (value) => setHeader('layout', value), t('layout'))),
+      field(t('style'), segmented(options('style'), state.header.style, (value) => setHeader('style', value), t('style'))),
     ]
     if (data.languages.length > 1) {
       controls.push(field(t('lang'), segmented(options('lang'), state.header.lang, (value) => setHeader('lang', value), t('lang'))))

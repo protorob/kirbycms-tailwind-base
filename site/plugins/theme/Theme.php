@@ -87,6 +87,7 @@ class Theme
 			'data-header-sticky' => $site->headerSticky()->toBool() ? 'on' : 'off',
 			'data-header-width'  => $pick('headerWidth', ['content', 'wide']),
 			'data-header-layout' => $pick('headerLayout', ['right', 'center']),
+			'data-header-style'  => $pick('headerStyle', ['light', 'dark']),
 			'data-lang-display'  => $pick('languageSwitcher', ['labels', 'flags', 'both']),
 			'data-dark-switch'   => $site->themeDarkMode()->toBool() ? 'on' : 'off',
 		];
